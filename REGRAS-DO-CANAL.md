@@ -17,3 +17,12 @@
 - Vídeos de 10 a 15 min, 16:9, render final no PC do dono.
 - Câmera em três camadas: base lenta e viva (~60 %), ênfase (~30 %), set pieces (1–2 por capítulo).
   Detalhes em `referencias/analise-direcao-dinamica.md`, seção 3.
+
+## Trilha sonora e som
+- Trilha de alta qualidade, com uma faixa (cue) por momento do vídeo e um tema recorrente do personagem.
+- A trilha **nunca compete com a narração**: ducking automático, corte na faixa da fala (1–4 kHz) enquanto há voz,
+  melodia principal baixa sob a voz quando houver stems; a música cresce nas pausas e nos set pieces.
+- **Tudo sincronizado** a partir da narração transcrita palavra a palavra: planos, câmera, trocas de música
+  (no tempo forte) e efeitos (pico no frame do evento). Uma única linha do tempo gera vídeo e áudio.
+- Volume final: -14 LUFS, pico -1 dBTP. Silêncio é usado como efeito antes das grandes revelações.
+- Plano completo do EP01 em `episodios/ep01-doutor-destino/trilha.md`.
