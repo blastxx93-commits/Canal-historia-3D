@@ -179,7 +179,7 @@ _[cartela "INSCREVA-SE" no estilo do canal sobre a cena anterior escurecida]_
 Um segundo antes de ver o que Victor fez com aquele rosto.
 Se essa história está te prendendo, se inscreve no canal e ativa o sininho.
 É de graça e ajuda a trazer a história completa de outros personagens.
-Agora, de volta à neve.
+Agora, de volta à história.
 
 ---
 
@@ -384,7 +384,7 @@ Me conta aí embaixo: qual vilão você quer ver aqui?
 | Usa as poções da mãe para roubar nobres corruptos | Confirmado (resumo) | Wikipedia |
 | Bolsa na Universidade Empire State; conhece Reed Richards | Confirmado (resumo) | Wikipedia |
 | Máquina para alcançar o inferno e resgatar a mãe; erro de cálculo; explosão; cicatriz | Confirmado (resumo) | Wikipedia |
-| Reed vê o erro e avisa; Victor é expulso | **A conferir** (é a versão clássica do Annual #2, mas a fonte lida não confirma) | — |
+| Reed vê o erro e avisa; Victor é expulso | Confirmado (expulsão na origem de 1964; aviso de Reed nas recontagens oficiais). Em 1964 a universidade não tem nome; "Empire State" é da continuidade posterior | Marvel Database, Comic Vine |
 | Culpa Reed pelo acidente | Confirmado | Wikipedia |
 | Tibete, monges, máscara de ferro | Confirmado | Wikipedia, busca |
 | Máscara colocada antes de esfriar (versão de John Byrne), agravando uma cicatriz pequena | Confirmado (resumo) | Wikipedia |
@@ -394,7 +394,7 @@ Me conta aí embaixo: qual vilão você quer ver aqui?
 | Imunidade diplomática fora da Latvéria | Confirmado | Wikipedia |
 | Código de honra; sempre cumpre a palavra | Confirmado | Wikipedia |
 | Enfrenta Mefisto todo ano pela alma da mãe | Confirmado | Wikipedia |
-| Liberta a alma da mãe em 1989, com o Doutor Estranho (_Triunfo e Tormento_) | **A conferir** (fato conhecido; o nome e o ano não estavam no trecho lido) | — |
+| Liberta a alma da mãe em 1989, com o Doutor Estranho (_Doctor Strange & Doctor Doom: Triumph and Torment_, Roger Stern e Mike Mignola) | Confirmado | Marvel.com, Screen Rant |
 | Sacrifica Valéria, o amor da juventude, a demônios | Confirmado (resumo) | Wikipedia |
 | Rouba o poder do Surfista Prateado (FF #57–60, 1966–67) | Confirmado | Wikipedia |
 | Esmaga a rebelião do príncipe Rudolfo derrubando o próprio castelo sobre os rebeldes | Confirmado | Wikipedia |
@@ -412,6 +412,10 @@ Fontes:
 - https://www.marvel.com/articles/comics/who-is-doctor-doom-the-official-marvel-guide
 - https://comicvine.gamespot.com/doctor-doom/29-1468/
 - https://movies.disney.com/avengers-doomsday
+- https://www.marvel.com/articles/comics/the-spells-of-doctor-strange-triumph-and-torment
+- https://screenrant.com/doctor-strange-saved-doctor-dooms-mom-marvel-comics/
+- https://marvel.fandom.com/wiki/Fantastic_Four_Adventures_Vol_1_9
+- https://comicvine.gamespot.com/issue/4000-6838/
 
 ---
 
