@@ -59,14 +59,39 @@ alternativas (biblioteca com stems/versões), ou a mesma tonalidade em cues dife
 
 Conferência final: medição de loudness por capítulo, checagem de picos e audição em fone e em alto-falante de celular.
 
-## 5. De onde vem a música (decisão do dono)
+## 5. De onde vem a música — decisão: **bibliotecas gratuitas, faixas liberadas**
 
-| Opção | Qualidade | Licença para monetizar | Observação |
-|---|---|---|---|
-| **Biblioteca paga com stems** (ex.: Epidemic Sound, Artlist) | alta, orquestral de verdade | assinatura cobre o uso no YouTube (conferir as regras do plano) | **recomendada**: stems permitem tirar a melodia sob a voz e montar o tema recorrente |
-| Biblioteca de Áudio do YouTube | média | grátis e segura | catálogo limitado, sem stems |
-| Música gerada por IA | variável | depende do serviço e do plano; risco de reclamação de Content ID | não recomendo como trilha principal |
-| Compositor contratado | máxima, exclusiva | contrato próprio | mais caro e mais lento; ideal se o canal crescer |
+"Sem direitos autorais" na prática = faixa com licença que permite usar e **monetizar** no YouTube sem reclamação.
+Só entram faixas destas fontes, nesta ordem de preferência:
 
-Fluxo com biblioteca: eu monto a lista de busca por cue (seção 1) → você baixa as faixas (e stems) com a sua conta
-e envia → eu analiso, corto, sincronizo e mixo.
+| Fonte | Por quê | Cuidado |
+|---|---|---|
+| **Biblioteca de Áudio do YouTube** (YouTube Studio → Biblioteca de áudio) | do próprio YouTube: não gera reclamação de direitos | usar o filtro **"Atribuição não obrigatória"**; se a faixa pedir atribuição, o crédito vai na descrição |
+| **Clássicos em domínio público** (compositor morto há mais de 70 anos **e** gravação liberada, ex.: Musopen) | qualidade orquestral real, de graça | a **gravação** também precisa ser livre; gravações de terceiros podem receber reclamação de Content ID (contestável, mas melhor evitar) |
+| Efeitos sonoros: Biblioteca do YouTube (aba Efeitos sonoros) e Freesound **só com filtro CC0** | grátis e sem atribuição | nada de efeito com licença "NC" (não comercial) |
+
+Fica fora: músicas de filmes/jogos/artistas, "sem copyright" de canais aleatórios, licenças NC ou ND, IA.
+Toda faixa usada entra em `creditos.csv` (faixa, autor, fonte, licença, link) — a montagem confere antes de gerar o vídeo.
+
+### Lista de busca por cue
+
+Na Biblioteca do YouTube, filtros sugeridos: **Gênero** Cinematográfico (ou o indicado), **Humor** indicado,
+**Duração** acima de 2 min, **Atribuição não obrigatória**. Baixe 2–3 opções por cue; eu escolho pela análise de andamento
+e encaixe. Se faltar opção, um cue pode reaproveitar faixa de outro em trecho diferente (sem problema ter poucas faixas).
+
+| Cue | Busca na Biblioteca do YouTube | Alternativa em domínio público |
+|---|---|---|
+| M1 Gancho | Cinematográfico · Sombrio / Dramático · palavras: *epic, dark, trailer* | Verdi — *Requiem: Dies Irae* |
+| M2 Acampamento | Cinematográfico ou World · Misterioso · palavras: *violin, folk, gypsy, eastern* | Monti — *Csárdás* (parte lenta inicial) |
+| M3 Neve | Cinematográfico · Triste · palavras: *strings, piano, sad, winter* | Chopin — Prelúdio op. 28 nº 4 |
+| M4 Laboratório | Cinematográfico · Dramático / Inspirador · palavras: *tension, build, clock, suspense* | Grieg — *Na Gruta do Rei da Montanha* (acelera sozinha até o clímax) |
+| M5 Tibete / forja | Ambiente · Calmo / Sombrio · palavras: *drone, meditation, bowls, mystic* | — |
+| M6 Trono | Cinematográfico · Dramático · palavras: *march, empire, brass, villain* | — |
+| M7 Inferno | Cinematográfico · Sombrio · palavras: *choir, dark, horror* | Mussorgsky — *Uma Noite no Monte Calvo* |
+| M8 Cósmico | Cinematográfico · Inspirador / Dramático · palavras: *epic, space, hybrid* | — |
+| M9 Final | Clássico ou Cinematográfico · Triste · palavras: *piano, emotional, solo* | Satie — *Gnossienne nº 1* |
+| M10 Encerramento | mesma faixa do M1 (trecho final ou versão alternativa) | — |
+| Efeitos | Efeitos sonoros: *whoosh, impact, riser, wind, fire, forge, explosion, footsteps metal* | Freesound (CC0) |
+
+Envio: coloque os arquivos com o nome do cue (ex.: `M2_opcao1.mp3`), em qualquer formato. Prefira WAV quando a
+biblioteca oferecer.

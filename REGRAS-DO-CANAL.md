@@ -24,5 +24,8 @@
   melodia principal baixa sob a voz quando houver stems; a música cresce nas pausas e nos set pieces.
 - **Tudo sincronizado** a partir da narração transcrita palavra a palavra: planos, câmera, trocas de música
   (no tempo forte) e efeitos (pico no frame do evento). Uma única linha do tempo gera vídeo e áudio.
+- Fontes de música e efeitos: **só gratuitas e liberadas** (Biblioteca de Áudio do YouTube, domínio público com
+  gravação livre, efeitos CC0). Nada com licença NC/ND, nada de IA, nada de trilha de filme/jogo/artista.
+  Crédito de cada faixa em `creditos.csv`.
 - Volume final: -14 LUFS, pico -1 dBTP. Silêncio é usado como efeito antes das grandes revelações.
 - Plano completo do EP01 em `episodios/ep01-doutor-destino/trilha.md`.
