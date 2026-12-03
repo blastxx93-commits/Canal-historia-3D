@@ -1,5 +1,12 @@
 # Análise de direção de câmera — referência 2 (vídeo vertical, 22,6 s)
 
+> **Limite de uso (regra do dono do canal):** desta referência vem **só a técnica de câmera**
+> (altura, curvas de velocidade, pausas, zoom-relâmpago, horizonte inclinado, transições por movimento).
+> **Não usar** nada do conteúdo dela: visual, traço, paleta de cores, personagens, história, legendas
+> e **composições específicas** (ex.: personagem andando entre duas fileiras de soldados, alguém ajoelhado
+> diante de um soberano gigante, dedo apontado para a lente gritando, roupa que vira cobertor).
+> As cenas do canal são encenadas a partir do nosso roteiro; a referência só diz *como* a câmera se move.
+
 Arquivo: 1080×1920, 30 fps, 679 frames. Mesmo método da referência 1: todos os frames extraídos, cortes detectados,
 movimento medido frame a frame (zoom, deslocamento, giro) e conferência quadro a quadro dos momentos-chave.
 
@@ -8,8 +15,7 @@ Esta é o oposto: a câmera **é a narradora**. Ela muda de altura, voa sobre a 
 inclina o horizonte e passa de um lugar para outro sem cortar. A velocidade é de **10 a 50 vezes** maior que a da
 referência 1 nos momentos de impacto, sempre alternada com **pausas quase paradas**.
 
-Visual: personagens 2D com traço grosso sobre cenários com perspectiva 3D, cores saturadas (rosa, amarelo, azul),
-fachos de luz atravessando a cena, legenda palavra por palavra no centro.
+O visual, as legendas e a história do vídeo **não** fazem parte da análise de uso: só a câmera.
 
 ---
 
@@ -78,4 +84,5 @@ Regras fixas:
 
 Tudo isso é nativo do Blender: grua e voo são keyframes de posição; as curvas são as interpolações EXPO e BACK;
 o borrão é o motion blur do Eevee; a mudança de foco é a profundidade de campo animada; o dutch é o giro da câmera.
-Demo: `blender/demos/camera_dinamica.py` (close nos olhos → grua revelando o corredor de Doombots → crash zoom).
+Demo técnica: `blender/demos/camera_dinamica.py` (close nos olhos → grua → crash zoom). É só teste de câmera,
+não é cena do episódio; a composição das cenas reais sai do nosso roteiro.

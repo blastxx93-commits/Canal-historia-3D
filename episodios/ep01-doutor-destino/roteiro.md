@@ -95,12 +95,12 @@ Até que um dia, soldados aparecem no acampamento.
 A esposa do Barão, o nobre que manda na região, está doente. É câncer.
 E o Barão exige o melhor curandeiro da Latvéria.
 
-_[ESCALA: close do Barão + rótulo → recuo revela Werner pequeno, ajoelhado diante dele]_
+_[close do Barão + rótulo; atrás dele, pela janela, a esposa deitada à luz de velas]_
 
 Werner sabe que não existe cura. Tenta mesmo assim.
 E a mulher morre.
 
-_[DUTCH no rosto do Barão, dedo para a lente]_
+_[DUTCH: o Barão sopra as velas do quarto uma a uma; a última apaga em close]_
 
 O Barão não aceita. Para ele, o cigano não falhou. O cigano matou.
 Werner vira um homem caçado.
