@@ -131,10 +131,17 @@ def setup_render(engine="EEVEE", res=(1920, 1080), pct=100, fps=24, exposure=0.0
     sc.view_settings.view_transform = "Standard"; sc.view_settings.look = "None"
     sc.view_settings.exposure = exposure
     if engine == "EEVEE":
-        sc.render.engine = "BLENDER_EEVEE"
-        e = sc.eevee; e.use_gtao = True; e.gtao_distance = 0.5; e.use_soft_shadows = True
-        e.use_bloom = True; e.bloom_intensity = 0.02; e.taa_render_samples = samples
-        e.shadow_cube_size = "1024"; e.shadow_cascade_size = "2048"
+        # o nome do motor e as opções mudam entre versões do Blender (4.0 → 4.2+ "EEVEE Next" → 5.x);
+        # cada opção só é aplicada se existir na versão instalada
+        names = [i.identifier for i in sc.render.bl_rna.properties["engine"].enum_items]
+        sc.render.engine = "BLENDER_EEVEE_NEXT" if "BLENDER_EEVEE_NEXT" in names else "BLENDER_EEVEE"
+        e = sc.eevee
+        for k, v in dict(use_gtao=True, gtao_distance=0.5, use_soft_shadows=True, use_bloom=True,
+                         bloom_intensity=0.02, taa_render_samples=samples, shadow_cube_size="1024",
+                         shadow_cascade_size="2048", use_shadows=True, use_raytracing=False).items():
+            if hasattr(e, k):
+                try: setattr(e, k, v)
+                except Exception: pass
     else:
         sc.render.engine = "CYCLES"; sc.cycles.samples = samples; sc.cycles.use_denoising = True
     sc.render.image_settings.file_format = "PNG"

@@ -1,0 +1,48 @@
+# Estado do projeto (atualizado em 03/12/2026)
+
+Resumo para retomar o trabalho em qualquer sessão. Regras fixas em `REGRAS-DO-CANAL.md`.
+
+## O canal
+- Nome: **a definir** (provisório "Canal História 3D"). Repositório: `canal-historia-3d`.
+- Formato: animação 3D estilo cartoon cabeçudo, "a história completa" de personagens, em português, 10–15 min, 16:9.
+- Produção: tudo montado por script no Blender (personagens, cenários, câmera); **render final no PC do dono**;
+  montagem, legendas e mixagem feitas pelo Claude.
+
+## Decisões tomadas
+| Tema | Decisão |
+|---|---|
+| Personagem do EP01 | Doutor Destino **estilizado** (dono ciente do risco com a Marvel); nada de material oficial |
+| Referência 1 (vídeo "History of Doctor Doom") | ritmo e câmera base; análise em `referencias/analise-doctor-doom-camera.md` |
+| Referência 2 (vídeo vertical enviado) | **só a direção de câmera**; nada de visual, personagens, história, legendas ou composições dele |
+| Direção | três camadas: base lenta e viva (~60 %), ênfase (~30 %), set pieces (1–2 por capítulo); marcas no roteiro |
+| Destino × Doombots | variantes diferentes no mesmo arquivo: Doombot sem capa, verde apagado, olhos vermelhos, rosto sem expressão, luz no peito |
+| Trilha | só bibliotecas **gratuitas e liberadas** (Biblioteca de Áudio do YouTube, domínio público com gravação livre, efeitos CC0); cues por momento; nunca competir com a voz; tudo sincronizado pela narração |
+| Duração EP01 | ~10,8 min (1.510 palavras); gancho enxugado para ~53 s |
+| Data de oportunidade | *Vingadores: Doomsday* estreia em **18/12/2026** |
+
+## Arquivos
+| Arquivo | O que é |
+|---|---|
+| `blender/lib.py` | base: materiais, primitivas, tecido (capuz/capa), keyframes lineares, render (compatível com versões novas do Blender) |
+| `blender/model_sheet.py` | folha de modelo: `blender -b -P blender/model_sheet.py -- destino <saida> 100 [doombot\|lado_a_lado]` |
+| `blender/chars/destino.py` | Doutor Destino (aprovado, v3) e variante Doombot |
+| `blender/demos/camera_dinamica.py` | demo técnica: close nos olhos → grua revelando anel de Doombots → crash zoom com motion blur e dutch |
+| `episodios/ep01-doutor-destino/roteiro.md` | roteiro PT-BR com indicações de cena, marcas de câmera e checagem de fatos |
+| `episodios/ep01-doutor-destino/trilha.md` | plano de trilha: cues, desenho de som, sincronia, mixagem, lista de busca |
+| `referencias/` | análises das duas referências e folhas de aprovação (Destino v3, Destino × Doombot) |
+
+Branch de trabalho: `ep01-roteiro` (ainda não unido ao `main`).
+
+## Pendências
+1. **Fatos "a conferir"** no roteiro: aviso do Reed + expulsão; nome/ano de *Triunfo e Tormento* (1989).
+2. **Aprovação final do roteiro** pelo dono.
+3. **Narração**: trazer para este repositório o agente de voz (Fish Audio) do Black Dossier, com os segredos
+   `FISH_API_KEY` e `FISH_VOICE_ID` configurados aqui; gerar narração por capítulo + transcrição palavra a palavra.
+4. **Música**: depois da narração, o dono baixa 2–3 opções por cue (lista em `trilha.md`) e envia.
+5. **Modelagem** do elenco e dos cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
+   Barão, soldados, Reed jovem, monges, Mefisto, Doutor Estranho, Valéria, Kristoff, figurantes; acampamento,
+   montanha nevada, castelo, universidade/laboratório, mosteiro + forja, praça, portal do inferno, espaço).
+6. **Lista de planos** (`episode.json`) ancorada na transcrição; câmera gerada a partir dela.
+7. **Teste de render no PC do dono** para medir o tempo por frame em 1080p.
+8. **Nome do canal**.
+9. Unir `ep01-roteiro` ao `main` quando o dono aprovar.

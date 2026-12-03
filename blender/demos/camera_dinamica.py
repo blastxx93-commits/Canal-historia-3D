@@ -73,7 +73,10 @@ for idb in (cam, cam.data):
 # ------------------------------------------------ render
 sc.frame_start, sc.frame_end = 1, 72
 setup_render("EEVEE", (1920, 1080), PCT, exposure=0.1, samples=12)
-sc.eevee.use_motion_blur = True; sc.eevee.shadow_cube_size = "512"; sc.eevee.motion_blur_shutter = 0.6
+for obj, k, v in ((sc.render, "use_motion_blur", True), (sc.render, "motion_blur_shutter", 0.6),
+                  (sc.eevee, "use_motion_blur", True), (sc.eevee, "motion_blur_shutter", 0.6),
+                  (sc.eevee, "shadow_cube_size", "512")):
+    if hasattr(obj, k): setattr(obj, k, v)  # nomes variam entre versões do Blender
 sc.render.filepath = os.path.join(OUT, "fr_")
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, "camera_dinamica.blend"))
 if "--still" in argv:
