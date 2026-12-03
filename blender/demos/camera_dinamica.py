@@ -14,10 +14,13 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 
 # ------------------------------------------------ personagem numa coleção (para instanciar o exército)
-col = bpy.data.collections.new("DST_col"); sc.collection.children.link(col)
-bpy.context.view_layer.active_layer_collection = bpy.context.view_layer.layer_collection.children["DST_col"]
-destino.build((0, 0, 0))
+destino.build((0, 0, 0), name="DST")                       # o verdadeiro, no centro
+col = bpy.data.collections.new("BOT_col"); sc.collection.children.link(col)
+lc = bpy.context.view_layer.layer_collection.children["BOT_col"]
+bpy.context.view_layer.active_layer_collection = lc
+destino.build((0, 0, 0), name="BOT", variant="doombot")   # molde dos Doombots (só instanciado)
 bpy.context.view_layer.active_layer_collection = bpy.context.view_layer.layer_collection
+lc.exclude = True
 for i in range(16):  # anel de Doombots virados para o centro (vão aberto na frente, para a câmera)
     th = math.radians(-90 + 22.5 * i)
     if i in (0,):

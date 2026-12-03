@@ -1,5 +1,5 @@
 """Folha de modelo de um personagem: frente, 3/4, perfil e close.
-Uso: blender -b -P model_sheet.py -- <personagem> <saida_dir> [pct]"""
+Uso: blender -b -P model_sheet.py -- <personagem> <saida_dir> [pct] [variante|lado_a_lado]"""
 import bpy, sys, os, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "chars"))
@@ -12,7 +12,15 @@ PCT = int(argv[2]) if len(argv) > 2 else 50
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 
-importlib.import_module(CHAR).build((0, 0, 0))
+VARIANT = argv[3] if len(argv) > 3 else None
+mod = importlib.import_module(CHAR)
+if VARIANT == "lado_a_lado":  # comparação: o verdadeiro e a cópia
+    mod.build((-0.65, 0, 0), name="DST")
+    mod.build((0.65, 0, 0), name="BOT", variant="doombot")
+elif VARIANT:
+    mod.build((0, 0, 0), variant=VARIANT)
+else:
+    mod.build((0, 0, 0))
 
 # estúdio: chão infinito (curva) + luz de três pontos
 add("plane", (0, 0, 0), (12, 12, 1), m=mat("studio", "#E9E2D6"))
@@ -27,7 +35,7 @@ views = {
     "1_frente": ((0, -6.2, 1.25), (0, 0, 1.1), 50),
     "2_tres_quartos": ((3.6, -5.0, 1.45), (0, 0, 1.1), 50),
     "3_perfil": ((6.2, 0, 1.25), (0, 0, 1.1), 50),
-    "4_close": ((0.7, -3.6, 1.85), (0, 0, 1.78), 85),
+    "4_close": ((0.7, -3.6, 1.85), (0, 0, 1.78), 85) if not VARIANT == "lado_a_lado" else ((0, -5.2, 1.85), (0, 0, 1.78), 85),
 }
 bpy.ops.object.camera_add(); cam = bpy.context.active_object; sc.camera = cam
 for name, (loc, tgt, lens) in views.items():
