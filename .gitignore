@@ -1,0 +1,9 @@
+# renders e mídia pesada ficam fora do git (exceto folhas de aprovação em referencias/)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.blend1
+out/
+render/
+__pycache__/
