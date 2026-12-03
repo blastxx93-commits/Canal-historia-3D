@@ -1,7 +1,11 @@
 # EP01 — Doutor Destino: a história completa
 
-Duração-alvo: **~12 min** (≈1.800 palavras de narração a ~150 palavras/min).
+Duração-alvo: **~10,5–11 min** (≈1.540 palavras de narração a ~150 palavras/min, mais as pausas dos set pieces).
 Linhas em _itálico entre colchetes_ são indicações de cena para a lista de planos e não são narradas.
+Marcas de câmera (ver `referencias/analise-direcao-dinamica.md`): **GRUA** (sobe/recua revelando), **CRASH** (crash zoom
+com borrão), **SNAP** (snap zoom de 4 frames), **ESCALA** (recuo do close até revelar o tamanho), **DUTCH** (horizonte
+inclinado), **MÃO-LENTE** (objeto apontado para a lente), **TRANSIÇÃO-MOV** (troca de lugar/tempo sem corte, pela câmera).
+Sem marca = câmera base (lenta e constante, com ângulo variado).
 
 Perguntas abertas no gancho (e onde são respondidas):
 1. Que acordo a mãe dele fez com um demônio? → Cap. 1 e Cap. 6
@@ -12,13 +16,13 @@ Perguntas abertas no gancho (e onde são respondidas):
 
 ## GANCHO (0:00–0:50)
 
-_[espaço → Terra → castelo no alto das montanhas; Destino no trono, câmera avançando]_
+_[espaço → Terra → castelo no alto das montanhas → TRANSIÇÃO-MOV: a câmera atravessa a janela e desce até Destino no trono]_
 
 Ele governa um país inteiro e não pode ser preso em lugar nenhum do mundo.
 Já roubou o poder de um ser cósmico. Já se tornou deus de um universo inteiro.
 E durante anos, numa noite específica, ele desceu ao inferno para enfrentar o próprio Diabo.
 
-_[close da máscara; os olhos brilham]_
+_[SNAP nos olhos da máscara; os olhos acendem]_
 
 Mas o homem mais temido da Marvel esconde um segredo atrás daquela máscara de ferro.
 E existe uma pergunta que quase ninguém faz: o que, exatamente, tem embaixo dela?
@@ -28,6 +32,7 @@ _[sequência rápida: acampamento cigano, Reed jovem, máquina explodindo, monge
 Hoje você vai descobrir como um menino cigano, órfão e caçado, virou o Doutor Destino.
 Por que ele odeia o Senhor Fantástico há mais de sessenta anos.
 Que acordo a mãe dele fez com um demônio.
+E como ele virou um dos personagens ciganos mais conhecidos dos quadrinhos de super-heróis.
 E, no final, a resposta sobre o rosto dele. Segundo o homem que desenhou o Destino pela primeira vez, ela é bem mais perturbadora do que parece.
 
 _[Destino de costas, olhando pela janela do castelo]_
@@ -39,7 +44,7 @@ Então, antes disso, vamos abrir a história completa.
 
 ## CAPÍTULO 1 — O filho da bruxa
 
-_[planeta → zoom relâmpago na Europa → rótulo "Latvéria"]_
+_[planeta girando → CRASH na Europa → rótulo "Latvéria" com pop]_
 
 Latvéria. Um reino pequeno, escondido nos Alpes, no coração da Europa.
 Nos quadrinhos da Marvel, é ali que tudo começa.
@@ -47,6 +52,12 @@ Nos quadrinhos da Marvel, é ali que tudo começa.
 _[acampamento cigano à noite, fogueira, carroças]_
 
 Num acampamento de ciganos, longe dos castelos e dos nobres, nasce um menino chamado Victor von Doom.
+
+_[GRUA: do bebê no colo da mãe até o acampamento inteiro, pequeno, cercado de montanhas escuras]_
+
+É um povo que vive na estrada.
+Bem-vindo quando precisa curar alguém, e expulso quando deixa de ser útil.
+Essa desconfiança vai moldar tudo o que Victor se tornou.
 
 _[close de Werner + rótulo]_
 
@@ -60,7 +71,7 @@ Cynthia é uma feiticeira.
 E ela quer mais poder. Muito mais do que qualquer magia comum pode dar.
 Então ela faz algo que vai marcar a família para sempre: chama um demônio.
 
-_[fumaça vermelha; silhueta de Mefisto]_
+_[fumaça vermelha sobe pela tenda; DUTCH; silhueta de Mefisto com olhos acesos]_
 
 Mefisto. O senhor do inferno da Marvel.
 
@@ -78,21 +89,23 @@ _[acampamento de dia; Victor criança com o pai]_
 
 Os anos passam. Werner cria o filho sozinho.
 
-_[soldados chegando a cavalo]_
+_[MÃO-LENTE: lança de soldado em primeiro plano; cavalos chegando ao fundo]_
 
 Até que um dia, soldados aparecem no acampamento.
 A esposa do Barão, o nobre que manda na região, está doente. É câncer.
 E o Barão exige o melhor curandeiro da Latvéria.
 
-_[close do Barão + rótulo]_
+_[ESCALA: close do Barão + rótulo → recuo revela Werner pequeno, ajoelhado diante dele]_
 
 Werner sabe que não existe cura. Tenta mesmo assim.
 E a mulher morre.
 
+_[DUTCH no rosto do Barão, dedo para a lente]_
+
 O Barão não aceita. Para ele, o cigano não falhou. O cigano matou.
 Werner vira um homem caçado.
 
-_[tempestade de neve na montanha; pai carregando o filho]_
+_[GRUA: tempestade de neve; câmera sobe até o pai e o filho virarem dois pontos na montanha branca]_
 
 Ele pega o pequeno Victor e foge para as montanhas, no meio do inverno.
 Sem abrigo. Sem comida. Com os soldados no rastro.
@@ -102,7 +115,7 @@ _[amanhecer; neve parada; o menino sozinho]_
 Victor sobrevive à fuga.
 O pai, não. Werner morre de frio na neve.
 
-_[baú aberto; livros e objetos brilhando]_
+_[TRANSIÇÃO-MOV: a câmera desce pela neve e "atravessa" para dentro do baú; livros e objetos brilhando]_
 
 Sozinho, Victor encontra algo que a mãe deixou para trás: os instrumentos de magia dela.
 Livros, poções, segredos.
@@ -123,7 +136,7 @@ Victor cresce com raiva e com uma inteligência fora do comum.
 Estuda tudo: magia, ciência, máquinas.
 Usa as poções da mãe para enganar e roubar nobres corruptos.
 
-_[navio cruzando o oceano → Nova York]_
+_[planeta: linha pontilhada da Latvéria a Nova York; CRASH na cidade]_
 
 A fama do jovem gênio atravessa o oceano.
 Ele ganha uma bolsa de estudos na Universidade Empire State, em Nova York.
@@ -146,7 +159,7 @@ _[Reed apontando para a lousa; Victor de costas]_
 Reed olha os cálculos e vê um erro. Ele avisa.
 Victor ignora. Afinal, quem é Reed Richards para corrigir Victor von Doom?
 
-_[botão; luz forte; explosão]_
+_[MÃO-LENTE: dedo de Victor apertando o botão → SNAP no rosto → explosão com câmera tremendo]_
 
 A máquina é ligada.
 E explode.
@@ -174,7 +187,7 @@ Agora, de volta à neve.
 
 ## CAPÍTULO 4 — A máscara
 
-_[viagem: trilhas na montanha, vento; mosteiro no alto do Tibete]_
+_[GRUA de revelação: Victor pequeno na trilha → mosteiro gigante no alto das nuvens]_
 
 Humilhado, Victor larga tudo e viaja pelo mundo.
 Até chegar ao Tibete, no alto das montanhas.
@@ -186,7 +199,7 @@ Com eles, Victor aprende magia de verdade.
 E, junto com eles, constrói o que vai virar a sua identidade: uma armadura completa.
 E uma máscara de ferro.
 
-_[forja; metal em brasa; câmera avançando devagar]_
+_[forja; metal em brasa; câmera avançando devagar, ease-in até a máscara]_
 
 E aqui está um dos detalhes mais perturbadores dessa história.
 Numa das versões mais conhecidas, Victor não espera a máscara esfriar.
@@ -196,7 +209,7 @@ _[clarão; fumaça; silêncio]_
 
 O metal queima a pele. E o que era uma ferida vira uma ferida para sempre.
 
-_[Destino de máscara pela primeira vez, frontal, olhos acendendo]_
+_[pausa parada de 2 s → SNAP nos olhos acendendo pela primeira vez]_
 
 Quando ele se levanta, Victor von Doom não existe mais.
 Agora existe o Doutor Destino.
@@ -211,7 +224,7 @@ Destino volta para casa. Para a mesma Latvéria que caçou o pai dele.
 Mas não volta como fugitivo.
 Lidera uma revolução, derruba quem estava no poder e toma o trono.
 
-_[rei sentado no trono → troca instantânea com fumaça verde → Destino no trono]_
+_[rei sentado no trono → troca instantânea com fumaça verde → Destino no trono; ESCALA: recuo revela o salão cheio de Doombots]_
 
 O menino cigano agora é o dono do país.
 
@@ -228,12 +241,28 @@ Os crimes que comete fora da Latvéria não podem ser julgados.
 
 _[Destino com a mão no peito, solene]_
 
+_[torre do castelo desmoronando sobre rebeldes, câmera DUTCH]_
+
+E quem tenta tomar o trono dele descobre o preço.
+Quando o príncipe Rudolfo lidera uma rebelião, Destino derruba o próprio castelo em cima dos rebeldes.
+Quando o Caveira Vermelha invade a Latvéria enquanto ele está fora, Destino volta e retoma o país usando um raio encolhedor.
+
+_[Destino com a mão no peito, solene]_
+
 Tirano, sim. Mas um tirano com código de honra.
 O Destino sempre cumpre a palavra.
+
+_[menino ao lado do trono; Destino com a mão no ombro dele]_
+
+E, por trás da armadura, existe até um herdeiro.
+Kristoff, um menino da Latvéria que Destino adota e trata como filho.
+Um sucessor preparado para assumir a máscara, se um dia ela ficar vazia.
 
 _[revista antiga girando no ar: capa estilizada "Nº 5 — 1962", sem arte oficial]_
 
 Em julho de 1962, na revista do Quarteto Fantástico número 5, Stan Lee e Jack Kirby apresentam esse vilão pela primeira vez.
+A inspiração vem de um clássico: O Homem da Máscara de Ferro.
+E Kirby imaginava o Destino como a própria morte se aproximando, um cavaleiro de armadura que ninguém consegue parar.
 Ele sequestra a Mulher Invisível e obriga o resto da equipe a voltar no tempo para roubar o tesouro do pirata Barba Negra.
 
 A origem completa só viria dois anos depois, em 1964.
@@ -243,7 +272,7 @@ E, desde a primeira página, o alvo foi sempre o mesmo: Reed Richards.
 
 ## CAPÍTULO 6 — A dívida com o Diabo
 
-_[portal vermelho; Destino descendo escadas de pedra]_
+_[TRANSIÇÃO-MOV: a câmera mergulha no chão do castelo e sai num portal vermelho; Destino descendo escadas de pedra]_
 
 Mas Destino nunca esqueceu a segunda promessa.
 
@@ -271,19 +300,26 @@ O mesmo homem capaz de descer ao inferno por amor também é capaz de sacrificar
 
 ## CAPÍTULO 7 — Deus, herói e dono do mundo
 
-_[raio prateado atravessando o céu; Destino brilhando]_
+_[CRASH: raio prateado atravessando o céu; Destino brilhando]_
 
 Com o tempo, Destino só cresce.
 Nos anos 60, ele rouba o poder do Surfista Prateado.
 
-_[planetas e mundos se juntando; Destino num trono gigante no espaço]_
+_[GRUA cósmica: de Destino até mundos inteiros se juntando sob o trono gigante dele]_
 
 Em Guerras Secretas, de 2015, ele reconstrói o que restou do multiverso e se torna, literalmente, um deus.
 E quem o derruba? Reed Richards.
 
 _[Destino com armadura vermelha e dourada estilizada]_
 
-Depois disso, ele tenta algo que ninguém esperava: ser herói.
+_[duas silhuetas estilizadas, uma de capa vermelha e outra de teia, frente a frente com Destino]_
+
+Ele é tão grande que ultrapassou a própria Marvel.
+Em 1981, foi o vilão escolhido para o encontro entre Super-Homem e Homem-Aranha, os maiores heróis das duas editoras rivais.
+
+_[pausa]_
+
+Depois de Guerras Secretas, ele tenta algo que ninguém esperava: ser herói.
 Entre 2016 e 2018, assume o manto de Homem de Ferro.
 Não dura.
 
@@ -300,7 +336,7 @@ interpretado por Robert Downey Jr., o mesmo ator que foi o Homem de Ferro.
 
 ## FINAL — O rosto
 
-_[close lento da máscara, câmera avançando até os olhos]_
+_[GRUA reversa: do castelo inteiro, descendo, até o close lento da máscara (ease-in)]_
 
 Mas vamos voltar à pergunta do começo.
 O que tem embaixo da máscara?
@@ -312,7 +348,7 @@ _[desenho a lápis estilizado de uma mesa de desenhista; lápis traçando um ros
 Mas Jack Kirby, o homem que desenhou o Destino pela primeira vez, tinha uma resposta muito mais perturbadora.
 Para ele, a explosão deixou só uma cicatriz pequena. Uma marca minúscula, na bochecha.
 
-_[máscara se dissolve, revelando um rosto quase intacto com uma marca pequena]_
+_[pausa parada → máscara se dissolve, revelando um rosto quase intacto com uma marca pequena → SNAP na cicatriz]_
 
 E foi por causa dela, só dela, que Victor se escondeu atrás de uma armadura pelo resto da vida.
 
@@ -327,7 +363,7 @@ O orgulho que explodiu a máquina é o mesmo que forjou a máscara.
 
 ## ENCERRAMENTO + CTA
 
-_[Destino no trono; câmera recuando devagar pela sala]_
+_[Destino no trono; ESCALA: recuo longo pela sala até o castelo, a Latvéria e o planeta]_
 
 E você? Acha que o Doutor Destino é um vilão, ou o herói que ninguém entendeu?
 Deixa sua resposta nos comentários.
@@ -363,6 +399,12 @@ Me conta aí embaixo: qual vilão você quer ver aqui?
 | Liberta a alma da mãe em 1989, com o Doutor Estranho (_Triunfo e Tormento_) | **A conferir** (fato conhecido; o nome e o ano não estavam no trecho lido) | — |
 | Sacrifica Valéria, o amor da juventude, a demônios | Confirmado (resumo) | Wikipedia |
 | Rouba o poder do Surfista Prateado (FF #57–60, 1966–67) | Confirmado | Wikipedia |
+| Esmaga a rebelião do príncipe Rudolfo derrubando o próprio castelo sobre os rebeldes | Confirmado | Wikipedia |
+| Caveira Vermelha toma a Latvéria; Destino retoma com um raio encolhedor (Astonishing Tales #4) | Confirmado | Wikipedia |
+| Kristoff Vernard, filho adotivo e herdeiro | Confirmado (resumo) | Wikipedia |
+| Inspiração em "O Homem da Máscara de Ferro"; Kirby: a morte se aproximando | Confirmado | Wikipedia |
+| Vilão de Superman and Spider-Man (1981) | Confirmado | Wikipedia |
+| Um dos personagens romani mais visíveis dos quadrinhos de super-heróis | Confirmado | Wikipedia |
 | Guerras Secretas (2015): vira deus de um multiverso reconstruído; derrotado por Reed | Confirmado | Wikipedia |
 | Homem de Ferro em _Infamous Iron Man_ (2016–2018) | Confirmado | Wikipedia |
 | _One World Under Doom_ (2025): governa o planeta | Confirmado (resumo) | Wikipedia |
