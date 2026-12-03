@@ -26,6 +26,10 @@ Resumo para retomar o trabalho em qualquer sessão. Regras fixas em `REGRAS-DO-C
 | `blender/lib.py` | base: materiais, primitivas, tecido (capuz/capa), keyframes lineares, render (compatível com versões novas do Blender) |
 | `blender/model_sheet.py` | folha de modelo: `blender -b -P blender/model_sheet.py -- destino <saida> 100 [doombot\|lado_a_lado]` |
 | `blender/chars/destino.py` | Doutor Destino (aprovado, v3) e variante Doombot |
+| `blender/chars/humano.py` | construtor de humanos por ficha (cabelo, barba, roupa, acessórios, expressão, escala) |
+| `blender/chars/elenco.py` | fichas do elenco do EP01 (10 personagens) |
+| `blender/elenco_sheet.py` | foto de elenco + retratos: `blender -b -P blender/elenco_sheet.py -- <saida> 60` |
+| `agent/` + `.github/workflows/narrar.yml` | agente de narração Fish Audio (PT-BR) + transcrição palavra a palavra; `agent/extrair_narracao.py` gera `narracao/*.txt` do roteiro |
 | `blender/demos/camera_dinamica.py` | demo técnica: close nos olhos → grua revelando anel de Doombots → crash zoom com motion blur e dutch |
 | `episodios/ep01-doutor-destino/roteiro.md` | roteiro PT-BR com indicações de cena, marcas de câmera e checagem de fatos |
 | `episodios/ep01-doutor-destino/trilha.md` | plano de trilha: cues, desenho de som, sincronia, mixagem, lista de busca |
@@ -34,12 +38,14 @@ Resumo para retomar o trabalho em qualquer sessão. Regras fixas em `REGRAS-DO-C
 Branch de trabalho: `ep01-roteiro` (ainda não unido ao `main`).
 
 ## Pendências
-1. **Fatos "a conferir"** no roteiro: aviso do Reed + expulsão; nome/ano de *Triunfo e Tormento* (1989).
+1. ~~Fatos a conferir~~ — confirmados.
 2. **Aprovação final do roteiro** pelo dono.
-3. **Narração**: trazer para este repositório o agente de voz (Fish Audio) do Black Dossier, com os segredos
-   `FISH_API_KEY` e `FISH_VOICE_ID` configurados aqui; gerar narração por capítulo + transcrição palavra a palavra.
+3. **Narração**: agente pronto (branch `ep01-roteiro`; textos em `episodios/ep01-doutor-destino/narracao/`).
+   Falta: unir ao `main` (o GitHub só mostra a Action no branch principal) e o dono cadastrar neste repositório os
+   segredos `FISH_API_KEY` e `FISH_VOICE_ID` (voz em português).
 4. **Música**: depois da narração, o dono baixa 2–3 opções por cue (lista em `trilha.md`) e envia.
-5. **Modelagem** do elenco e dos cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
+5. **Modelagem**: elenco v1 pronto para aprovação (`referencias/elenco_ep01_v1.jpg`). Faltam Mefisto, Doutor Estranho
+   e figurantes, e todos os **cenários**. Lista original: elenco e cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
    Barão, soldados, Reed jovem, monges, Mefisto, Doutor Estranho, Valéria, Kristoff, figurantes; acampamento,
    montanha nevada, castelo, universidade/laboratório, mosteiro + forja, praça, portal do inferno, espaço).
 6. **Lista de planos** (`episode.json`) ancorada na transcrição; câmera gerada a partir dela.

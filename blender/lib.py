@@ -96,7 +96,8 @@ def tube(points, radius, m=None, name=None, parent=None):
     if m:
         cu.materials.append(m)
     if parent:
-        o.parent = parent
+        bpy.context.view_layer.update()
+        o.parent = parent; o.matrix_parent_inverse = parent.matrix_world.inverted()
     return o
 
 
@@ -104,7 +105,9 @@ def empty(name, loc=(0, 0, 0), parent=None):
     o = bpy.data.objects.new(name, None); o.location = loc
     bpy.context.collection.objects.link(o)
     if parent:
-        o.parent = parent
+        bpy.context.view_layer.update()
+        o.parent = parent; o.matrix_parent_inverse = parent.matrix_world.inverted()
+    bpy.context.view_layer.update()
     return o
 
 
