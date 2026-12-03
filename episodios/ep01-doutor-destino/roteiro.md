@@ -19,26 +19,24 @@ Perguntas abertas no gancho (e onde são respondidas):
 _[espaço → Terra → castelo no alto das montanhas → TRANSIÇÃO-MOV: a câmera atravessa a janela e desce até Destino no trono]_
 
 Ele governa um país inteiro e não pode ser preso em lugar nenhum do mundo.
-Já roubou o poder de um ser cósmico. Já se tornou deus de um universo inteiro.
-E durante anos, numa noite específica, ele desceu ao inferno para enfrentar o próprio Diabo.
+Já roubou o poder de um ser cósmico. Já virou deus de um universo inteiro.
+E, durante anos, desceu ao inferno para enfrentar o próprio Diabo.
 
 _[SNAP nos olhos da máscara; os olhos acendem]_
 
-Mas o homem mais temido da Marvel esconde um segredo atrás daquela máscara de ferro.
-E existe uma pergunta que quase ninguém faz: o que, exatamente, tem embaixo dela?
+Mas o homem mais temido da Marvel esconde um segredo atrás da máscara de ferro.
+O que, exatamente, tem embaixo dela?
 
 _[sequência rápida: acampamento cigano, Reed jovem, máquina explodindo, monges na neve]_
 
-Hoje você vai descobrir como um menino cigano, órfão e caçado, virou o Doutor Destino.
+Hoje você vai descobrir que acordo a mãe dele fez com um demônio.
 Por que ele odeia o Senhor Fantástico há mais de sessenta anos.
-Que acordo a mãe dele fez com um demônio.
-E como ele virou um dos personagens ciganos mais conhecidos dos quadrinhos de super-heróis.
-E, no final, a resposta sobre o rosto dele. Segundo o homem que desenhou o Destino pela primeira vez, ela é bem mais perturbadora do que parece.
+E, no final, a resposta sobre o rosto dele. Ela é mais perturbadora do que parece.
 
 _[Destino de costas, olhando pela janela do castelo]_
 
-Daqui a poucos dias ele chega aos cinemas com o rosto de Robert Downey Jr.
-Então, antes disso, vamos abrir a história completa.
+Em poucos dias, ele chega aos cinemas com o rosto de Robert Downey Jr.
+Antes disso, vamos abrir a história completa.
 
 ---
 
@@ -404,7 +402,6 @@ Me conta aí embaixo: qual vilão você quer ver aqui?
 | Kristoff Vernard, filho adotivo e herdeiro | Confirmado (resumo) | Wikipedia |
 | Inspiração em "O Homem da Máscara de Ferro"; Kirby: a morte se aproximando | Confirmado | Wikipedia |
 | Vilão de Superman and Spider-Man (1981) | Confirmado | Wikipedia |
-| Um dos personagens romani mais visíveis dos quadrinhos de super-heróis | Confirmado | Wikipedia |
 | Guerras Secretas (2015): vira deus de um multiverso reconstruído; derrotado por Reed | Confirmado | Wikipedia |
 | Homem de Ferro em _Infamous Iron Man_ (2016–2018) | Confirmado | Wikipedia |
 | _One World Under Doom_ (2025): governa o planeta | Confirmado (resumo) | Wikipedia |
