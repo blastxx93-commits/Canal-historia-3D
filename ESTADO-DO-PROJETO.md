@@ -37,14 +37,14 @@ Resumo para retomar o trabalho em qualquer sessão. Regras fixas em `REGRAS-DO-C
 | `episodios/ep01-doutor-destino/trilha.md` | plano de trilha: cues, desenho de som, sincronia, mixagem, lista de busca |
 | `referencias/` | análises das duas referências e folhas de aprovação (Destino v3, Destino × Doombot) |
 
-Branch de trabalho: `ep01-roteiro` (ainda não unido ao `main`).
+Branch de trabalho: `ep01-roteiro`; unido ao `main` em 04/12/2026 (avanço direto) com autorização do dono.
 
 ## Pendências
 1. ~~Fatos a conferir~~ — confirmados.
 2. **Aprovação final do roteiro** pelo dono.
 3. **Narração**: agente pronto (branch `ep01-roteiro`; textos em `episodios/ep01-doutor-destino/narracao/`).
-   Falta: unir ao `main` (o GitHub só mostra a Action no branch principal) e o dono cadastrar neste repositório os
-   segredos `FISH_API_KEY` e `FISH_VOICE_ID` (voz em português).
+   Já no `main`; dono informou que cadastrou `FISH_API_KEY` e `FISH_VOICE_ID`. Próximo: rodar a Action
+   "Gerar narração" (primeiro só `ch00_gancho` para aprovar a voz). Resultado vai para o branch `assets`.
 4. **Música**: depois da narração, o dono baixa 2–3 opções por cue (lista em `trilha.md`) e envia.
 5. **Modelagem**: elenco **aprovado** (`referencias/elenco_ep01_v1.jpg`). Cenário 1/8 pronto para aprovação: acampamento
    noite/dia (`referencias/cenario_acampamento_v1.jpg`). Faltam Mefisto, Doutor Estranho, figurantes e os outros **cenários**. Lista original: elenco e cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
@@ -53,4 +53,4 @@ Branch de trabalho: `ep01-roteiro` (ainda não unido ao `main`).
 6. **Lista de planos** (`episode.json`) ancorada na transcrição; câmera gerada a partir dela.
 7. **Teste de render no PC do dono** para medir o tempo por frame em 1080p.
 8. **Nome do canal**.
-9. Unir `ep01-roteiro` ao `main` quando o dono aprovar.
+9. ~~Unir `ep01-roteiro` ao `main`~~ — feito.
