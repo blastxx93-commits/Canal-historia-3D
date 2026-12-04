@@ -297,7 +297,7 @@ def check_fala(path, texto, model):
         if ouvido and all(w in perto or w.isdigit() for w in ouvido):
             continue
         antes = [w for w in ouvidas if w[2] <= t0 + 0.05 and t0 - w[2] < 0.6]
-        if antes and re.search(r"\d", antes[-1][0]):
+        if antes and (re.search(r"\d", antes[-1][0]) or sum(1 for w in ouvidas if w[1:3] == antes[-1][1:3]) > 1):
             continue   # cauda de número longo ("mil novecentos e sessenta e dois"): a transcrição corta a palavra antes
         out.append(("crítico" if t1 - t0 >= 0.3 else "aviso", t0,
                     f"som fora do texto ({t1 - t0:.2f} s){': ouvido «' + ' '.join(ouvido) + '»' if ouvido else ''}"

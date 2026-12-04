@@ -1,6 +1,6 @@
 {
  "capitulo": "ch02_a_noite_na_neve",
- "duracao": 70.46,
+ "duracao": 70.38,
  "nota": "gerado por agent/gerar_planos.py",
  "planos": [
   {
@@ -239,7 +239,7 @@
    "id": "C2_07",
    "inicio": 52,
    "cenario": "castelo:trono",
-   "nota": "O barão não aceita. Para ele, o cigano não falhou. — dutch",
+   "nota": "O barão não aceita. Para ele o cigano não falhou. — dutch",
    "personagens": [
     {
      "nome": "barao",
@@ -697,7 +697,7 @@
    "id": "C2_18",
    "inicio": 123,
    "cenario": "acampamento:noite",
-   "nota": "E ali, um menino órfão faz duas promessas. — push",
+   "nota": "E ali um menino órfão faz duas promessas. — push",
    "personagens": [
     {
      "nome": "victor_crianca",
@@ -806,7 +806,7 @@
    "id": "C2_21",
    "inicio": 145,
    "cenario": "laboratorio:normal",
-   "nota": "Só que para isso, ele vai precisar de muito mais do que magia. — recua",
+   "nota": "Só que para isso ele vai precisar de muito mais do que magia. — recua",
    "personagens": [],
    "eventos": [],
    "camera": [

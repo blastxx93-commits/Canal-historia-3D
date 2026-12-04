@@ -1,6 +1,6 @@
 {
  "capitulo": "ch05_o_trono_da_latveria",
- "duracao": 113.74,
+ "duracao": 113.78,
  "nota": "gerado por agent/gerar_planos.py",
  "planos": [
   {
@@ -159,7 +159,7 @@
    "id": "C5_05",
    "inicio": 30,
    "cenario": "castelo:trono",
-   "nota": "O menino se gana agora é o dono do país, — escala",
+   "nota": "O menino se gano agora é o dono do país. — escala",
    "personagens": [
     {
      "nome": "destino",
@@ -221,7 +221,7 @@
    "id": "C5_06",
    "inicio": 40,
    "cenario": "vila:dia",
-   "nota": "e governa do jeito dele. — push",
+   "nota": "E governa do jeito dele. — push",
    "personagens": [],
    "eventos": [],
    "camera": [
@@ -403,7 +403,7 @@
    "id": "C5_12",
    "inicio": 100,
    "cenario": "castelo:exterior",
-   "nota": "Quando o príncipe Rodolfo Lidera uma rebelião, destino derruba o próprio castelo em cima — crash",
+   "nota": "Quando o príncipe Rodolfo lidera uma rebelião, destino derruba o próprio castelo em cima — crash",
    "personagens": [],
    "eventos": [
     {
@@ -503,7 +503,7 @@
    "id": "C5_14",
    "inicio": 137,
    "cenario": "castelo:trono",
-   "nota": "Tirano, sim, mas um tirano com código de honra. — grua_sobe",
+   "nota": "Tirano, sim, mas um tirano com código de honra, — grua_sobe",
    "personagens": [
     {
      "nome": "destino",
@@ -535,7 +535,7 @@
    "id": "C5_15",
    "inicio": 146,
    "cenario": "castelo:trono",
-   "nota": "O destino sempre cumpre a palavra. — parado",
+   "nota": "o destino sempre cumpre a palavra. — parado",
    "personagens": [
     {
      "nome": "destino",
@@ -843,7 +843,7 @@
    "id": "C5_22",
    "inicio": 220,
    "cenario": "montanha:tempestade",
-   "nota": "E Kirby imaginava o destino como a própria morte se aproximando um cavaleiro de — parado",
+   "nota": "E Kirby imaginava o destino como a própria morte se aproximando, um cavaleiro de — parado",
    "personagens": [
     {
      "nome": "destino",

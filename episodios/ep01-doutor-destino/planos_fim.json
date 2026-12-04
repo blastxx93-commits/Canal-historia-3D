@@ -1,13 +1,13 @@
 {
  "capitulo": "ch09_encerramento_cta",
- "duracao": 16.26,
+ "duracao": 16.76,
  "nota": "gerado por agent/gerar_planos.py",
  "planos": [
   {
    "id": "FI_01",
    "inicio": 0,
    "cenario": "castelo:trono",
-   "nota": "E você, acha que o doutor destino é um vilão, ou o herói que — deriva",
+   "nota": "E você? Acha que o doutor destino é um vilão, ou o herói que — deriva",
    "personagens": [
     {
      "nome": "destino",
@@ -99,7 +99,7 @@
    "id": "FI_04",
    "inicio": 35,
    "cenario": "espaco:orbita",
-   "nota": "Me conta aí embaixo qual vilão você quer vir aqui. — escala",
+   "nota": "Me conta aí embaixo, qual vilão você quer ver aqui. — escala",
    "personagens": [],
    "eventos": [],
    "camera": [
