@@ -15,9 +15,9 @@ on:
         required: false
         default: ""
       speed:
-        description: "Velocidade da voz (1.0 = normal)"
+        description: "Velocidade da voz (0.85 = padrão do canal; 1.0 = normal da Fish)"
         required: false
-        default: "1.0"
+        default: "0.85"
       tentativas:
         description: "Máximo de gerações por capítulo se houver defeito (cada uma gasta créditos)"
         required: false

@@ -26,6 +26,7 @@ if fundo > -62:
     limiar = 10 ** ((fundo + 16) / 20)
     filtros.append(f"agate=threshold={limiar:.5f}:ratio=4:range=0.02:attack=4:release=150:knee=3")
 filtros += ["silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.25",
-            "areverse", "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.25", "areverse"]
+            "areverse", "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.25", "areverse",
+            "adelay=250|250", "apad=pad_dur=0.3"]  # respiro fixo: 0,25 s antes da primeira palavra, 0,3 s no fim
 subprocess.run([FF, "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "44100", "-af", ",".join(filtros), dst], check=True)
 print(f"limpo: {dst} (fundo antes {fundo:.0f} dB{', redução de ruído aplicada' if fundo > -62 else ''})")

@@ -36,5 +36,8 @@
   (palavras puladas, repetidas, trocadas, mal pronunciadas, esticadas, ritmo) contra o roteiro.
 - Capítulo com defeito crítico é gerado de novo (até 3 vezes) e fica a melhor versão. O que continuar com defeito
   é revisado pelo Claude e corrigido (dicionário de pronúncia, ajuste de texto ou nova geração) antes da montagem.
+- Voz do canal: **NARRADOR** da biblioteca da Fish (`d0a1020822f64d07905bd4f4cb37fba9`), velocidade **0,85**
+  (~155 palavras/min). A chave da Fish fica no ambiente da sessão; a narração pode rodar aqui ou na Action.
+- Evitar frases que, faladas rápido, viram outra coisa (ex.: "que acordo a mãe" soa "que a corda mãe").
 - Nomes difíceis vão no `episodios/<ep>/pronuncia.json` (grafia fonética só para a voz; o roteiro não muda).
 - Relatório em `qc/` no branch `assets`, junto com os áudios.

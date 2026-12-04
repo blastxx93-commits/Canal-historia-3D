@@ -8,7 +8,7 @@ inclinado), **MÃO-LENTE** (objeto apontado para a lente), **TRANSIÇÃO-MOV** (
 Sem marca = câmera base (lenta e constante, com ângulo variado).
 
 Perguntas abertas no gancho (e onde são respondidas):
-1. Que acordo a mãe dele fez com um demônio? → Cap. 1 e Cap. 6
+1. Que pacto a mãe dele fez com um demônio? → Cap. 1 e Cap. 6
 2. Por que ele odeia o Senhor Fantástico? → Cap. 3
 3. **O que tem embaixo da máscara?** (a maior virada) → Final
 
@@ -29,7 +29,7 @@ O que, exatamente, tem embaixo dela?
 
 _[sequência rápida: acampamento cigano, Reed jovem, máquina explodindo, monges na neve]_
 
-Hoje você vai descobrir que acordo a mãe dele fez com um demônio.
+Hoje você vai descobrir que pacto a mãe dele fez com um demônio.
 Por que ele odeia o Senhor Fantástico há mais de sessenta anos.
 E, no final, a resposta sobre o rosto dele. Ela é mais perturbadora do que parece.
 
