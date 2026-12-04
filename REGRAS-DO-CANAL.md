@@ -31,6 +31,9 @@
 - Plano completo do EP01 em `episodios/ep01-doutor-destino/trilha.md`.
 
 ## Narração (vozes de IA têm falhas)
+- **Gerar sempre FRASE POR FRASE** (`agent/narrar_frases.py`): gerações longas da Fish inventam risadas, balbucios e
+  sílabas entre as frases. Cada frase ganha até 6 tomadas e fica a mais limpa; as frases são unidas com pausas fixas.
+- O QC reprova **som fora do texto** (energia onde não há palavra do roteiro) — foi o defeito que passou no gancho v1.
 - **Toda narração passa pelo controle de qualidade antes de ser usada** (`agent/qc_loop.py`, automático na Action
   "Gerar narração"): limpeza (estalos, chiado, zumbido, silêncio sobrando) + checagem de som e de fala
   (palavras puladas, repetidas, trocadas, mal pronunciadas, esticadas, ritmo) contra o roteiro.

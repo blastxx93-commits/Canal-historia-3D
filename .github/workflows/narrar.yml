@@ -19,9 +19,9 @@ on:
         required: false
         default: "0.85"
       tentativas:
-        description: "Máximo de gerações por capítulo se houver defeito (cada uma gasta créditos)"
+        description: "Máximo de tomadas por frase se houver defeito (cada uma gasta créditos)"
         required: false
-        default: "3"
+        default: "6"
 
 permissions:
   contents: write
@@ -42,7 +42,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests imageio-ffmpeg faster-whisper==1.1.1 librosa num2words
-      - name: Narrar
+      - name: Narrar frase por frase (várias tomadas, fica a mais limpa)
         working-directory: main
         env:
           FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
@@ -51,21 +51,20 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p "../out/${{ inputs.episode }}"
-          set -o pipefail
-          python3 agent/tts.py "${{ inputs.episode }}" --out ../out --only "${{ inputs.only }}" --speed "${{ inputs.speed }}" 2>&1 | tee "../out/${{ inputs.episode }}/tts_log.txt"
-      - name: Limpar e checar (refaz o que tiver defeito)
+          for f in episodios/${{ inputs.episode }}/narracao/*.txt; do
+            c=$(basename "$f" .txt)
+            if [ -n "${{ inputs.only }}" ] && ! echo ",${{ inputs.only }}," | grep -q ",$c,"; then continue; fi
+            python3 agent/narrar_frases.py "${{ inputs.episode }}" "$c" --out ../out --speed "${{ inputs.speed }}" \
+              --tomadas "${{ inputs.tentativas }}" --min_tomadas 1 2>&1 | tee -a "../out/${{ inputs.episode }}/tts_log.txt"
+          done
+      - name: Checar (som fora do texto, palavras, ruído)
         if: ${{ hashFiles(format('out/{0}/narration_audio/*.flac', inputs.episode)) != '' }}
         working-directory: main
-        env:
-          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
-          FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID }}
-          FISH_MODEL: ${{ vars.FISH_MODEL }}
         continue-on-error: true
         run: |
-          set -o pipefail
-          python3 agent/qc_loop.py "${{ inputs.episode }}" --out ../out --only "${{ inputs.only }}" \
-            --tentativas "${{ inputs.tentativas }}" --speed "${{ inputs.speed }}" 2>&1 | tee "../out/${{ inputs.episode }}/qc_log.txt"
-          cat "../out/${{ inputs.episode }}/qc/qc_resumo.md" >> "$GITHUB_STEP_SUMMARY" || true
+          python3 agent/checar_narracao.py "../out/${{ inputs.episode }}/narration_audio" "episodios/${{ inputs.episode }}/narracao" \
+            "../out/${{ inputs.episode }}/qc" --pron "episodios/${{ inputs.episode }}/pronuncia.json" --so "${{ inputs.only }}"
+          cat ../out/${{ inputs.episode }}/qc/qc_*.md >> "$GITHUB_STEP_SUMMARY" || true
       - name: Transcrever (tempo de cada palavra)
         if: ${{ hashFiles(format('out/{0}/audio/*.mp3', inputs.episode)) != '' }}
         run: python3 main/agent/transcribe.py "out/${{ inputs.episode }}/audio" "out/${{ inputs.episode }}/words"

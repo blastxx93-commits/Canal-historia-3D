@@ -269,6 +269,36 @@ def check_fala(path, texto, model):
             if wpm > 215 or wpm < 100:
                 out.append(("aviso", f[0][1], f"ritmo {'rápido' if wpm > 215 else 'lento'} ({wpm:.0f} palavras/min)"))
     ritmo = len(ouvidas) / (ouvidas[-1][2] - ouvidas[0][1]) * 60 if len(ouvidas) > 2 else 0
+    # som FORA das palavras: risada, balbucio, sílabas inventadas pela voz entre as frases (a transcrição ignora isso)
+    hop = 160
+    fr = np.lib.stride_tricks.sliding_window_view(np.pad(y16, (320, 320)), 640)[::hop]
+    nv = db(np.sqrt((fr ** 2).mean(axis=1)))
+    tt = np.arange(len(nv)) * hop / 16000
+    dentro = np.zeros(len(tt), bool)
+    for _, s, e, _ in ouvidas:
+        dentro |= (tt >= s - 0.12) & (tt <= e + 0.12)
+    fora = (nv > -36) & ~dentro
+    i = 0
+    while i < len(tt):
+        if not fora[i]:
+            i += 1; continue
+        j = i
+        while j < len(tt) and fora[j:j + 6].any():
+            j += 1
+        t0, t1 = tt[i], tt[j - 1]; i = j
+        if t1 - t0 < 0.15:
+            continue
+        # re-escuta isolada: se for só o fim de uma palavra do roteiro (ex.: número longo), descarta
+        clip = np.concatenate([np.zeros(8000, np.float32), y16[int(t0 * 16000): int(t1 * 16000) + 1], np.zeros(8000, np.float32)])
+        sg, _ = (segunda() if a.modelo2 else model).transcribe(clip, language=a.lang, vad_filter=False,
+                                                              condition_on_previous_text=False)
+        ouvido = [norm(w) for w in " ".join(x.text for x in sg).split() if norm(w)]
+        perto = {norm(w[0]) for w in ouvidas if abs(w[1] - t0) < 3}
+        if ouvido and all(w in perto or w.isdigit() for w in ouvido):
+            continue
+        out.append(("crítico" if t1 - t0 >= 0.3 else "aviso", t0,
+                    f"som fora do texto ({t1 - t0:.2f} s){': ouvido «' + ' '.join(ouvido) + '»' if ouvido else ''}"
+                    " — risada/balbucio/sílaba inventada"))
     # 2ª opinião: cada crítico de fala é re-ouvido por um transcritor maior, só no trecho; se ele ouvir o roteiro, cai
     final = []
     for item in out:

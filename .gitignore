@@ -7,3 +7,4 @@
 out/
 render/
 __pycache__/
+*.mp3
