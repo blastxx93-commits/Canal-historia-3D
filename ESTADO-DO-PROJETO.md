@@ -32,6 +32,8 @@ Resumo para retomar o trabalho em qualquer sessão. Regras fixas em `REGRAS-DO-C
 | `agent/` + `.github/workflows/narrar.yml` | agente de narração Fish Audio (PT-BR) + transcrição palavra a palavra; `agent/extrair_narracao.py` gera `narracao/*.txt` do roteiro |
 | `blender/cenarios/acampamento.py` | acampamento cigano, `build("noite"\|"dia")`: tendas em cúpula, carroça-casa, fogueira e lanternas com tremulação, pinheiros, montanhas, céu |
 | `blender/cenario_preview.py` | prévia de cenário em 3 ângulos com personagens: `blender -b -P blender/cenario_preview.py -- acampamento noite <saida> 40` |
+| `agent/checar_narracao.py`, `agent/limpar_narracao.py`, `agent/qc_loop.py` | controle de qualidade da narração: limpa, checa som e fala contra o roteiro, refaz capítulo com defeito; relatório em `qc/` |
+| `episodios/<ep>/pronuncia.json` | grafias fonéticas para a voz (nomes estrangeiros) |
 | `blender/demos/camera_dinamica.py` | demo técnica: close nos olhos → grua revelando anel de Doombots → crash zoom com motion blur e dutch |
 | `episodios/ep01-doutor-destino/roteiro.md` | roteiro PT-BR com indicações de cena, marcas de câmera e checagem de fatos |
 | `episodios/ep01-doutor-destino/trilha.md` | plano de trilha: cues, desenho de som, sincronia, mixagem, lista de busca |

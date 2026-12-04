@@ -29,3 +29,12 @@
   Crédito de cada faixa em `creditos.csv`.
 - Volume final: -14 LUFS, pico -1 dBTP. Silêncio é usado como efeito antes das grandes revelações.
 - Plano completo do EP01 em `episodios/ep01-doutor-destino/trilha.md`.
+
+## Narração (vozes de IA têm falhas)
+- **Toda narração passa pelo controle de qualidade antes de ser usada** (`agent/qc_loop.py`, automático na Action
+  "Gerar narração"): limpeza (estalos, chiado, zumbido, silêncio sobrando) + checagem de som e de fala
+  (palavras puladas, repetidas, trocadas, mal pronunciadas, esticadas, ritmo) contra o roteiro.
+- Capítulo com defeito crítico é gerado de novo (até 3 vezes) e fica a melhor versão. O que continuar com defeito
+  é revisado pelo Claude e corrigido (dicionário de pronúncia, ajuste de texto ou nova geração) antes da montagem.
+- Nomes difíceis vão no `episodios/<ep>/pronuncia.json` (grafia fonética só para a voz; o roteiro não muda).
+- Relatório em `qc/` no branch `assets`, junto com os áudios.

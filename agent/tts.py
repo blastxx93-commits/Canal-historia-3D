@@ -9,7 +9,7 @@ with the channel voice. Writes:
 Needs env FISH_API_KEY and FISH_VOICE_ID (GitHub secrets); optional FISH_MODEL (default s2.1-pro).
 Uso: python3 agent/tts.py ep01-doutor-destino [--out assets_out] [--only ch00_hook,ch03] [--speed 1.0]
 """
-import argparse, glob, os, shutil, subprocess, sys, time
+import argparse, glob, json, os, re, shutil, subprocess, sys, time
 import requests
 
 
@@ -19,6 +19,13 @@ def ffmpeg():
         return exe
     import imageio_ffmpeg
     return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def aplicar_pronuncia(text, pron):
+    """Troca grafias que a voz lê errado por grafias fonéticas (episodios/<ep>/pronuncia.json)."""
+    for k in sorted(pron, key=len, reverse=True):
+        text = re.sub(r"(?<![\wÀ-ÿ])" + re.escape(k) + r"(?![\wÀ-ÿ])", pron[k], text)
+    return text
 
 
 def synth(key, voice, model, text, speed):
@@ -56,11 +63,15 @@ def main():
     small = os.path.join(a.out, a.episode, "audio")
     os.makedirs(full, exist_ok=True); os.makedirs(small, exist_ok=True)
     ff = ffmpeg()
+    pron_path = os.path.join("episodios", a.episode, "pronuncia.json")
+    pron = json.load(open(pron_path, encoding="utf-8")) if os.path.exists(pron_path) else {}
+    falado = os.path.join(a.out, a.episode, "texto_falado"); os.makedirs(falado, exist_ok=True)
     for t in texts:
         name = os.path.splitext(os.path.basename(t))[0]
         if only and name not in only:
             continue
-        text = open(t).read().strip()
+        text = aplicar_pronuncia(open(t, encoding="utf-8").read().strip(), pron)
+        open(os.path.join(falado, name + ".txt"), "w", encoding="utf-8").write(text)
         wav = synth(key, voice, model, text, a.speed)
         tmp = os.path.join(full, name + ".wav")
         open(tmp, "wb").write(wav)
