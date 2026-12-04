@@ -27,4 +27,12 @@ ELENCO = {
                      cor_roupa="#2E7D4F", cor_roupa2="#D9A93A", expressao="sorriso"),
     "valeria": dict(pele="#EDB792", cabelo="coque", cor_cabelo="#6B3B22", roupa="vestido", cor_roupa="#7A2E4A",
                     cor_roupa2="#E9D9B8", acessorios=["brincos"], expressao="triste"),
+    "estranho": dict(pele="#EDB792", cabelo="penteado", cor_cabelo="#2A2220", grisalho=True, barba="cavanhaque",
+                     cor_barba="#2A2220", roupa="manto", cor_roupa="#1F3A7A", cor_roupa2="#B8322C",
+                     acessorios=["xale", "medalhao"], cor_acessorio="#B8322C", expressao="serio"),
+    "rei": dict(pele="#EDB792", cabelo="lados", cor_cabelo="#D8D2C4", barba="cheia", cor_barba="#E2DCCF",
+                roupa="casaco", cor_roupa="#4A2A6A", cor_roupa2="#D9A93A", acessorios=["gola_pele", "corrente"],
+                expressao="neutro"),
+    "aldeao": dict(pele="#E0A47C", cabelo="curto", cor_cabelo="#4A3020", roupa="tunica", cor_roupa="#7A6A4A",
+                   cor_roupa2="#3A2A20", acessorios=["colete"], cor_acessorio="#5A3E2A", expressao="neutro"),
 }

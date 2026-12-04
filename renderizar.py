@@ -14,7 +14,8 @@ import argparse, glob, json, os, platform, shutil, subprocess, sys, time
 ap = argparse.ArgumentParser()
 ap.add_argument("episodio"); ap.add_argument("parte", help="nome da lista: planos_<parte>.json (ex.: gancho)")
 ap.add_argument("--blender", default=""); ap.add_argument("--assets", default="")
-ap.add_argument("--qualidade", choices=["final", "previa"], default="final")
+ap.add_argument("--qualidade", choices=["final", "rapida", "previa"], default="rapida",
+                help="final = 1080p (lento em notebook); rapida = 720p sem desfoque de movimento; previa = 640x360")
 ap.add_argument("--capitulo", default="", help="nome do áudio (padrão: o 'capitulo' da lista)")
 a = ap.parse_args()
 RAIZ = os.path.dirname(os.path.abspath(__file__))
@@ -44,7 +45,7 @@ narracao = os.path.join(assets, a.episodio, "narration_audio", f"{cap}.flac")
 for f in (palavras, narracao):
     if not os.path.exists(f):
         sys.exit(f"Não achei {f}. Baixe o branch 'assets' para {assets} (ou use --assets).")
-pct, samples = (100, 48) if a.qualidade == "final" else (33, 10)
+pct, samples, extra = {"final": (100, 48, []), "rapida": (67, 12, ["--sem-blur"]), "previa": (33, 10, ["--sem-blur"])}[a.qualidade]
 saida = os.path.join(RAIZ, "render", a.episodio, a.parte, a.qualidade)
 os.makedirs(saida, exist_ok=True)
 
@@ -57,8 +58,8 @@ for p in dados["planos"]:
             print(f"{p['id']}: já pronto, pulando"); continue
     t0 = time.time()
     subprocess.run([BL, "-b", "-P", os.path.join(RAIZ, "blender", "render_plano.py"), "--", planos_arq, p["id"],
-                    palavras, saida, str(pct), str(samples)], check=True,
-                   stdout=subprocess.DEVNULL if a.qualidade == "final" else None)
+                    palavras, saida, str(pct), str(samples)] + extra, check=True,
+                   stdout=subprocess.DEVNULL)
     n = json.load(open(info))["frames"]; feitos += n
     print(f"{p['id']}: {n} frames em {time.time() - t0:.0f} s ({(time.time() - t0) / n:.1f} s/frame)", flush=True)
 

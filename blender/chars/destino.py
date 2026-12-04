@@ -19,10 +19,15 @@ PAL_BOT = {
     "metal_dk": "#353C45", "slot": "#121418", "gold": "#7D848D", "eye": "#FF3B30", "belt": "#2E3238",
 }
 
+PAL_FERRO = {   # fase "Homem de Ferro" (2016–2018): armadura vermelha e dourada estilizada, capuz escuro
+    "hood": "#2A1416", "hood_in": "#0E0808", "tunic": "#8E1B1F", "metal": "#B3262B",
+    "metal_dk": "#7A1A1E", "slot": "#1A0E0E", "gold": "#E2B43F", "eye": "#BFE9FF", "belt": "#D9A93A",
+}
+
 
 def build(loc=(0, 0, 0), name="DST", variant="destino"):
     bot = variant == "doombot"
-    P = PAL_BOT if bot else PAL
+    P = PAL_BOT if bot else (PAL_FERRO if variant == "destino_ferro" else PAL)
     M = {k: mat(f"{name}_{k}", v, rough=0.85) for k, v in P.items()}
     M["metal"] = mat(f"{name}_metalS", P["metal"], rough=0.45 if bot else 0.55, metal=0.0)
     M["metal_dk"] = mat(f"{name}_metaldkS", P["metal_dk"], rough=0.6, metal=0.0)

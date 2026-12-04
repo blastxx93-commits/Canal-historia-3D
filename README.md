@@ -38,17 +38,19 @@ Faça uma vez:
 3. Baixe o projeto e os áudios (duas pastas lado a lado):
    ```
    cd $HOME\Documents
-   git clone https://github.com/blastxx93-commits/canal-historia-3d
-   git clone -b assets --single-branch https://github.com/blastxx93-commits/canal-historia-3d canal-historia-3d-assets
+   git clone https://github.com/blastxx93-commits/Canal-historia-3D canal-historia-3d
+   git clone -b assets --single-branch https://github.com/blastxx93-commits/Canal-historia-3D canal-historia-3d-assets
    ```
 
 Para renderizar:
 ```
 cd $HOME\Documents\canal-historia-3d
 git pull
-python renderizar.py ep01-doutor-destino gancho --qualidade previa --blender "C:\Blender-4.0.2\blender.exe"
 python renderizar.py ep01-doutor-destino gancho --blender "C:\Blender-4.0.2\blender.exe"
 ```
-- `previa` = 640x360, rápido, para conferir. Sem `--qualidade` = final em 1080p.
+- Padrão = `rapida` (1280x720, sem desfoque de movimento): é o modo para notebook. `--qualidade final` = 1080p
+  (lento em placa integrada). `--qualidade previa` = 640x360, só para conferir.
+- Para os áudios novos: `cd ..\canal-historia-3d-assets; git pull; cd ..\canal-historia-3d`.
+- Deixe o notebook **na tomada**, em modo **Desempenho máximo** (Configurações > Sistema > Energia).
 - O script mostra o tempo por frame de cada plano; se for interrompido, rode de novo que ele continua de onde parou.
 - O vídeo sai em `render\ep01-doutor-destino\gancho_final.mp4`.

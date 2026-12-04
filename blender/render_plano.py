@@ -63,7 +63,7 @@ def ev_pos(v):
 pers = {}
 for i, c in enumerate(P.get("personagens", [])):
     nome = f"P{i}"
-    if c["nome"] in ("destino", "doombot"):
+    if c["nome"] in ("destino", "doombot", "destino_ferro"):
         r = destino.build(tuple(ev_pos(c["loc"])), name=nome, variant=c["nome"])
     else:
         ficha = dict(ELENCO[c["nome"]]); ficha.update(c.get("ficha", {}))
@@ -77,7 +77,7 @@ bpy.context.view_layer.update()
 # piscadas automáticas (a cada 2,5–4,5 s) em todos os humanos
 random.seed(hash(PID) % 1000)
 for chave, (nome, r, c) in pers.items():
-    if c["nome"] in ("destino", "doombot"):
+    if c["nome"] in ("destino", "doombot", "destino_ferro"):
         continue
     f = random.randint(10, 40)
     while f < N - 4:
@@ -167,12 +167,22 @@ for idb in (cam, cam.data):
         for kp in fc.keyframe_points:
             kp.interpolation, kp.easing = curvas.get(int(round(kp.co.x)), ("LINEAR", "AUTO"))
 
+# tremor de câmera (explosões, impactos): [{"palavra"|"t", "frames", "forca"}]
+for tr in P.get("tremor", []):
+    f = frame_de(tr); dur = tr.get("frames", 18); forca = tr.get("forca", 0.08)
+    for fc in cam.animation_data.action.fcurves:
+        if fc.data_path == "location":
+            md = fc.modifiers.new("NOISE"); md.scale = 1.6; md.strength = forca; md.phase = random.uniform(0, 100)
+            md.use_restricted_range = True; md.frame_start = f; md.frame_end = min(N, f + dur)
+            md.blend_in = 1; md.blend_out = dur * 0.7
+
 # ---------------------------------------------------------------- render
 sc.frame_start, sc.frame_end = 1, N
 sc.render.fps = FPS
 setup_render("EEVEE", (1920, 1080), PCT, exposure=P.get("exposicao", 0.0), samples=SAMPLES)
-for obj, k, v in ((sc.render, "use_motion_blur", True), (sc.render, "motion_blur_shutter", 0.5),
-                  (sc.eevee, "use_motion_blur", True), (sc.eevee, "motion_blur_shutter", 0.5)):
+BLUR = "--sem-blur" not in argv   # desfoque de movimento multiplica o tempo de render; o modo rápido desliga
+for obj, k, v in ((sc.render, "use_motion_blur", BLUR), (sc.render, "motion_blur_shutter", 0.5),
+                  (sc.eevee, "use_motion_blur", BLUR), (sc.eevee, "motion_blur_shutter", 0.5)):
     if hasattr(obj, k):
         setattr(obj, k, v)
 os.makedirs(os.path.join(OUT, PID), exist_ok=True)
