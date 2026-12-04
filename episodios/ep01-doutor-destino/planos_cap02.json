@@ -1,6 +1,6 @@
 {
  "capitulo": "ch02_a_noite_na_neve",
- "duracao": 70.1,
+ "duracao": 70.46,
  "nota": "gerado por agent/gerar_planos.py",
  "planos": [
   {
@@ -239,7 +239,7 @@
    "id": "C2_07",
    "inicio": 52,
    "cenario": "castelo:trono",
-   "nota": "O barão não aceita. Vara ele e o cigano não falhou. — dutch",
+   "nota": "O barão não aceita. Para ele, o cigano não falhou. — dutch",
    "personagens": [
     {
      "nome": "barao",
@@ -276,7 +276,7 @@
   },
   {
    "id": "C2_08",
-   "inicio": 63,
+   "inicio": 62,
    "cenario": "castelo:trono",
    "nota": "O cigano matou. — parado",
    "personagens": [
@@ -302,7 +302,7 @@
      "lente": 32,
      "roll": -0.75,
      "curva": "expo_in",
-     "palavra": 65,
+     "palavra": 64,
      "desloc": -1
     },
     {
@@ -311,7 +311,7 @@
      "lente": 46.4,
      "roll": -0.75,
      "curva": "linear",
-     "palavra": 65,
+     "palavra": 64,
      "desloc": 3
     },
     {
@@ -333,7 +333,7 @@
   },
   {
    "id": "C2_09",
-   "inicio": 66,
+   "inicio": 65,
    "cenario": "acampamento:noite",
    "nota": "Werner vira um homem caçado. — push",
    "personagens": [
@@ -375,7 +375,7 @@
   },
   {
    "id": "C2_10",
-   "inicio": 71,
+   "inicio": 70,
    "cenario": "montanha:tempestade",
    "nota": "Ele pega o pequeno Victor e foge para as montanhas — push",
    "personagens": [
@@ -412,7 +412,7 @@
   },
   {
    "id": "C2_11",
-   "inicio": 81,
+   "inicio": 80,
    "cenario": "montanha:tempestade",
    "nota": "no meio do inverno. — grua_sobe",
    "personagens": [
@@ -449,7 +449,7 @@
   },
   {
    "id": "C2_12",
-   "inicio": 85,
+   "inicio": 84,
    "cenario": "montanha:tempestade",
    "nota": "Sem abrigo. Sem comida. — orbita_d",
    "personagens": [
@@ -492,7 +492,7 @@
   },
   {
    "id": "C2_13",
-   "inicio": 89,
+   "inicio": 88,
    "cenario": "montanha:tempestade",
    "nota": "Com soldados no rastro. — crash",
    "personagens": [
@@ -537,7 +537,7 @@
   },
   {
    "id": "C2_14",
-   "inicio": 93,
+   "inicio": 92,
    "cenario": "montanha:amanhecer",
    "nota": "Victor sobrevive a fuga. — push",
    "personagens": [
@@ -569,7 +569,7 @@
   },
   {
    "id": "C2_15",
-   "inicio": 97,
+   "inicio": 96,
    "cenario": "montanha:amanhecer",
    "nota": "O pai, não. Werner morre de frio na neve. — escala",
    "personagens": [
@@ -601,7 +601,7 @@
   },
   {
    "id": "C2_16",
-   "inicio": 106,
+   "inicio": 105,
    "cenario": "acampamento:noite",
    "nota": "Sozinho, Victor encontra algo que a mãe deixou para trás, os instrumentos de magia — grua_sobe",
    "personagens": [
@@ -618,7 +618,7 @@
      "lado": "R",
      "cor": "#B84AFF",
      "angulo": -60,
-     "palavra": 117
+     "palavra": 116
     }
    ],
    "camera": [
@@ -648,7 +648,7 @@
   },
   {
    "id": "C2_17",
-   "inicio": 121,
+   "inicio": 120,
    "cenario": "acampamento:noite",
    "nota": "Livros, poções, segredos. — orbita_e",
    "personagens": [
@@ -665,7 +665,7 @@
      "cor": "#7A3AC8",
      "n": 30,
      "brilho": 4,
-     "palavra": 122
+     "palavra": 121
     }
    ],
    "camera": [
@@ -695,9 +695,9 @@
   },
   {
    "id": "C2_18",
-   "inicio": 124,
+   "inicio": 123,
    "cenario": "acampamento:noite",
-   "nota": "E ali um menino órfão faz duas promessas. — push",
+   "nota": "E ali, um menino órfão faz duas promessas. — push",
    "personagens": [
     {
      "nome": "victor_crianca",
@@ -733,7 +733,7 @@
   },
   {
    "id": "C2_19",
-   "inicio": 132,
+   "inicio": 131,
    "cenario": "castelo:trono",
    "nota": "Vingar o pai contra o barão. — dutch",
    "personagens": [
@@ -772,7 +772,7 @@
   },
   {
    "id": "C2_20",
-   "inicio": 138,
+   "inicio": 137,
    "cenario": "inferno:portal",
    "nota": "E, um dia, tirar a mãe do inferno. — push",
    "personagens": [
@@ -804,9 +804,9 @@
   },
   {
    "id": "C2_21",
-   "inicio": 146,
+   "inicio": 145,
    "cenario": "laboratorio:normal",
-   "nota": "Só que para isso ele vai precisar de muito mais do que magia. — recua",
+   "nota": "Só que para isso, ele vai precisar de muito mais do que magia. — recua",
    "personagens": [],
    "eventos": [],
    "camera": [

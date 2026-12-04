@@ -26,7 +26,9 @@ ap = argparse.ArgumentParser()
 ap.add_argument("episode"); ap.add_argument("capitulo"); ap.add_argument("--out", default="assets_out")
 ap.add_argument("--tomadas", type=int, default=6); ap.add_argument("--speed", type=float, default=0.85)
 ap.add_argument("--min_tomadas", type=int, default=2, help="gera pelo menos isto por frase, mesmo se a 1ª for boa")
+ap.add_argument("--refazer", default="", help="índices de frases a gerar de novo (ex.: 10,19): apaga as tomadas e exige 3")
 a = ap.parse_args()
+REFAZER = {int(x) for x in a.refazer.split(",") if x.strip()}
 SR = 24000
 FF = tts.ffmpeg()
 key, voice = os.environ.get("FISH_API_KEY", "").strip(), os.environ.get("FISH_VOICE_ID", "").strip()
@@ -135,6 +137,11 @@ escolhidas = []
 for i, (f, fim_par) in enumerate(lista):
     falada = tts.aplicar_pronuncia(f, pron)
     tomadas = []
+    if i in REFAZER:
+        import glob as _g
+        for f_ in _g.glob(os.path.join(pasta, f"f{i:02d}_t*.wav")):
+            os.remove(f_)
+    minimo = 3 if i in REFAZER else a.min_tomadas
     for k in range(a.tomadas):
         arq = os.path.join(pasta, f"f{i:02d}_t{k}.wav")
         if not os.path.exists(arq):
@@ -142,7 +149,9 @@ for i, (f, fim_par) in enumerate(lista):
         x = apara(load(arq)); r = avalia(x, f); r["k"] = k
         tomadas.append((r, x))
         print(f"  frase {i:02d} tomada {k}: {r}", flush=True)
-        if len([1 for rr, _ in tomadas if rr["ok"]]) >= 1 and k + 1 >= a.min_tomadas:
+        if i in REFAZER:
+            r["ok"] = r["ok"] and r["lixo"] <= 0.03
+        if len([1 for rr, _ in tomadas if rr["ok"]]) >= 1 and k + 1 >= minimo:
             break
     r, x = min(tomadas, key=lambda z: (not z[0]["ok"], z[0]["nota"]))
     escolhidas.append((x, fim_par, r))

@@ -1,0 +1,446 @@
+{
+ "capitulo": "ch08_final",
+ "duracao": 46.14,
+ "nota": "gerado por agent/gerar_planos.py",
+ "planos": [
+  {
+   "id": "C8_01",
+   "inicio": 0,
+   "cenario": "castelo:exterior",
+   "nota": "Mas vamos voltar à pergunta do começo. — grua_desce",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-7.000, -15.000, 39.258)",
+     "alvo": "V(0.000, -2.000, 31.000)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "seno"
+    },
+    {
+     "t": 1,
+     "pos": "V(-7.000, -15.000, 33.000)",
+     "alvo": "V(0.000, -2.000, 31.000)",
+     "lente": 35,
+     "roll": 0.75,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C8_02",
+   "inicio": 7,
+   "cenario": "castelo:trono",
+   "nota": "O que tem embaixo da máscara? — crash",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0.000, 22.800, 0.900)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.400, 19.300, 2.700)",
+     "alvo": "V(0.000, 22.460, 2.720)",
+     "lente": 40,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 0.62,
+     "pos": "V(0.380, 19.458, 2.701)",
+     "alvo": "V(0.000, 22.460, 2.720)",
+     "lente": 40,
+     "roll": -1.5,
+     "curva": "expo_in"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.224, 20.690, 2.709)",
+     "alvo": "V(0.000, 22.460, 2.720)",
+     "lente": 46.0,
+     "roll": -3.0,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.000, 20.500, 3.400)",
+    "alvo": "V(0.000, 22.500, 2.700)",
+    "energia": 60,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C8_03",
+   "inicio": 13,
+   "cenario": "castelo:trono",
+   "nota": "Os quadrinhos quase nunca mostram. E, quando mostram, cada artista mostra algo diferente. — orbita_e",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0.000, 22.800, 0.900)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(-2.200, 19.300, 0.000)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(2.200, 19.300, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.517, 0.571, 10.500)",
+     "alvo": "V(0.000, 17.000, 1.000)",
+     "lente": 20,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(6.416, 1.668, 10.500)",
+     "alvo": "V(0.000, 17.000, 1.000)",
+     "lente": 20,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C8_04",
+   "inicio": 26,
+   "cenario": "cartela:kirby",
+   "nota": "Mas Jack Kirby, o homem que desenhou o destino pela primeira vez, tinha uma — push",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.000, -9.000, 1.300)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.000, -7.560, 1.252)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C8_05",
+   "inicio": 44,
+   "cenario": "laboratorio:normal",
+   "nota": "Para ele, a explosão deixou só uma cicatriz pequena. — push",
+   "personagens": [
+    {
+     "nome": "victor_jovem",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.600, -3.600, 1.600)",
+     "alvo": "V(0.000, -1.000, 1.720)",
+     "lente": 34,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.504, -3.184, 1.619)",
+     "alvo": "V(0.000, -1.000, 1.720)",
+     "lente": 34,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0.900, -2.800, 2.400)",
+    "alvo": "V(0.000, -1.000, 1.750)",
+    "energia": 120,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C8_06",
+   "inicio": 53,
+   "cenario": "laboratorio:normal",
+   "nota": "Uma marca minúscula na bochecha. — parado",
+   "personagens": [
+    {
+     "nome": "victor_jovem",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.400, -2.600, 1.720)",
+     "alvo": "V(0.050, -1.000, 1.700)",
+     "lente": 34,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "pos": "V(0.390, -2.552, 1.719)",
+     "alvo": "V(0.050, -1.000, 1.700)",
+     "lente": 34,
+     "roll": -0.75,
+     "curva": "expo_in",
+     "palavra": 57,
+     "desloc": -1
+    },
+    {
+     "pos": "V(0.390, -2.552, 1.719)",
+     "alvo": "V(0.050, -1.000, 1.700)",
+     "lente": 49.3,
+     "roll": -0.75,
+     "curva": "linear",
+     "palavra": 57,
+     "desloc": 3
+    },
+    {
+     "pos": "V(0.390, -2.552, 1.719)",
+     "alvo": "V(0.050, -1.000, 1.700)",
+     "lente": 49.3,
+     "roll": -1.125,
+     "curva": "linear",
+     "t": 1
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0.900, -2.800, 2.400)",
+    "alvo": "V(0.000, -1.000, 1.750)",
+    "energia": 120,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C8_07",
+   "inicio": 58,
+   "cenario": "mosteiro:forja",
+   "nota": "E foi por causa dela, só dela, que Victor se escondeu atrás de uma — recua",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(-1.200, 0.600, 0.000)",
+     "rz": -40
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-2.460, -0.912, 1.761)",
+     "alvo": "V(-1.200, 0.600, 1.820)",
+     "lente": 38,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-2.700, -1.200, 1.750)",
+     "alvo": "V(-1.200, 0.600, 1.820)",
+     "lente": 38,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(-2.000, -0.400, 2.600)",
+    "alvo": "V(-1.200, 0.600, 1.850)",
+    "energia": 80,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C8_08",
+   "inicio": 77,
+   "cenario": "castelo:trono",
+   "nota": "O maior vilão da Marvel talvez não esconda um monstro. — dutch",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0.000, 22.800, 0.900)",
+     "rz": 0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "olhos",
+     "quem": "destino",
+     "de": 4,
+     "para": 25,
+     "frames": 5,
+     "palavra": 86
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.200, 19.800, 2.200)",
+     "alvo": "V(0.000, 22.600, 2.600)",
+     "lente": 32,
+     "roll": -9,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(1.056, 20.136, 2.248)",
+     "alvo": "V(0.000, 22.600, 2.600)",
+     "lente": 32,
+     "roll": -12,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C8_09",
+   "inicio": 87,
+   "cenario": "laboratorio:normal",
+   "nota": "Talvez esconda um homem que não suportou ver uma única imperfeição no espelho. — push",
+   "personagens": [
+    {
+     "nome": "victor_jovem",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-0.300, -3.300, 1.700)",
+     "alvo": "V(0.000, -1.000, 1.720)",
+     "lente": 36,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-0.271, -3.079, 1.702)",
+     "alvo": "V(0.000, -1.000, 1.720)",
+     "lente": 36,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0.900, -2.800, 2.400)",
+    "alvo": "V(0.000, -1.000, 1.750)",
+    "energia": 120,
+    "tamanho": 1.5
+   },
+   "exposicao": -0.5
+  },
+  {
+   "id": "C8_10",
+   "inicio": 100,
+   "cenario": "laboratorio:ligada",
+   "nota": "O orgulho que explodiu a máquina — crash",
+   "personagens": [],
+   "eventos": [
+    {
+     "tipo": "fumaca",
+     "onde": "V(0.000, 1.200, 1.000)",
+     "cor": "#FF7A1A",
+     "n": 80,
+     "brilho": 8,
+     "palavra": 105
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.600, -2.200, 0.500)",
+     "alvo": "V(0.000, 1.500, 2.400)",
+     "lente": 22,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 0.62,
+     "pos": "V(0.570, -2.015, 0.595)",
+     "alvo": "V(0.000, 1.500, 2.400)",
+     "lente": 22,
+     "roll": -1.5,
+     "curva": "expo_in"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.402, -0.979, 1.127)",
+     "alvo": "V(0.000, 1.500, 2.400)",
+     "lente": 25.3,
+     "roll": -3.0,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C8_11",
+   "inicio": 106,
+   "cenario": "mosteiro:forja",
+   "nota": "é o mesmo que forjou a máscara. — parado",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.350, 0.250, 1.400)",
+     "alvo": "V(0.000, 1.480, 1.320)",
+     "lente": 34,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "pos": "V(0.339, 0.287, 1.398)",
+     "alvo": "V(0.000, 1.480, 1.320)",
+     "lente": 34,
+     "roll": 0.75,
+     "curva": "expo_in",
+     "palavra": 112,
+     "desloc": -1
+    },
+    {
+     "pos": "V(0.339, 0.287, 1.398)",
+     "alvo": "V(0.000, 1.480, 1.320)",
+     "lente": 49.3,
+     "roll": 0.75,
+     "curva": "linear",
+     "palavra": 112,
+     "desloc": 3
+    },
+    {
+     "pos": "V(0.339, 0.287, 1.398)",
+     "alvo": "V(0.000, 1.480, 1.320)",
+     "lente": 49.3,
+     "roll": 1.125,
+     "curva": "linear",
+     "t": 1
+    }
+   ]
+  }
+ ]
+}

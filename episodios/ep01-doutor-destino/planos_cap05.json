@@ -1,6 +1,6 @@
 {
  "capitulo": "ch05_o_trono_da_latveria",
- "duracao": 114.6,
+ "duracao": 113.74,
  "nota": "gerado por agent/gerar_planos.py",
  "planos": [
   {
@@ -503,7 +503,7 @@
    "id": "C5_14",
    "inicio": 137,
    "cenario": "castelo:trono",
-   "nota": "Tirano, sim, mas um tirano com código de honra, — grua_sobe",
+   "nota": "Tirano, sim, mas um tirano com código de honra. — grua_sobe",
    "personagens": [
     {
      "nome": "destino",
@@ -535,7 +535,7 @@
    "id": "C5_15",
    "inicio": 146,
    "cenario": "castelo:trono",
-   "nota": "o destino sempre cumpre a palavra. — parado",
+   "nota": "O destino sempre cumpre a palavra. — parado",
    "personagens": [
     {
      "nome": "destino",
@@ -805,7 +805,7 @@
    "id": "C5_21",
    "inicio": 208,
    "cenario": "castelo:trono",
-   "nota": "A inspiração vem de um clássico, o homem da máscara de ferro. — push",
+   "nota": "A inspiração vem de um clássico, o Homem da Máscara de Ferro. — push",
    "personagens": [
     {
      "nome": "destino",

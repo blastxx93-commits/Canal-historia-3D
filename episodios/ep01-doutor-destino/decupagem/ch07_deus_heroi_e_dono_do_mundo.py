@@ -21,6 +21,8 @@ PLANOS = [
          extra={"luz_rosto": {"pos": "V(0.0, -3.2, 2.5)", "alvo": "V(-0.9, -1.5, 1.8)", "energia": 120, "tamanho": 1.5}}),
     dict(ancora="Ele é tão grande", cen="castelo:exterior", cam=((10, -32, 8), (0, 2, 40), 22), mov="grua_sobe"),
     dict(ancora="Em 1981", cen="cartela:1981", cam=CART, mov="push"),
+    dict(ancora="os maiores heróis", cen="castelo:trono", pers=[DT, ("doombot", (-2.2, 19.3, 0), 0), ("doombot", (2.2, 19.3, 0), 0)],
+         cam=((4.5, 1, 10.5), (0, 17, 1), 20), mov="orbita_d"),
     dict(ancora="Depois de Guerras", cen="castelo:trono", pers=[DT], cam=((-1.5, 19.2, 2.2), (0, 22.6, 2.4), 30), mov="deriva"),
     dict(ancora="Entre 2016", cen="cartela:2016", cam=CART, mov="crash", forca=0.5),
     dict(ancora="assume o manto", cen="vila:dia", pers=[("destino_ferro", (0, -1.5, 0), 0)],

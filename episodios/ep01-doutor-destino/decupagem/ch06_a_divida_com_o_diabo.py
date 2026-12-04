@@ -21,7 +21,7 @@ PLANOS = [
          cam=((1.0, 13.2, -1.2), (0, 10, -0.75), 26), mov="grua_sobe", forca=0.4,
          ev=[dict(tipo="magia", quem="destino", em="vence", lado="R", cor="#7CFF9A", angulo=-100, tam=1.3),
              dict(tipo="magia", quem="estranho", em="vence", lado="L", cor="#FFB347", angulo=-100, tam=1.1)]),
-    dict(ancora="A alma de Cynthia", cen="inferno:libertacao", pers=[("cynthia", (0, 15, 3.4), 0)],
+    dict(ancora="A alma de", cen="inferno:libertacao", pers=[("cynthia", (0, 15, 3.4), 0)],
          cam=((6, 3, 0.5), (0, 16, 1.5), 24), mov="tilt_sobe", forca=0.5),
     dict(ancora="Talvez seja o momento", cen="inferno:libertacao", pers=[("destino", (0, 10, ze(10)), 180), ("cynthia", (0, 15, 3.4), 0)],
          cam=((3, 6, 1), (0, 13, 1.5), 28), mov="orbita_e"),

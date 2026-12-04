@@ -1,0 +1,125 @@
+{
+ "capitulo": "ch09_encerramento_cta",
+ "duracao": 16.26,
+ "nota": "gerado por agent/gerar_planos.py",
+ "planos": [
+  {
+   "id": "FI_01",
+   "inicio": 0,
+   "cenario": "castelo:trono",
+   "nota": "E você, acha que o doutor destino é um vilão, ou o herói que — deriva",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0.000, 22.800, 0.900)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(-2.200, 19.300, 0.000)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(2.200, 19.300, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.1, 21.3, 2.72)",
+     "alvo": "V(0, 22.46, 2.72)",
+     "lente": 45,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(0, -0.5, 2.3)",
+     "alvo": "V(0, 22, 2.8)",
+     "lente": 24,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "FI_02",
+   "inicio": 16,
+   "cenario": "castelo:exterior",
+   "nota": "Deixe sua resposta nos comentários. — escala",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-12.600, -21.000, 29.440)",
+     "alvo": "V(0.000, 0.000, 30.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(-45.000, -75.000, 28.000)",
+     "alvo": "V(0.000, 0.000, 30.000)",
+     "lente": 35,
+     "roll": 0,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "FI_03",
+   "inicio": 21,
+   "cenario": "cartela:inscreva",
+   "nota": "E se você quer a história completa de outros personagens, se inscreve no canal. — push",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.000, -9.000, 1.300)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.000, -7.560, 1.252)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "FI_04",
+   "inicio": 35,
+   "cenario": "espaco:orbita",
+   "nota": "Me conta aí embaixo qual vilão você quer vir aqui. — escala",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.000, -15.200, 4.400)",
+     "alvo": "V(0.000, 0.000, 2.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.000, -38.000, 8.000)",
+     "alvo": "V(0.000, 0.000, 2.000)",
+     "lente": 35,
+     "roll": 0,
+     "curva": "linear"
+    }
+   ]
+  }
+ ]
+}
