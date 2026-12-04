@@ -51,6 +51,9 @@ python renderizar.py ep01-doutor-destino gancho --blender "C:\Blender-4.0.2\blen
 - Padrão = `rapida` (1280x720, sem desfoque de movimento): é o modo para notebook. `--qualidade final` = 1080p
   (lento em placa integrada). `--qualidade previa` = 640x360, só para conferir.
 - Para os áudios novos: `cd ..\canal-historia-3d-assets; git pull; cd ..\canal-historia-3d`.
+- Depois do render: `py finalizar.py ep01-doutor-destino` coloca a trilha (com ducking) e entrega em 2K/24 fps
+  (`render\ep01-doutor-destino\ep01-doutor-destino_FINAL.mp4`). Créditos da trilha para a descrição:
+  `episodios\ep01-doutor-destino\creditos_trilha.txt`.
 - Deixe o notebook **na tomada**, em modo **Desempenho máximo** (Configurações > Sistema > Energia).
 - O script mostra o tempo por frame de cada plano; se for interrompido, rode de novo que ele continua de onde parou.
 - O vídeo sai em `render\ep01-doutor-destino\gancho_final.mp4`.

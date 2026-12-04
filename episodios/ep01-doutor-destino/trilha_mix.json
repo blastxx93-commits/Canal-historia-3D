@@ -1,0 +1,13 @@
+{"volume_db": 3, "nota": "Trilha do EP01 (Kevin MacLeod, incompetech.com, CC BY 4.0). Cada cue cobre as partes de 'de' até 'ate'. inicio_faixa = segundo da música onde o trecho começa. Cada trecho é igualado a -22 LUFS antes do ducking.",
+ "cues": [
+  {"de": "gancho", "faixa": "M1_gancho", "inicio_faixa": 0, "fade_in": 0.3},
+  {"de": "cap01", "faixa": "M2_cigano", "inicio_faixa": 8},
+  {"de": "cap02", "faixa": "M3_neve", "inicio_faixa": 10},
+  {"de": "cap03", "faixa": "M4_laboratorio", "inicio_faixa": 172, "ajuste_db": 1},
+  {"de": "cta", "ate": "cap04", "faixa": "M5_tibete", "inicio_faixa": 2},
+  {"de": "cap05", "faixa": "M6_trono", "inicio_faixa": 0},
+  {"de": "cap06", "faixa": "M7_inferno", "inicio_faixa": 15, "ajuste_db": -1},
+  {"de": "cap07", "faixa": "M8_cosmico", "inicio_faixa": 115},
+  {"de": "cap08", "faixa": "M9_final", "inicio_faixa": 140},
+  {"de": "fim", "faixa": "M1_gancho", "inicio_faixa": 158, "fade_out": 1.0}
+ ]}
