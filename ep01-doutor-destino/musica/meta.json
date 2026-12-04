@@ -1,0 +1,74 @@
+{
+ "M1_gancho": {
+  "titulo": "Tempting Secrets",
+  "arquivo": "Tempting Secrets.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tempting%20Secrets.mp3",
+  "isrc": "USUAN1300038",
+  "duracao": "00:03:02",
+  "feel": "Dark, Epic, Uplifting, Somber"
+ },
+ "M2_cigano": {
+  "titulo": "Gypsy Shoegazer",
+  "arquivo": "Gypsy Shoegazer.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gypsy%20Shoegazer.mp3",
+  "isrc": "USUAN1200073",
+  "duracao": "00:04:20",
+  "feel": "Calming, Dark, Eerie, Somber"
+ },
+ "M3_neve": {
+  "titulo": "Heavy Heart",
+  "arquivo": "Heavy Heart.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heavy%20Heart.mp3",
+  "isrc": "USUAN1600002",
+  "duracao": "00:04:57",
+  "feel": "Dark, Somber, Mystical"
+ },
+ "M4_laboratorio": {
+  "titulo": "The Escalation",
+  "arquivo": "The Escalation.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Escalation.mp3",
+  "isrc": "USUAN1400041",
+  "duracao": "00:05:27",
+  "feel": "Dark, Driving, Action, Intense"
+ },
+ "M5_tibete": {
+  "titulo": "Immersed",
+  "arquivo": "Immersed.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Immersed.mp3",
+  "isrc": "USUAN1600010",
+  "duracao": "00:04:09",
+  "feel": "Calming, Mystical, Relaxed, Somber"
+ },
+ "M6_trono": {
+  "titulo": "Oppressive Gloom",
+  "arquivo": "Oppressive Gloom.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3",
+  "isrc": "USUAN1100885",
+  "duracao": "00:03:19",
+  "feel": "Dark, Eerie, Epic, Mysterious, Somber, Suspenseful"
+ },
+ "M7_inferno": {
+  "titulo": "SCP-x1x (Gateway to Hell)",
+  "arquivo": "SCP-x1x.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/SCP-x1x.mp3",
+  "isrc": "USUAN2000007",
+  "duracao": "00:05:52",
+  "feel": "Dark, Eerie, Unnerving"
+ },
+ "M8_cosmico": {
+  "titulo": "Noble Race",
+  "arquivo": "Noble Race.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Noble%20Race.mp3",
+  "isrc": "USUAN1100888",
+  "duracao": "00:05:16",
+  "feel": "Intense, Action, Epic, Driving, Mysterious"
+ },
+ "M9_final": {
+  "titulo": "Cryptic Sorrow",
+  "arquivo": "Cryptic Sorrow.mp3",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cryptic%20Sorrow.mp3",
+  "isrc": "USUAN1100276",
+  "duracao": "00:08:00",
+  "feel": "Eerie, Somber, Dark"
+ }
+}
