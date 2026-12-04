@@ -45,7 +45,8 @@ if a.musica:
 else:
     final = "[voz]"
 filtro += f";{final}atrim=0:{dur:.3f},loudnorm=I=-14:TP=-1:LRA=11[aout]"
-cmd = [FF, "-v", "error", "-y"] + entradas + ["-filter_complex", filtro, "-map", "0:v", "-map", "[aout]",
+filtro += ";[0:v]scale=trunc(iw/2)*2:trunc(ih/2)*2[vout]"   # libx264 exige largura/altura pares
+cmd = [FF, "-v", "error", "-y"] + entradas + ["-filter_complex", filtro, "-map", "[vout]", "-map", "[aout]",
        "-c:v", "libx264", "-preset", "medium", "-crf", a.crf, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
        "-movflags", "+faststart", "-t", f"{dur:.3f}", a.saida]
 subprocess.run(cmd, check=True)

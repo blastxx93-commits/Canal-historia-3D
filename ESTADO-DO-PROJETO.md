@@ -64,7 +64,9 @@ Branch de trabalho: `ep01-roteiro`; unido ao `main` em 04/12/2026 (avanço diret
    armadura de Homem de Ferro do Destino, efeitos (explosão, magia), rótulos e cartela Inscreva-se. Lista original: elenco e cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
    Barão, soldados, Reed jovem, monges, Mefisto, Doutor Estranho, Valéria, Kristoff, figurantes; acampamento,
    montanha nevada, castelo, universidade/laboratório, mosteiro + forja, praça, portal do inferno, espaço).
-6. **Lista de planos** (`episode.json`) ancorada na transcrição; câmera gerada a partir dela.
+6. **Lista de planos**: gancho PRONTO como piloto (`planos_gancho.json`, 12 planos, 49,2 s, render `blender/render_plano.py`,
+   prévia 640x360 renderizada nesta sessão — contato em `referencias/gancho_previa_v1_contato.jpg`). Falta: aprovação do dono,
+   rótulos/legendas, trilha do M1, e as listas dos capítulos 1–9.
 7. **Teste de render no PC do dono** para medir o tempo por frame em 1080p.
 8. **Nome do canal**.
 9. ~~Unir `ep01-roteiro` ao `main`~~ — feito.
