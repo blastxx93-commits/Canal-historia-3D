@@ -18,6 +18,7 @@ ap.add_argument("audio_dir"); ap.add_argument("text_dir"); ap.add_argument("out_
 ap.add_argument("--model", default="small"); ap.add_argument("--lang", default="pt")
 ap.add_argument("--so", default="")
 ap.add_argument("--pron", default="", help="pronuncia.json do episódio (aceita a grafia fonética como certa)")
+ap.add_argument("--modelo2", default="medium", help="transcritor maior para a 2ª opinião dos críticos ('' desliga)")
 a = ap.parse_args()
 os.makedirs(a.out_dir, exist_ok=True)
 FF = shutil.which("ffmpeg")
@@ -39,6 +40,9 @@ def db(x):
 
 def ts(t):
     return f"{int(t // 60)}:{t % 60:05.2f}"
+
+
+HESITACOES = {"hum", "hmm", "hm", "mh", "mhm", "ah", "eh", "uh", "um", "ahn", "ehh", "humm", "aham"}
 
 
 def norm(w):
@@ -64,8 +68,13 @@ def por_extenso(palavras):
 
 def nomes_proprios(texto):
     """Dica para a transcrição: só os nomes próprios (o texto inteiro faria a IA 'pular' o que já leu)."""
-    nomes = re.findall(r"(?<![.!?]\s)(?<!^)\b[A-ZÀ-Ý][\wÀ-ÿ]+(?:\s[A-ZÀ-Ý][\wÀ-ÿ.]+)*", texto)
+    nomes = re.findall(r"\b[A-ZÀ-Ý][\wÀ-ÿ]+(?:\s(?:von|van|de|da|do|del)?\s?[A-ZÀ-Ý][\wÀ-ÿ.]+)*", texto)
+    nomes = [n for n in nomes if " " in n or n not in COMUNS] + [k for k in PRON if k in texto]
     return ", ".join(dict.fromkeys(nomes))[:220]
+
+
+COMUNS = {"Ele", "Ela", "Mas", "E", "O", "A", "Os", "As", "Um", "Uma", "Em", "No", "Na", "Num", "Hoje", "Já", "Por",
+          "Para", "Que", "Se", "Com", "Sem", "Até", "Depois", "Durante", "Quando", "Talvez", "Afinal", "Agora", "Antes"}
 
 
 # ------------------------------------------------------------------ SOM
@@ -157,6 +166,18 @@ def check_fala(path, texto, model):
     def quando(j):
         return ouvidas[min(j, len(ouvidas) - 1)][1] if ouvidas else 0
 
+    def vozeado(t0, t1):
+        """Fração do trecho com voz (tom). Hesitação 'hum' é vozeada; respiração é sopro sem tom."""
+        try:
+            import librosa
+            seg = y16[int(max(0, t0 - 0.05) * 16000): int((t1 + 0.05) * 16000)]
+            if len(seg) < 1600:
+                return 1.0
+            _, vf, _ = librosa.pyin(seg, fmin=60, fmax=400, sr=16000, frame_length=1024, hop_length=160)
+            return float(np.mean(vf))
+        except Exception:
+            return 1.0
+
     def confirma_pulada(i1, i2, j1):
         """Re-escuta só o trecho onde as palavras deveriam estar; devolve True se elas realmente faltam."""
         t0 = ouvidas[j1 - 1][2] - 0.6 if j1 > 0 else 0.0
@@ -172,6 +193,25 @@ def check_fala(path, texto, model):
         acerto = difflib.SequenceMatcher(a=alvo, b=ouvido).find_longest_match(0, len(alvo), 0, len(ouvido)).size
         return acerto / len(alvo) < 0.7
 
+    mapa = {}  # índice do roteiro -> (início, fim) da palavra ouvida correspondente
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            for k in range(i2 - i1):
+                mapa[i1 + k] = (ouvidas[j1 + k][1], ouvidas[j1 + k][2])
+
+    def janela(i1, i2):
+        """Trecho esperado (com 2 palavras de cada lado) e seu intervalo de tempo no áudio."""
+        lo, hi = max(0, i1 - 2), min(len(roteiro), i2 + 2)
+        antes = [mapa[i][0] for i in range(lo, -1, -1) if i in mapa][:1]
+        depois = [mapa[i][1] for i in range(hi - 1, len(roteiro)) if i in mapa][:1]
+        t0 = antes[0] if antes else 0.0
+        t1 = depois[0] if depois else len(y16) / 16000
+        return " ".join(roteiro[lo:hi]), max(0.0, t0 - 0.25), t1 + 0.25
+
+    def nome_proprio(texto_span):
+        ws = [w for w in texto_span.split() if w]
+        return ws and all(w[:1].isupper() for w in ws) or texto_span.strip(" .,") in PRON
+
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":
             continue
@@ -185,17 +225,27 @@ def check_fala(path, texto, model):
             continue  # grafia diferente da transcrição (nomes estrangeiros etc.), mas soa igual
         if op == "replace" and max(len("".join(A[i1:i2])), len("".join(B[j1:j2]))) <= 2:
             continue  # palavras de 1–2 letras que soam iguais ("há" × "a", "e" × "é")
+        curta = max(len("".join(A[i1:i2])), len("".join(B[j1:j2]))) <= 3
         if op == "delete":
             if confirma_pulada(i1, i2, j1):
-                out.append(("crítico", quando(j1), f"palavra(s) pulada(s): «{ra}»"))
+                elisao = len("".join(A[i1:i2])) <= 2 and i1 > 0 and roteiro[i1 - 1][-1:].lower() in "aeiouáéíóúâêôãõ"
+                if elisao:
+                    out.append(("aviso", quando(j1), f"palavra curta colada à anterior (elisão natural?): «{ra}»"))
+                else:
+                    out.append(("crítico", quando(j1), f"palavra(s) pulada(s): «{ra}»", janela(i1, i2)))
         elif op == "insert":
             rep = any(B[j] in A[max(0, i1 - 3):i1 + 3] for j in range(j1, j2))
-            out.append(("crítico", quando(j1), f"{'repetição' if rep else 'palavra a mais'}: «{ob}»"))
+            hesit = any(B[j] in HESITACOES for j in range(j1, j2))
+            if hesit and vozeado(ouvidas[j1][1], ouvidas[j2 - 1][2]) < 0.35:
+                out.append(("aviso", quando(j1), f"respiração audível (não é hesitação): «{ob}»"))
+                continue
+            out.append(("aviso" if curta and not rep and not hesit else "crítico", quando(j1),
+                        f"{'hesitação' if hesit else ('repetição' if rep else 'palavra a mais')}: «{ob}»", janela(i1, i1)))
         elif (i2 - i1) >= 3 and (j2 - j1) < 0.6 * (i2 - i1):
-            out.append(("crítico", quando(j1), f"trecho engolido/cortado: roteiro «{ra}» → ouvido «{ob}»"))
+            out.append(("crítico", quando(j1), f"trecho engolido/cortado: roteiro «{ra}» → ouvido «{ob}»", janela(i1, i2)))
         else:
-            out.append(("crítico" if parecido < 0.45 else "aviso", quando(j1),
-                        f"trocada/mal pronunciada: roteiro «{ra}» → ouvido «{ob}»"))
+            grav = "crítico" if parecido < 0.45 and not curta and not nome_proprio(ra) else "aviso"
+            out.append((grav, quando(j1), f"trocada/mal pronunciada: roteiro «{ra}» → ouvido «{ob}»", janela(i1, i2)))
     # pronúncia duvidosa, palavras esticadas, ritmo
     durs = []
     for w, s, e, p in ouvidas:
@@ -219,7 +269,39 @@ def check_fala(path, texto, model):
             if wpm > 215 or wpm < 100:
                 out.append(("aviso", f[0][1], f"ritmo {'rápido' if wpm > 215 else 'lento'} ({wpm:.0f} palavras/min)"))
     ritmo = len(ouvidas) / (ouvidas[-1][2] - ouvidas[0][1]) * 60 if len(ouvidas) > 2 else 0
-    return out, ouvidas, ritmo
+    # 2ª opinião: cada crítico de fala é re-ouvido por um transcritor maior, só no trecho; se ele ouvir o roteiro, cai
+    final = []
+    for item in out:
+        if item[0] == "crítico" and len(item) == 4 and a.modelo2:
+            esperado, t0, t1 = item[3]
+            clip = y16[int(t0 * 16000): int(t1 * 16000)]
+            ok = False
+            if len(clip) > 3200:
+                sg, _ = segunda().transcribe(clip, language=a.lang, beam_size=5, vad_filter=False,
+                                             condition_on_previous_text=False, initial_prompt=nomes_proprios(esperado) or None)
+                ouvido2 = norm(" ".join(por_extenso(" ".join(x.text for x in sg).split())))
+                alvos = [norm("".join(por_extenso(esperado.split())))]
+                if PRON:
+                    fon = esperado
+                    for k_, v_ in PRON.items():
+                        fon = fon.replace(k_, v_)
+                    alvos.append(norm("".join(por_extenso(fon.split()))))
+                ok = max(difflib.SequenceMatcher(a=al, b=ouvido2).ratio() for al in alvos) >= 0.82
+            if ok:
+                final.append(("info", item[1], item[2] + " — descartado: a 2ª escuta ouviu o roteiro certo"))
+                continue
+            final.append(("crítico", item[1], item[2] + (" — confirmado pela 2ª escuta" if len(clip) > 3200 else "")))
+        else:
+            final.append(item[:3])
+    return final, ouvidas, ritmo
+
+
+_M2 = None
+def segunda():
+    global _M2
+    if _M2 is None:
+        _M2 = WhisperModel(a.modelo2, device="cpu", compute_type="int8")
+    return _M2
 
 
 # ------------------------------------------------------------------ principal
@@ -256,7 +338,7 @@ for path in audios:
               f"**{'REPROVADO' if nc else ('APROVADO com avisos' if na else 'APROVADO')}** — {nc} crítico(s), {na} aviso(s)", ""]
     if itens:
         linhas += ["| Tempo | Gravidade | Problema |", "|---|---|---|"]
-        linhas += [f"| {ts(t)} | {g} | {msg} |" for g, t, msg in itens if g != "info"]
+        linhas += [f"| {ts(t)} | {g} | {msg} |" for g, t, msg in itens if g != "info" or "2ª escuta" in msg]
     open(os.path.join(a.out_dir, f"qc_{nome}.md"), "w", encoding="utf-8").write("\n".join(linhas) + "\n")
     tudo[nome] = dict(duracao=dur, ritmo=ritmo, lufs=lufs, ruido=piso, criticos=nc, avisos=na,
                       itens=[dict(gravidade=g, tempo=round(t, 2), problema=msg) for g, t, msg in itens])

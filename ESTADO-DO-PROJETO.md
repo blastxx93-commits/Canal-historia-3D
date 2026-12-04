@@ -31,6 +31,16 @@ Resumo para retomar o trabalho em qualquer sessão. Regras fixas em `REGRAS-DO-C
 | `blender/elenco_sheet.py` | foto de elenco + retratos: `blender -b -P blender/elenco_sheet.py -- <saida> 60` |
 | `agent/` + `.github/workflows/narrar.yml` | agente de narração Fish Audio (PT-BR) + transcrição palavra a palavra; `agent/extrair_narracao.py` gera `narracao/*.txt` do roteiro |
 | `blender/cenarios/acampamento.py` | acampamento cigano, `build("noite"\|"dia")`: tendas em cúpula, carroça-casa, fogueira e lanternas com tremulação, pinheiros, montanhas, céu |
+| `blender/cenarios/comum.py` | peças comuns: fogo que tremula, pinheiros, floresta, montanhas, céus, chão, neve caindo |
+| `blender/cenarios/castelo.py` | castelo da Latvéria: `exterior` (penhasco, torres, estandartes) e `trono` (sala do trono, braseiros verdes) |
+| `blender/cenarios/laboratorio.py` | laboratório da universidade com a máquina (`normal` / `ligada`) |
+| `blender/cenarios/montanha.py` | montanha nevada (`tempestade` com neve caindo / `amanhecer`) |
+| `blender/cenarios/mosteiro.py` | mosteiro no Tibete (`exterior`) e a `forja` com a máscara na bigorna |
+| `blender/cenarios/vila.py` | praça da vila com estátua de bronze do Destino e Doombots (`dia` / `tarde`) |
+| `blender/cenarios/inferno.py` | portal do inferno, rio de lava, Mefisto em silhueta (`portal` / `libertacao`) |
+| `blender/cenarios/espaco.py` | planeta Terra estilizado + `latlon()` para marcar lugares (Latvéria, Nova York) |
+| `blender/texturas/` | mapa da Terra gerado do Natural Earth (domínio público) + script gerador |
+| `agent/reparar_narracao.py` | reparo por frase: gera de novo só a frase com defeito e encaixa nas pausas |
 | `blender/cenario_preview.py` | prévia de cenário em 3 ângulos com personagens: `blender -b -P blender/cenario_preview.py -- acampamento noite <saida> 40` |
 | `agent/checar_narracao.py`, `agent/limpar_narracao.py`, `agent/qc_loop.py` | controle de qualidade da narração: limpa, checa som e fala contra o roteiro, refaz capítulo com defeito; relatório em `qc/` |
 | `episodios/<ep>/pronuncia.json` | grafias fonéticas para a voz (nomes estrangeiros) |
@@ -45,11 +55,13 @@ Branch de trabalho: `ep01-roteiro`; unido ao `main` em 04/12/2026 (avanço diret
 1. ~~Fatos a conferir~~ — confirmados.
 2. **Aprovação final do roteiro** pelo dono.
 3. **Narração**: agente pronto (branch `ep01-roteiro`; textos em `episodios/ep01-doutor-destino/narracao/`).
-   Já no `main`; dono informou que cadastrou `FISH_API_KEY` e `FISH_VOICE_ID`. Próximo: rodar a Action
-   "Gerar narração" (primeiro só `ch00_gancho` para aprovar a voz). Resultado vai para o branch `assets`.
+   GitHub Actions da conta está BLOQUEADO por cobrança (04/12/2026); a narração foi gerada nesta sessão (chave da Fish
+   salva no ambiente). Voz NARRADOR, velocidade 0,85; 11 capítulos ≈ 9,5 min; todos aprovados no QC depois de
+   reparos por frase (cap. 3 e 5) e do gancho da 2ª geração. Saída no branch `assets` (narração, palavras, qc).
 4. **Música**: depois da narração, o dono baixa 2–3 opções por cue (lista em `trilha.md`) e envia.
-5. **Modelagem**: elenco **aprovado** (`referencias/elenco_ep01_v1.jpg`). Cenário 1/8 pronto para aprovação: acampamento
-   noite/dia (`referencias/cenario_acampamento_v1.jpg`). Faltam Mefisto, Doutor Estranho, figurantes e os outros **cenários**. Lista original: elenco e cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
+5. **Modelagem**: elenco **aprovado** (`referencias/elenco_ep01_v1.jpg`). Acampamento **aprovado**; os outros 7 cenários prontos
+   em prévia (castelo, laboratório, montanha, mosteiro/forja, vila, inferno, espaço). Faltam Doutor Estranho, trono cósmico,
+   armadura de Homem de Ferro do Destino, efeitos (explosão, magia), rótulos e cartela Inscreva-se. Lista original: elenco e cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
    Barão, soldados, Reed jovem, monges, Mefisto, Doutor Estranho, Valéria, Kristoff, figurantes; acampamento,
    montanha nevada, castelo, universidade/laboratório, mosteiro + forja, praça, portal do inferno, espaço).
 6. **Lista de planos** (`episode.json`) ancorada na transcrição; câmera gerada a partir dela.
