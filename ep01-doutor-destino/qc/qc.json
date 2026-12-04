@@ -1,0 +1,556 @@
+{
+ "ch00_gancho": {
+  "duracao": 48.633537414965986,
+  "ritmo": 154.13533834586465,
+  "lufs": -16.93,
+  "ruido": -57.514198303222656,
+  "criticos": 0,
+  "avisos": 1,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 25.5,
+    "problema": "salto de volume de +9 dB entre trechos"
+   }
+  ]
+ },
+ "ch01_o_filho_da_bruxa": {
+  "duracao": 67.50331065759637,
+  "ritmo": 163.97849462365593,
+  "lufs": -17.69,
+  "ruido": -68.023681640625,
+  "criticos": 0,
+  "avisos": 11,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 1.5,
+    "problema": "salto de volume de +9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 8.38,
+    "problema": "trocada/mal pronunciada: roteiro «Num» → ouvido «No»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 13.5,
+    "problema": "salto de volume de -9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 13.88,
+    "problema": "pronúncia duvidosa (confiança 0.10): «von»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 15.0,
+    "problema": "salto de volume de +8 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 15.1,
+    "problema": "ritmo rápido (244 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 25.5,
+    "problema": "salto de volume de +9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 31.22,
+    "problema": "trocada/mal pronunciada: roteiro «Cynthia» → ouvido «Sintia»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 35.86,
+    "problema": "trocada/mal pronunciada: roteiro «Cynthia» → ouvido «Sintia»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 42.14,
+    "problema": "ritmo rápido (224 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 51.3,
+    "problema": "trocada/mal pronunciada: roteiro «Cynthia» → ouvido «Sintia»"
+   }
+  ]
+ },
+ "ch02_a_noite_na_neve": {
+  "duracao": 59.026167800453514,
+  "ritmo": 161.88524590163934,
+  "lufs": -17.43,
+  "ruido": -69.65216064453125,
+  "criticos": 0,
+  "avisos": 4,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 20.34,
+    "problema": "ritmo rápido (228 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 48.42,
+    "problema": "trocada/mal pronunciada: roteiro «órfão» → ouvido «Orphan»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 50.42,
+    "problema": "ritmo rápido (234 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 55.08,
+    "problema": "ritmo rápido (224 palavras/min)"
+   }
+  ]
+ },
+ "ch03_o_genio_e_o_rival": {
+  "duracao": 73.00287981859411,
+  "ritmo": 145.02762430939225,
+  "lufs": -17.57,
+  "ruido": -70.91301727294922,
+  "criticos": 0,
+  "avisos": 13,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 23.22,
+    "problema": "pronúncia duvidosa (confiança 0.00): «Reed»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 23.5,
+    "problema": "pronúncia duvidosa (confiança 0.00): «Richards,»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 24.64,
+    "problema": "pronúncia duvidosa (confiança 0.13): «Senhor»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 28.68,
+    "problema": "trocada/mal pronunciada: roteiro «Reed» → ouvido «Ridd»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 28.68,
+    "problema": "pronúncia duvidosa (confiança 0.17): «Ridd»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 34.24,
+    "problema": "trocada/mal pronunciada: roteiro «Reed» → ouvido «Ridd»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 47.16,
+    "problema": "trocada/mal pronunciada: roteiro «Reed» → ouvido «Ridd»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 47.16,
+    "problema": "ritmo rápido (242 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 51.18,
+    "problema": "palavra esticada (0.9 s): «A»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 56.56,
+    "problema": "palavra curta colada à anterior (elisão natural?): «é»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 57.0,
+    "problema": "salto de volume de -7 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 64.62,
+    "problema": "palavra esticada (0.8 s): «a»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 72.06,
+    "problema": "trocada/mal pronunciada: roteiro «Richards.» → ouvido «Hertz.»"
+   }
+  ]
+ },
+ "ch03b_cta_meio": {
+  "duracao": 14.159591836734695,
+  "ritmo": 194.69026548672565,
+  "lufs": -17.74,
+  "ruido": -63.54055404663086,
+  "criticos": 0,
+  "avisos": 0,
+  "itens": []
+ },
+ "ch04_a_mascara": {
+  "duracao": 39.66546485260771,
+  "ritmo": 170.07150153217572,
+  "lufs": -16.8,
+  "ruido": -68.37117767333984,
+  "criticos": 0,
+  "avisos": 4,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 6.46,
+    "problema": "ritmo rápido (228 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 10.5,
+    "problema": "salto de volume de -7 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 16.1,
+    "problema": "palavra esticada (0.6 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 29.04,
+    "problema": "ritmo rápido (216 palavras/min)"
+   }
+  ]
+ },
+ "ch05_o_trono_da_latveria": {
+  "duracao": 108.94718820861678,
+  "ritmo": 163.1637168141593,
+  "lufs": -18.37,
+  "ruido": -74.52960205078125,
+  "criticos": 0,
+  "avisos": 21,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 11.02,
+    "problema": "ritmo rápido (232 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 11.42,
+    "problema": "trocada/mal pronunciada: roteiro «cigano» → ouvido «se gano»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 24.0,
+    "problema": "salto de volume de -9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 24.44,
+    "problema": "pronúncia duvidosa (confiança 0.01): «Como»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 24.44,
+    "problema": "palavra esticada (1.2 s): «Como»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 33.0,
+    "problema": "ritmo rápido (229 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 49.34,
+    "problema": "respiração audível (não é hesitação): «Hum,»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 49.34,
+    "problema": "pronúncia duvidosa (confiança 0.16): «Hum,»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 57.0,
+    "problema": "salto de volume de +9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 58.5,
+    "problema": "salto de volume de -10 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 60.0,
+    "problema": "salto de volume de +9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 69.0,
+    "problema": "palavra esticada (1.3 s): «mil,»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 69.0,
+    "problema": "palavra esticada (1.3 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 69.0,
+    "problema": "palavra esticada (1.3 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 69.0,
+    "problema": "palavra esticada (1.3 s): «dois»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 96.0,
+    "problema": "silêncio interno acima de 1,6 s"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 97.26,
+    "problema": "palavra esticada (0.6 s): «A»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 100.82,
+    "problema": "palavra esticada (1.4 s): «mil,»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 100.82,
+    "problema": "palavra esticada (1.4 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 100.82,
+    "problema": "palavra esticada (1.4 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 107.46,
+    "problema": "pronúncia duvidosa (confiança 0.11): «Read»"
+   }
+  ]
+ },
+ "ch06_a_divida_com_o_diabo": {
+  "duracao": 43.0618820861678,
+  "ritmo": 165.02115655853316,
+  "lufs": -16.72,
+  "ruido": -66.8477783203125,
+  "criticos": 0,
+  "avisos": 7,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 9.0,
+    "problema": "salto de volume de -7 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 10.5,
+    "problema": "salto de volume de +9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 11.36,
+    "problema": "palavra esticada (1.4 s): «mil,»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 11.36,
+    "problema": "palavra esticada (1.4 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 11.36,
+    "problema": "palavra esticada (1.4 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 11.36,
+    "problema": "palavra esticada (1.4 s): «nove»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 24.5,
+    "problema": "ritmo rápido (224 palavras/min)"
+   }
+  ]
+ },
+ "ch07_deus_heroi_e_dono_do_mundo": {
+  "duracao": 68.43857142857142,
+  "ritmo": 145.54542781534843,
+  "lufs": -17.55,
+  "ruido": -62.005767822265625,
+  "criticos": 0,
+  "avisos": 24,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 6.58,
+    "problema": "palavra esticada (3.6 s): «em»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 10.2,
+    "problema": "palavra esticada (2.1 s): «Guerras»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 13.44,
+    "problema": "palavra esticada (0.8 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 20.74,
+    "problema": "pronúncia duvidosa (confiança 0.11): «Reed»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 21.86,
+    "problema": "palavra esticada (1.2 s): «ele»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 25.4,
+    "problema": "palavra esticada (0.8 s): «em»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 26.16,
+    "problema": "palavra esticada (1.4 s): «mil,»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 26.16,
+    "problema": "palavra esticada (1.4 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 26.16,
+    "problema": "palavra esticada (1.4 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 26.16,
+    "problema": "palavra esticada (1.4 s): «um»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 34.5,
+    "problema": "salto de volume de -10 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 36.0,
+    "problema": "salto de volume de +9 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 41.44,
+    "problema": "palavra esticada (1.1 s): «mil»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 41.44,
+    "problema": "palavra esticada (1.1 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 42.9,
+    "problema": "palavra esticada (0.8 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 46.96,
+    "problema": "palavra esticada (0.8 s): «em»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 47.72,
+    "problema": "palavra esticada (0.9 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 47.72,
+    "problema": "palavra esticada (0.9 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 48.6,
+    "problema": "palavra esticada (0.9 s): «na»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 57.0,
+    "problema": "salto de volume de +8 dB entre trechos"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 58.62,
+    "problema": "palavra esticada (1.1 s): «mil»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 58.62,
+    "problema": "palavra esticada (1.1 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 58.62,
+    "problema": "palavra esticada (1.1 s): «e»"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 65.26,
+    "problema": "palavra esticada (0.7 s): «Jr.,»"
+   }
+  ]
+ },
+ "ch08_final": {
+  "duracao": 41.391927437641726,
+  "ritmo": 165.85127201565558,
+  "lufs": -17.02,
+  "ruido": -60.72911834716797,
+  "criticos": 0,
+  "avisos": 3,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 2.68,
+    "problema": "ritmo rápido (222 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 24.94,
+    "problema": "ritmo rápido (218 palavras/min)"
+   },
+   {
+    "gravidade": "aviso",
+    "tempo": 37.44,
+    "problema": "ritmo rápido (227 palavras/min)"
+   }
+  ]
+ },
+ "ch09_encerramento_cta": {
+  "duracao": 14.979115646258503,
+  "ritmo": 185.1851851851852,
+  "lufs": -18.72,
+  "ruido": -62.17121505737305,
+  "criticos": 0,
+  "avisos": 1,
+  "itens": [
+   {
+    "gravidade": "aviso",
+    "tempo": 11.96,
+    "problema": "ritmo rápido (229 palavras/min)"
+   }
+  ]
+ }
+}
