@@ -70,3 +70,12 @@ Branch de trabalho: `ep01-roteiro`; unido ao `main` em 04/12/2026 (avanço diret
 7. **Teste de render no PC do dono** para medir o tempo por frame em 1080p.
 8. **Nome do canal**.
 9. ~~Unir `ep01-roteiro` ao `main`~~ — feito.
+
+## Sprint de entrega (prazo do dono: amanhã)
+- Narração v3 frase por frase (agent/narrar_frases.py), 11 capítulos, QC 0 críticos (detector "som fora do texto").
+- Planos de TODOS os capítulos via agent/gerar_planos.py + episodios/ep01-doutor-destino/decupagem/*.py (~160 planos),
+  conferidos por folha de contato (agent/conferir_planos.sh).
+- Render: notebook do dono (Ryzen 7 5825U, Radeon integrada) em modo `rapida` (1280x720, sem motion blur), do começo
+  para o fim; servidor renderiza de trás para frente (agent/render_servidor.sh) e publica video/<parte>_rapida.mp4 no
+  branch assets; `python renderizar.py ep01-doutor-destino episodio` junta tudo.
+- Pendente: trilha (dono baixa), legendas/rótulos (versão 2).
