@@ -30,6 +30,8 @@ Resumo para retomar o trabalho em qualquer sessão. Regras fixas em `REGRAS-DO-C
 | `blender/chars/elenco.py` | fichas do elenco do EP01 (10 personagens) |
 | `blender/elenco_sheet.py` | foto de elenco + retratos: `blender -b -P blender/elenco_sheet.py -- <saida> 60` |
 | `agent/` + `.github/workflows/narrar.yml` | agente de narração Fish Audio (PT-BR) + transcrição palavra a palavra; `agent/extrair_narracao.py` gera `narracao/*.txt` do roteiro |
+| `blender/cenarios/acampamento.py` | acampamento cigano, `build("noite"\|"dia")`: tendas em cúpula, carroça-casa, fogueira e lanternas com tremulação, pinheiros, montanhas, céu |
+| `blender/cenario_preview.py` | prévia de cenário em 3 ângulos com personagens: `blender -b -P blender/cenario_preview.py -- acampamento noite <saida> 40` |
 | `blender/demos/camera_dinamica.py` | demo técnica: close nos olhos → grua revelando anel de Doombots → crash zoom com motion blur e dutch |
 | `episodios/ep01-doutor-destino/roteiro.md` | roteiro PT-BR com indicações de cena, marcas de câmera e checagem de fatos |
 | `episodios/ep01-doutor-destino/trilha.md` | plano de trilha: cues, desenho de som, sincronia, mixagem, lista de busca |
@@ -44,8 +46,8 @@ Branch de trabalho: `ep01-roteiro` (ainda não unido ao `main`).
    Falta: unir ao `main` (o GitHub só mostra a Action no branch principal) e o dono cadastrar neste repositório os
    segredos `FISH_API_KEY` e `FISH_VOICE_ID` (voz em português).
 4. **Música**: depois da narração, o dono baixa 2–3 opções por cue (lista em `trilha.md`) e envia.
-5. **Modelagem**: elenco v1 pronto para aprovação (`referencias/elenco_ep01_v1.jpg`). Faltam Mefisto, Doutor Estranho
-   e figurantes, e todos os **cenários**. Lista original: elenco e cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
+5. **Modelagem**: elenco **aprovado** (`referencias/elenco_ep01_v1.jpg`). Cenário 1/8 pronto para aprovação: acampamento
+   noite/dia (`referencias/cenario_acampamento_v1.jpg`). Faltam Mefisto, Doutor Estranho, figurantes e os outros **cenários**. Lista original: elenco e cenários listados no fim do roteiro (Victor criança e jovem, Werner, Cynthia,
    Barão, soldados, Reed jovem, monges, Mefisto, Doutor Estranho, Valéria, Kristoff, figurantes; acampamento,
    montanha nevada, castelo, universidade/laboratório, mosteiro + forja, praça, portal do inferno, espaço).
 6. **Lista de planos** (`episode.json`) ancorada na transcrição; câmera gerada a partir dela.
