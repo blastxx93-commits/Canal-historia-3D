@@ -71,9 +71,16 @@ def build_forja():
     add("cube", (0, 1.5, 0.35), (0.35, 0.3, 0.35), m=FER, bevel=0.03)
     add("cube", (0, 1.5, 0.82), (0.75, 0.28, 0.12), m=FER, bevel=0.03)
     add("cone", (0.95, 1.5, 0.82), (1, 0.6, 0.6), rot=(0, 90, 0), m=FER, radius1=0.18, radius2=0, depth=0.5)
-    add("cube", (0, 1.45, 1.02), (0.36, 0.08, 0.4), rot=(80, 0, 0), m=mat("mascara_quente", "#C24A2A", rough=0.4, emit=3), bevel=0.12)
-    for s in (-1, 1):
-        add("uv_sphere", (s * 0.13, 1.37, 1.05), (0.07, 0.02, 0.035), m=mat("fenda", "#1A0A06"))
+    # a máscara recém-forjada, em pé sobre a bigorna, ainda incandescente: olhos e boca recortados
+    QUENTE = mat("mascara_quente", "#C24A2A", rough=0.4, emit=2.5)
+    add("cube", (0, 1.48, 1.32), (0.3, 0.06, 0.36), rot=(-12, 0, 0), m=QUENTE, bevel=0.14, subsurf=1)
+    FENDA = mat("fenda", "#1A0A06")
+    for s_ in (-1, 1):
+        add("uv_sphere", (s_ * 0.11, 1.41, 1.39), (0.075, 0.02, 0.035), m=FENDA)
+        add("cube", (s_ * 0.11, 1.405, 1.46), (0.09, 0.012, 0.02), rot=(-12, s_ * -15, 0), m=mat("brasa_borda", "#FFB347", emit=8))
+    add("cube", (0, 1.43, 1.17), (0.09, 0.015, 0.03), m=FENDA)
+    for k in range(5):
+        add("cube", (-0.06 + k * 0.03, 1.415, 1.17), (0.006, 0.012, 0.025), m=QUENTE)
     add("cylinder", (-0.6, 1.2, 0.95), (0.03, 0.03, 0.35), rot=(0, 70, 20), m=mat("cabo_martelo", "#5A3A24"))
     add("cube", (-0.92, 1.1, 1.06), (0.08, 0.08, 0.12), rot=(0, 70, 20), m=FER)
     FAI = mat("faisca", "#FFC24F", emit=15)

@@ -1,0 +1,514 @@
+{
+ "capitulo": "ch00_gancho",
+ "duracao": 49.2,
+ "nota": "Índices de palavra = posição em words/ch00_gancho.words.json. Câmera: base / ênfase / set piece conforme referencias/analise-direcao-dinamica.md.",
+ "planos": [
+  {
+   "id": "G01_terra",
+   "inicio": 0,
+   "cenario": "espaco:orbita",
+   "nota": "Ele governa um país inteiro — Terra girando; CRASH até a Latvéria em 'país'",
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0, -30, 24)",
+     "alvo": "V(0, 0, 4)",
+     "lente": 35,
+     "curva": "linear"
+    },
+    {
+     "palavra": 3,
+     "desloc": -2,
+     "pos": "V(0, -27.5, 22)",
+     "alvo": "V(0, 0, 4.5)",
+     "lente": 35,
+     "curva": "expo_in"
+    },
+    {
+     "t": 0.88,
+     "pos": "pts['latveria']*1.45",
+     "alvo": "pts['latveria']",
+     "lente": 35,
+     "roll": -4,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "pts['latveria']*1.4",
+     "alvo": "pts['latveria']",
+     "lente": 35,
+     "roll": -4.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "G02_castelo",
+   "inicio": 5,
+   "cenario": "castelo:exterior",
+   "nota": "e não pode ser preso em lugar nenhum do mundo — GRUA subindo da estrada até a janela acesa (ease-out)",
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(12, -34, 7)",
+     "alvo": "V(0, 2, 36)",
+     "lente": 22,
+     "roll": 3,
+     "curva": "seno"
+    },
+    {
+     "t": 1,
+     "pos": "V(-4, -13, 31.5)",
+     "alvo": "V(0, -2, 31)",
+     "lente": 30,
+     "roll": 0,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "G03_trono_poder",
+   "inicio": 15,
+   "cenario": "castelo:trono",
+   "nota": "Já roubou o poder de um ser cósmico — contra-plongée no trono; magia verde na mão em 'poder'",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0, 22.8, 0.9)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(-2.2, 19.3, 0)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(2.2, 19.3, 0)",
+     "rz": 0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "magia",
+     "quem": "destino",
+     "palavra": 18,
+     "lado": "R",
+     "cor": "#7CFF9A"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.9, 18.0, 0.45)",
+     "alvo": "V(0, 22.8, 2.4)",
+     "lente": 24,
+     "roll": 0,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.6, 19.1, 0.55)",
+     "alvo": "V(0, 22.8, 2.5)",
+     "lente": 24,
+     "roll": 2.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "G04_deus",
+   "inicio": 23,
+   "cenario": "espaco:orbita",
+   "nota": "já virou Deus de um universo inteiro — ESCALA: recuo revela o Destino gigante atrás do planeta",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0, 26, -8.5)",
+     "rz": 0,
+     "escala": 14
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "olhos",
+     "quem": "destino",
+     "palavra": 25,
+     "de": 4,
+     "para": 40,
+     "frames": 10
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0, -17, 3)",
+     "alvo": "V(0, 0, 4)",
+     "lente": 35,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(0, -66, 9)",
+     "alvo": "V(0, 10, 9)",
+     "lente": 35,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0, -20, 30)",
+    "alvo": "V(0, 26, 15)",
+    "energia": 12000,
+    "tamanho": 20
+   }
+  },
+  {
+   "id": "G05_inferno",
+   "inicio": 30,
+   "cenario": "inferno:portal",
+   "nota": "e durante anos desceu ao inferno para enfrentar o próprio diabo — descida com DUTCH crescente",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0, -2, 4.1)",
+     "rz": 180,
+     "apelido": "destino"
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "andar",
+     "quem": "destino",
+     "t": 0,
+     "para": "V(0, 3.6, 1.1)"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0, -9.5, 8.8)",
+     "alvo": "V(0, 16, 0)",
+     "lente": 24,
+     "roll": 0,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(2.4, -3.5, 7.2)",
+     "alvo": "V(0, 12, 1)",
+     "lente": 24,
+     "roll": -9,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0, 0, 6)",
+    "alvo": "V(0, 4, 2)",
+    "energia": 300,
+    "tamanho": 3
+   }
+  },
+  {
+   "id": "G06_mascara",
+   "inicio": 41,
+   "cenario": "castelo:trono",
+   "nota": "Mas o homem mais temido da Marvel esconde um segredo atrás da máscara de ferro — avanço lento até o rosto",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0, 22.8, 0.9)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(-2.2, 19.3, 0)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(2.2, 19.3, 0)",
+     "rz": 0
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.2, 18.4, 1.6)",
+     "alvo": "V(0, 22.8, 2.55)",
+     "lente": 35,
+     "curva": "seno"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.12, 21.05, 2.72)",
+     "alvo": "V(0, 22.46, 2.72)",
+     "lente": 50,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "G07_olhos",
+   "inicio": 56,
+   "cenario": "castelo:trono",
+   "nota": "o que, exatamente, tem embaixo dela? — close; SNAP e olhos acendendo em 'embaixo'; segura na pausa",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0, 22.8, 0.9)",
+     "rz": 0
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "olhos",
+     "quem": "destino",
+     "palavra": 60,
+     "de": 4,
+     "para": 30,
+     "frames": 5
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.1, 21.08, 2.72)",
+     "alvo": "V(0, 22.46, 2.72)",
+     "lente": 50,
+     "curva": "linear"
+    },
+    {
+     "palavra": 60,
+     "desloc": -1,
+     "pos": "V(0.08, 21.12, 2.72)",
+     "alvo": "V(0, 22.46, 2.72)",
+     "lente": 50,
+     "curva": "expo_in"
+    },
+    {
+     "palavra": 60,
+     "desloc": 3,
+     "pos": "V(0.02, 21.72, 2.74)",
+     "alvo": "V(0, 22.46, 2.74)",
+     "lente": 55,
+     "roll": -2,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.0, 21.78, 2.74)",
+     "alvo": "V(0, 22.46, 2.74)",
+     "lente": 55,
+     "roll": -2.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "G08_pacto",
+   "inicio": 62,
+   "cenario": "acampamento:noite",
+   "nota": "Hoje você vai descobrir que pacto a mãe dele fez com um demônio — Cynthia, magia vermelha e fumaça",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(1.2, -1.0, 0.05)",
+     "rz": -30
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "magia",
+     "quem": "cynthia",
+     "palavra": 68,
+     "lado": "R",
+     "cor": "#FF3B30",
+     "angulo": -45
+    },
+    {
+     "tipo": "fumaca",
+     "palavra": 72,
+     "onde": "V(0.2, -0.2, 0.9)",
+     "cor": "#B8222C",
+     "n": 60
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.9, -4.6, 1.45)",
+     "alvo": "V(1.0, -0.9, 1.75)",
+     "lente": 35,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(2.4, -3.6, 1.6)",
+     "alvo": "V(1.0, -0.9, 1.75)",
+     "lente": 40,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(2.4, -3.0, 2.2)",
+    "alvo": "V(1.2, -1.0, 1.8)",
+    "energia": 120,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "G09_rival",
+   "inicio": 75,
+   "cenario": "laboratorio:ligada",
+   "nota": "por que ele odeia o Senhor Fantástico há mais de sessenta anos — Victor × Reed diante da máquina, deslize lateral",
+   "personagens": [
+    {
+     "nome": "victor_jovem",
+     "loc": "V(-1.7, -1.0, 0)",
+     "rz": 90
+    },
+    {
+     "nome": "reed_jovem",
+     "loc": "V(1.7, -1.0, 0)",
+     "rz": -90
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "virar",
+     "quem": "reed_jovem",
+     "palavra": 79,
+     "graus": -15
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-1.4, -6.6, 1.7)",
+     "alvo": "V(0, 0.4, 1.65)",
+     "lente": 30,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.9, -6.3, 1.75)",
+     "alvo": "V(0, 0.4, 1.65)",
+     "lente": 30,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "exposicao": -0.6
+  },
+  {
+   "id": "G10_forja",
+   "inicio": 86,
+   "cenario": "mosteiro:forja",
+   "nota": "e, no final, a resposta sobre o rosto dele. Ela é mais perturbadora do que parece — avanço até a máscara; SNAP em 'perturbadora'",
+   "personagens": [
+    {
+     "nome": "monge",
+     "loc": "V(1.9, 3.1, 0)",
+     "rz": 150
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.9, -1.8, 1.75)",
+     "alvo": "V(0, 1.4, 1.3)",
+     "lente": 30,
+     "curva": "seno"
+    },
+    {
+     "palavra": 98,
+     "desloc": -1,
+     "pos": "V(0.5, 0.0, 1.45)",
+     "alvo": "V(0, 1.4, 1.32)",
+     "lente": 45,
+     "curva": "expo_in"
+    },
+    {
+     "palavra": 98,
+     "desloc": 3,
+     "pos": "V(0.12, 0.52, 1.34)",
+     "alvo": "V(0, 1.4, 1.32)",
+     "lente": 35,
+     "roll": 3,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.1, 0.56, 1.34)",
+     "alvo": "V(0, 1.4, 1.32)",
+     "lente": 35,
+     "roll": 3.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "G11_cinema",
+   "inicio": 102,
+   "cenario": "castelo:exterior",
+   "nota": "Em poucos dias ele chega aos cinemas com o rosto de Robert Downey Jr. — da janela, GRUA recuando até o céu e a lua",
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-5, -12, 32)",
+     "alvo": "V(0, -2, 31)",
+     "lente": 30,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(-48, -80, 30)",
+     "alvo": "V(0, 0, 31)",
+     "lente": 35,
+     "roll": 2,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "G12_abrir",
+   "inicio": 116,
+   "cenario": "castelo:trono",
+   "nota": "Antes disso, vamos abrir a história completa. — ESCALA: do rosto, recuo longo pelo salão até a entrada",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0, 22.8, 0.9)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(-2.2, 19.3, 0)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(2.2, 19.3, 0)",
+     "rz": 0
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.1, 21.3, 2.72)",
+     "alvo": "V(0, 22.46, 2.72)",
+     "lente": 45,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(0, -0.5, 2.3)",
+     "alvo": "V(0, 22, 2.8)",
+     "lente": 24,
+     "curva": "linear"
+    }
+   ]
+  }
+ ]
+}
