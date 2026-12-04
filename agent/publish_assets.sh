@@ -16,7 +16,7 @@ for attempt in 1 2 3 4 5 6; do
   cd "$WT"
   git config user.name "canal-historia-3d-agent"
   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-  git add -A "$DEST"
+  git add -A -f "$DEST"
   if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
   git commit -q -m "$MSG"
   if git push -q origin HEAD:assets; then echo "Publicado (tentativa $attempt)"; exit 0; fi
