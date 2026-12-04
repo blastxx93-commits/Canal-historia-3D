@@ -1,0 +1,37 @@
+"""Capítulo 6 — A dívida com o Diabo."""
+PARTE, PREFIXO = "cap06", "C6_"
+LR = lambda p, a, e=140: {"luz_rosto": {"pos": p, "alvo": a, "energia": e, "tamanho": 1.5}}
+ze = lambda y: 3.0 - 0.55 * y          # degraus da escada do inferno
+PLANOS = [
+    dict(ancora="Mas Destino nunca", cen="castelo:trono", pers=[("destino", (0, 22.8, 0.9), 0)],
+         cam=((0, 15.5, 3.6), (0, 21, 0.2), 26), mov="crash", forca=1.5),
+    dict(ancora="Durante anos", cen="inferno:portal", pers=[("destino", (0, 2, ze(2)), 180)],
+         cam=((0, -9, 8.5), (0, 16, 0), 24), mov="push", ev=[dict(tipo="andar", quem="destino", para=(0, 5.5, ze(5.5)))]),
+    dict(ancora="ele enfrenta Mefisto", cen="inferno:portal", pers=[("destino", (0, 6, ze(6)), 180)],
+         cam=((-16, 10, 10), (0, 40, 14), 30), mov="dutch",
+         ev=[dict(tipo="magia", quem="destino", em="Mefisto", lado="R", cor="#7CFF9A", angulo=-110, tam=1.4)]),
+    dict(ancora="E perde", cen="inferno:portal", pers=[("destino", (0, 4, ze(4)), 0)],
+         cam=((0.45, 2.1, ze(4) + 2.15), (0, 4, ze(4) + 1.82), 40), mov="parado", extra={"exposicao": -0.5}),
+    dict(ancora="Até que, em", cen="cartela:1989", cam=((0, -9, 1.3), (0, 0, 1.0), 35), mov="push"),
+    dict(ancora="numa história ao lado", cen="inferno:portal",
+         pers=[("destino", (-0.8, 10, ze(10)), 180), ("estranho", (0.8, 10, ze(10)), 180)],
+         cam=((0, 4.5, 1.0), (0, 14, -1.0), 28), mov="push"),
+    dict(ancora="Destino finalmente vence", cen="inferno:portal",
+         pers=[("destino", (-0.8, 10, ze(10)), 180), ("estranho", (0.8, 10, ze(10)), 180)],
+         cam=((1.0, 13.2, -1.2), (0, 10, -0.75), 26), mov="grua_sobe", forca=0.4,
+         ev=[dict(tipo="magia", quem="destino", em="vence", lado="R", cor="#7CFF9A", angulo=-100, tam=1.3),
+             dict(tipo="magia", quem="estranho", em="vence", lado="L", cor="#FFB347", angulo=-100, tam=1.1)]),
+    dict(ancora="A alma de Cynthia", cen="inferno:libertacao", pers=[("cynthia", (0, 15, 3.4), 0)],
+         cam=((6, 3, 0.5), (0, 16, 1.5), 24), mov="tilt_sobe", forca=0.5),
+    dict(ancora="Talvez seja o momento", cen="inferno:libertacao", pers=[("destino", (0, 10, ze(10)), 180), ("cynthia", (0, 15, 3.4), 0)],
+         cam=((3, 6, 1), (0, 13, 1.5), 28), mov="orbita_e"),
+    dict(ancora="O homem que ameaça", cen="inferno:libertacao", pers=[("destino", (0, 10, ze(10)), 180)],
+         cam=((0.8, 12.7, -0.85), (0, 10, -0.7), 38), mov="push", forca=0.5),
+    dict(ancora="Mas a humanidade", cen="vila:tarde", pers=[("valeria", (-2.8, -0.5, 0), 25)],
+         cam=((0.5, -5.0, 1.4), (-2.8, -0.5, 1.6), 32), mov="push", extra={"exposicao": -1.0}),
+    dict(ancora="Para conseguir", cen="vila:tarde", pers=[("valeria", (0, -1, 0), 0)],
+         cam=((0.8, -3.6, 1.3), (0, -1, 1.6), 34), mov="dutch",
+         ev=[dict(tipo="fumaca", em="demônios", onde=(0, -0.6, 0.2), cor="#B8222C", n=90, brilho=4)],
+         extra={**LR((0.9, -3.0, 2.3), (0, -1, 1.65), 120), "exposicao": -0.6}),
+    dict(ancora="O mesmo homem", cen="inferno:portal", pers=[("destino", (0, 6, ze(6)), 180)], cam=((0, -9, 8.5), (0, 16, 0), 24), mov="recua"),
+]

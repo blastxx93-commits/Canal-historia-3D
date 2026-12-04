@@ -8,6 +8,8 @@ from mathutils import Vector
 from lib import mat, add, light, world
 
 TEXTOS = {
+    "inscreva": ("INSCREVA-SE", "E ATIVE O SININHO", "#B8222C"),
+    "nova_york": ("NOVA YORK", "UNIVERSIDADE EMPIRE STATE", "#3D5A8A"),
     "1962": ("JULHO DE 1962", "QUARTETO FANTÁSTICO Nº 5", "#2E7D4F"),
     "1964": ("1964", "A ORIGEM COMPLETA", "#2E7D4F"),
     "imunidade": ("IMUNIDADE", "DIPLOMÁTICA", "#2E7D4F"),

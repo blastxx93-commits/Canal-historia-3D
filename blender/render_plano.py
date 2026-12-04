@@ -191,7 +191,7 @@ json.dump({"id": PID, "frame_inicial": f_ini, "frames": N}, open(os.path.join(OU
 if "--blend" in argv:
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, PID, PID + ".blend"))
 if "--still" in argv:  # só alguns quadros-chave para conferência rápida
-    for f in sorted({1, N // 3, (2 * N) // 3, N}):
+    for f in ([max(1, (2 * N) // 3)] if "--um" in argv else sorted({1, N // 3, (2 * N) // 3, N})):
         sc.frame_set(f); sc.render.filepath = os.path.join(OUT, PID, f"still_{f:04d}.png"); bpy.ops.render.render(write_still=True)
 else:
     bpy.ops.render.render(animation=True)

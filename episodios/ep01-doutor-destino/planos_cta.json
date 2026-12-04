@@ -1,0 +1,166 @@
+{
+ "capitulo": "ch03b_cta_meio",
+ "duracao": 15.68,
+ "nota": "gerado por agent/gerar_planos.py",
+ "planos": [
+  {
+   "id": "CT_01",
+   "inicio": 0,
+   "cenario": "laboratorio:normal",
+   "nota": "Um segundo antes de ver o que Victor fez com aquele rosto. — push",
+   "personagens": [
+    {
+     "nome": "victor_jovem",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.200, -3.400, 1.650)",
+     "alvo": "V(0.000, -1.000, 1.720)",
+     "lente": 34,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.168, -3.016, 1.661)",
+     "alvo": "V(0.000, -1.000, 1.720)",
+     "lente": 34,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "exposicao": -0.6,
+   "luz_rosto": {
+    "pos": "V(0.9, -2.8, 2.4)",
+    "alvo": "V(0, -1.0, 1.75)",
+    "energia": 100,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "CT_02",
+   "inicio": 12,
+   "cenario": "cartela:inscreva",
+   "nota": "Se essa história está te prendendo, se inscreve no canal e ativa o sininho. — push",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.000, -9.000, 1.300)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "pos": "V(0.000, -7.560, 1.252)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "expo_in",
+     "palavra": 25,
+     "desloc": -1
+    },
+    {
+     "pos": "V(0.000, -7.560, 1.252)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 50.8,
+     "roll": 1.5,
+     "curva": "linear",
+     "palavra": 25,
+     "desloc": 3
+    },
+    {
+     "pos": "V(0.000, -7.560, 1.252)",
+     "alvo": "V(0.000, 0.000, 1.000)",
+     "lente": 50.8,
+     "roll": 2.25,
+     "curva": "linear",
+     "t": 1
+    }
+   ]
+  },
+  {
+   "id": "CT_03",
+   "inicio": 26,
+   "cenario": "castelo:trono",
+   "nota": "É de graça e ajuda a trazer a história completa de outros personagens. — orbita_e",
+   "personagens": [
+    {
+     "nome": "destino",
+     "loc": "V(0.000, 22.800, 0.900)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(-2.200, 19.500, 0.000)",
+     "rz": 0
+    },
+    {
+     "nome": "doombot",
+     "loc": "V(2.200, 19.500, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.517, 0.571, 10.500)",
+     "alvo": "V(0.000, 17.000, 1.000)",
+     "lente": 20,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(6.416, 1.668, 10.500)",
+     "alvo": "V(0.000, 17.000, 1.000)",
+     "lente": 20,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "CT_04",
+   "inicio": 39,
+   "cenario": "espaco:orbita",
+   "nota": "Agora, de volta à história. — crash",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.000, -38.000, 8.000)",
+     "alvo": "V(0.000, 0.000, 2.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 0.62,
+     "pos": "V(0.000, -36.100, 7.700)",
+     "alvo": "V(0.000, 0.000, 2.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "expo_in"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.000, -17.100, 4.700)",
+     "alvo": "V(0.000, 0.000, 2.000)",
+     "lente": 40.2,
+     "roll": -3.0,
+     "curva": "linear"
+    }
+   ]
+  }
+ ]
+}

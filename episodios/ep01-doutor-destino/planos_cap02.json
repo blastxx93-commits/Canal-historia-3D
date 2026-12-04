@@ -1,0 +1,832 @@
+{
+ "capitulo": "ch02_a_noite_na_neve",
+ "duracao": 70.1,
+ "nota": "gerado por agent/gerar_planos.py",
+ "planos": [
+  {
+   "id": "C2_01",
+   "inicio": 0,
+   "cenario": "acampamento:dia",
+   "nota": "Os anos passam. Werner cria o filho sozinho. — push",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 15
+    },
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.700, -1.300, 0.000)",
+     "rz": -20
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.800, -6.000, 1.600)",
+     "alvo": "V(0.300, -1.000, 1.200)",
+     "lente": 28,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(1.560, -5.200, 1.536)",
+     "alvo": "V(0.300, -1.000, 1.200)",
+     "lente": 28,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_02",
+   "inicio": 8,
+   "cenario": "acampamento:dia",
+   "nota": "Até que um dia, soldados aparecem no acampamento. — deriva",
+   "personagens": [
+    {
+     "nome": "soldado",
+     "loc": "V(-1.750, -3.100, 0.000)",
+     "rz": 160
+    },
+    {
+     "nome": "werner",
+     "loc": "V(0.600, 1.000, 0.000)",
+     "rz": 0
+    },
+    {
+     "nome": "victor_crianca",
+     "loc": "V(1.200, 0.800, 0.000)",
+     "rz": -10
+    },
+    {
+     "nome": "soldado",
+     "loc": "V(3.500, 5.500, 0.000)",
+     "rz": 200
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "andar",
+     "quem": "soldado",
+     "para": "V(-1.600, -2.400, 0.000)"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-0.866, -5.333, 1.500)",
+     "alvo": "V(0.600, 1.000, 1.200)",
+     "lente": 28,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-1.734, -5.067, 1.500)",
+     "alvo": "V(0.600, 1.000, 1.200)",
+     "lente": 28,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_03",
+   "inicio": 16,
+   "cenario": "castelo:trono",
+   "nota": "A esposa do barão, o nobre que manda na região, está doente. É câncer. — push",
+   "personagens": [
+    {
+     "nome": "barao",
+     "loc": "V(0.000, 8.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.700, 4.600, 1.750)",
+     "alvo": "V(0.000, 8.000, 1.800)",
+     "lente": 38,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.588, 5.144, 1.758)",
+     "alvo": "V(0.000, 8.000, 1.800)",
+     "lente": 38,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.200, 5.500, 2.600)",
+    "alvo": "V(0.000, 8.000, 1.850)",
+    "energia": 160,
+    "tamanho": 1.5
+   },
+   "exposicao": -0.3
+  },
+  {
+   "id": "C2_04",
+   "inicio": 30,
+   "cenario": "castelo:trono",
+   "nota": "E o barão exige o melhor curandeiro da latvéria. — grua_sobe",
+   "personagens": [
+    {
+     "nome": "barao",
+     "loc": "V(0.000, 8.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.400, 6.400, 0.121)",
+     "alvo": "V(0.000, 8.000, 1.738)",
+     "lente": 26,
+     "roll": -1.5,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.400, 6.400, 0.500)",
+     "alvo": "V(0.000, 8.000, 1.900)",
+     "lente": 26,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.200, 5.500, 2.600)",
+    "alvo": "V(0.000, 8.000, 1.850)",
+    "energia": 160,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C2_05",
+   "inicio": 39,
+   "cenario": "acampamento:noite",
+   "nota": "Werner sabe que não existe cura. Tenta mesmo assim. — push",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-0.800, -4.000, 1.500)",
+     "alvo": "V(0.000, -1.000, 1.600)",
+     "lente": 36,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-0.736, -3.760, 1.508)",
+     "alvo": "V(0.000, -1.000, 1.600)",
+     "lente": 36,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0.900, -3.000, 2.300)",
+    "alvo": "V(0.000, -1.000, 1.650)",
+    "energia": 140,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C2_06",
+   "inicio": 48,
+   "cenario": "castelo:trono",
+   "nota": "E a mulher morre. — grua_desce",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(4.500, 1.000, 13.180)",
+     "alvo": "V(0.000, 17.000, 1.000)",
+     "lente": 20,
+     "roll": -1.5,
+     "curva": "seno"
+    },
+    {
+     "t": 1,
+     "pos": "V(4.500, 1.000, 10.500)",
+     "alvo": "V(0.000, 17.000, 1.000)",
+     "lente": 20,
+     "roll": -0.75,
+     "curva": "linear"
+    }
+   ],
+   "exposicao": -0.8
+  },
+  {
+   "id": "C2_07",
+   "inicio": 52,
+   "cenario": "castelo:trono",
+   "nota": "O barão não aceita. Vara ele e o cigano não falhou. — dutch",
+   "personagens": [
+    {
+     "nome": "barao",
+     "loc": "V(0.000, 8.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-0.900, 5.200, 1.400)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 40,
+     "roll": 9,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-0.792, 5.536, 1.454)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 40,
+     "roll": 12,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(-1.000, 5.600, 2.400)",
+    "alvo": "V(0.000, 8.000, 1.850)",
+    "energia": 200,
+    "tamanho": 1.5
+   },
+   "exposicao": -0.5
+  },
+  {
+   "id": "C2_08",
+   "inicio": 63,
+   "cenario": "castelo:trono",
+   "nota": "O cigano matou. — parado",
+   "personagens": [
+    {
+     "nome": "barao",
+     "loc": "V(0.000, 8.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.150, 5.600, 1.820)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 32,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "pos": "V(0.145, 5.672, 1.821)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 32,
+     "roll": -0.75,
+     "curva": "expo_in",
+     "palavra": 65,
+     "desloc": -1
+    },
+    {
+     "pos": "V(0.145, 5.672, 1.821)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 46.4,
+     "roll": -0.75,
+     "curva": "linear",
+     "palavra": 65,
+     "desloc": 3
+    },
+    {
+     "pos": "V(0.145, 5.672, 1.821)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 46.4,
+     "roll": -1.125,
+     "curva": "linear",
+     "t": 1
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(-1.000, 5.600, 2.400)",
+    "alvo": "V(0.000, 8.000, 1.850)",
+    "energia": 200,
+    "tamanho": 1.5
+   },
+   "exposicao": -0.5
+  },
+  {
+   "id": "C2_09",
+   "inicio": 66,
+   "cenario": "acampamento:noite",
+   "nota": "Werner vira um homem caçado. — push",
+   "personagens": [
+    {
+     "nome": "soldado",
+     "loc": "V(-1.500, 2.000, 0.000)",
+     "rz": 200
+    },
+    {
+     "nome": "soldado",
+     "loc": "V(1.800, 2.400, 0.000)",
+     "rz": 160
+    },
+    {
+     "nome": "soldado",
+     "loc": "V(0.200, 3.200, 0.000)",
+     "rz": 180
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.200, -3.500, 0.500)",
+     "alvo": "V(0.200, 2.400, 1.400)",
+     "lente": 24,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.200, -2.556, 0.644)",
+     "alvo": "V(0.200, 2.400, 1.400)",
+     "lente": 24,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_10",
+   "inicio": 71,
+   "cenario": "montanha:tempestade",
+   "nota": "Ele pega o pequeno Victor e foge para as montanhas — push",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, 3.600, 0.608)",
+     "rz": 180
+    },
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, 3.100, 0.468)",
+     "rz": 180
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.600, -3.500, 0.400)",
+     "alvo": "V(0.000, 4.000, 1.000)",
+     "lente": 30,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.504, -2.300, 0.496)",
+     "alvo": "V(0.000, 4.000, 1.000)",
+     "lente": 30,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_11",
+   "inicio": 81,
+   "cenario": "montanha:tempestade",
+   "nota": "no meio do inverno. — grua_sobe",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, 3.600, 0.608)",
+     "rz": 180
+    },
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, 3.100, 0.468)",
+     "rz": 180
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(6.000, -16.000, -2.586)",
+     "alvo": "V(0.000, 10.000, -2.966)",
+     "lente": 24,
+     "roll": 1.5,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(6.000, -16.000, 9.000)",
+     "alvo": "V(0.000, 10.000, 2.000)",
+     "lente": 24,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_12",
+   "inicio": 85,
+   "cenario": "montanha:tempestade",
+   "nota": "Sem abrigo. Sem comida. — orbita_d",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, 3.600, 0.608)",
+     "rz": 0
+    },
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, 3.100, 0.468)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.385, 0.309, 1.280)",
+     "alvo": "V(0.300, 3.400, 1.852)",
+     "lente": 32,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.605, 0.139, 1.280)",
+     "alvo": "V(0.300, 3.400, 1.852)",
+     "lente": 32,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.500, 1.000, 3.000)",
+    "alvo": "V(0.300, 3.400, 1.300)",
+    "energia": 90,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C2_13",
+   "inicio": 89,
+   "cenario": "montanha:tempestade",
+   "nota": "Com soldados no rastro. — crash",
+   "personagens": [
+    {
+     "nome": "soldado",
+     "loc": "V(-1.000, -1.000, -0.680)",
+     "rz": 180
+    },
+    {
+     "nome": "soldado",
+     "loc": "V(1.000, -2.000, -0.960)",
+     "rz": 180
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.300, -6.000, -1.380)",
+     "alvo": "V(0.000, 4.000, 1.500)",
+     "lente": 28,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 0.62,
+     "pos": "V(0.285, -5.500, -1.236)",
+     "alvo": "V(0.000, 4.000, 1.500)",
+     "lente": 28,
+     "roll": 1.5,
+     "curva": "expo_in"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.135, -0.500, 0.204)",
+     "alvo": "V(0.000, 4.000, 1.500)",
+     "lente": 32.2,
+     "roll": 3.0,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_14",
+   "inicio": 93,
+   "cenario": "montanha:amanhecer",
+   "nota": "Victor sobrevive a fuga. — push",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, 3.100, 0.468)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.200, 0.400, 0.712)",
+     "alvo": "V(0.600, 3.100, 1.268)",
+     "lente": 34,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(1.142, 0.659, 0.765)",
+     "alvo": "V(0.600, 3.100, 1.268)",
+     "lente": 34,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_15",
+   "inicio": 97,
+   "cenario": "montanha:amanhecer",
+   "nota": "O pai, não. Werner morre de frio na neve. — escala",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, 3.100, 0.468)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.760, -1.960, 5.220)",
+     "alvo": "V(0.000, 10.000, 2.000)",
+     "lente": 24,
+     "roll": 1.5,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(6.000, -16.000, 9.000)",
+     "alvo": "V(0.000, 10.000, 2.000)",
+     "lente": 24,
+     "roll": 0,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_16",
+   "inicio": 106,
+   "cenario": "acampamento:noite",
+   "nota": "Sozinho, Victor encontra algo que a mãe deixou para trás, os instrumentos de magia — grua_sobe",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, -1.200, 0.000)",
+     "rz": 10
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "magia",
+     "quem": "victor_crianca",
+     "lado": "R",
+     "cor": "#B84AFF",
+     "angulo": -60,
+     "palavra": 117
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.900, -3.300, 0.166)",
+     "alvo": "V(0.600, -1.200, 0.664)",
+     "lente": 30,
+     "roll": -1.5,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(1.900, -3.300, 0.600)",
+     "alvo": "V(0.600, -1.200, 0.850)",
+     "lente": 30,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.600, -3.000, 1.800)",
+    "alvo": "V(0.600, -1.200, 1.000)",
+    "energia": 90,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C2_17",
+   "inicio": 121,
+   "cenario": "acampamento:noite",
+   "nota": "Livros, poções, segredos. — orbita_e",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, -1.200, 0.000)",
+     "rz": 10
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "fumaca",
+     "onde": "V(0.900, -1.500, 0.600)",
+     "cor": "#7A3AC8",
+     "n": 30,
+     "brilho": 4,
+     "palavra": 122
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-0.835, -3.039, 1.000)",
+     "alvo": "V(0.600, -1.200, 0.900)",
+     "lente": 32,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-0.347, -3.331, 1.000)",
+     "alvo": "V(0.600, -1.200, 0.900)",
+     "lente": 32,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.600, -3.000, 1.800)",
+    "alvo": "V(0.600, -1.200, 1.000)",
+    "energia": 90,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C2_18",
+   "inicio": 124,
+   "cenario": "acampamento:noite",
+   "nota": "E ali um menino órfão faz duas promessas. — push",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, -1.200, 0.000)",
+     "rz": 10
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.950, -3.600, 0.950)",
+     "alvo": "V(0.600, -1.200, 1.000)",
+     "lente": 38,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.916, -3.370, 0.955)",
+     "alvo": "V(0.600, -1.200, 1.000)",
+     "lente": 38,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.600, -3.000, 1.800)",
+    "alvo": "V(0.600, -1.200, 1.000)",
+    "energia": 90,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C2_19",
+   "inicio": 132,
+   "cenario": "castelo:trono",
+   "nota": "Vingar o pai contra o barão. — dutch",
+   "personagens": [
+    {
+     "nome": "barao",
+     "loc": "V(0.000, 8.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.600, 5.200, 1.600)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 34,
+     "roll": 9,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.528, 5.536, 1.630)",
+     "alvo": "V(0.000, 8.000, 1.850)",
+     "lente": 34,
+     "roll": 12,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.200, 5.500, 2.600)",
+    "alvo": "V(0.000, 8.000, 1.850)",
+    "energia": 160,
+    "tamanho": 1.5
+   },
+   "exposicao": -0.4
+  },
+  {
+   "id": "C2_20",
+   "inicio": 138,
+   "cenario": "inferno:portal",
+   "nota": "E, um dia, tirar a mãe do inferno. — push",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(0.000, 15.000, 3.400)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.000, -9.000, 8.500)",
+     "alvo": "V(0.000, 16.000, 1.000)",
+     "lente": 24,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.000, -5.000, 7.300)",
+     "alvo": "V(0.000, 16.000, 1.000)",
+     "lente": 24,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C2_21",
+   "inicio": 146,
+   "cenario": "laboratorio:normal",
+   "nota": "Só que para isso ele vai precisar de muito mais do que magia. — recua",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(4.540, -4.972, 2.944)",
+     "alvo": "V(-0.500, 2.000, 1.600)",
+     "lente": 20,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(5.500, -6.300, 3.200)",
+     "alvo": "V(-0.500, 2.000, 1.600)",
+     "lente": 20,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ]
+  }
+ ]
+}

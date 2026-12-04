@@ -1,0 +1,810 @@
+{
+ "capitulo": "ch01_o_filho_da_bruxa",
+ "duracao": 76.94,
+ "nota": "gerado por agent/gerar_planos.py",
+ "planos": [
+  {
+   "id": "C1_01",
+   "inicio": 0,
+   "cenario": "espaco:orbita",
+   "nota": "Latveria. Um reino pequeno escondido nos Alpes no coração da Europa. — crash",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(3.000, -19.000, 12.000)",
+     "alvo": "V(0.000, -9.000, 6.800)",
+     "lente": 45,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 0.62,
+     "pos": "V(2.850, -18.500, 11.740)",
+     "alvo": "V(0.000, -9.000, 6.800)",
+     "lente": 45,
+     "roll": 1.5,
+     "curva": "expo_in"
+    },
+    {
+     "t": 1,
+     "pos": "V(1.350, -13.500, 9.140)",
+     "alvo": "V(0.000, -9.000, 6.800)",
+     "lente": 51.7,
+     "roll": 3.0,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_02",
+   "inicio": 11,
+   "cenario": "castelo:exterior",
+   "nota": "Nos quadrinhos da Marvel é ali que tudo começa. — push",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-45.000, -75.000, 28.000)",
+     "alvo": "V(0.000, 0.000, 30.000)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-37.800, -63.000, 28.320)",
+     "alvo": "V(0.000, 0.000, 30.000)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_03",
+   "inicio": 20,
+   "cenario": "acampamento:noite",
+   "nota": "No acampamento de Ciganos, longe dos castelos e dos nobres, — grua_desce",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(9.000, -14.000, 13.473)",
+     "alvo": "V(0.000, 1.000, 1.000)",
+     "lente": 24,
+     "roll": 1.5,
+     "curva": "seno"
+    },
+    {
+     "t": 1,
+     "pos": "V(9.000, -14.000, 7.000)",
+     "alvo": "V(0.000, 1.000, 1.000)",
+     "lente": 24,
+     "roll": 0.75,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_04",
+   "inicio": 30,
+   "cenario": "acampamento:noite",
+   "nota": "nasce o menino chamado Victor von Doom. — push",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(1.200, -1.000, 0.050)",
+     "rz": -30
+    },
+    {
+     "nome": "werner",
+     "loc": "V(-0.400, -1.000, 0.000)",
+     "rz": 10
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.500, -6.000, 1.600)",
+     "alvo": "V(0.400, -0.900, 1.550)",
+     "lente": 28,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.484, -5.184, 1.592)",
+     "alvo": "V(0.400, -0.900, 1.550)",
+     "lente": 28,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0.600, -3.500, 2.400)",
+    "alvo": "V(0.400, -1.000, 1.600)",
+    "energia": 140,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_05",
+   "inicio": 37,
+   "cenario": "acampamento:noite",
+   "nota": "É um povo que vive na estrada. — deriva",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-3.080, -7.220, 1.300)",
+     "alvo": "V(-7.500, -1.500, 1.200)",
+     "lente": 30,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-3.920, -7.780, 1.300)",
+     "alvo": "V(-7.500, -1.500, 1.200)",
+     "lente": 30,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_06",
+   "inicio": 44,
+   "cenario": "acampamento:noite",
+   "nota": "Bem -vindo quando precisa curar alguém, e expulso quando deixa de ser útil. — orbita_e",
+   "personagens": [
+    {
+     "nome": "aldeao",
+     "loc": "V(-1.500, 1.200, 0.000)",
+     "rz": 25
+    },
+    {
+     "nome": "aldeao",
+     "loc": "V(1.600, 1.000, 0.000)",
+     "rz": -35
+    },
+    {
+     "nome": "werner",
+     "loc": "V(0.100, -1.300, 0.000)",
+     "rz": 170
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(3.559, -5.475, 2.200)",
+     "alvo": "V(0.000, 0.000, 0.900)",
+     "lente": 28,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(4.778, -4.451, 2.200)",
+     "alvo": "V(0.000, 0.000, 0.900)",
+     "lente": 28,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_07",
+   "inicio": 57,
+   "cenario": "acampamento:noite",
+   "nota": "Essa desconfiança vai moldar tudo que Victor se tornou. — dutch",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.500, -1.500, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.900, -4.200, 0.850)",
+     "alvo": "V(0.500, -1.500, 1.000)",
+     "lente": 35,
+     "roll": 9,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.852, -3.876, 0.868)",
+     "alvo": "V(0.500, -1.500, 1.000)",
+     "lente": 35,
+     "roll": 12,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.200, -3.000, 1.600)",
+    "alvo": "V(0.500, -1.500, 1.100)",
+    "energia": 90,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_08",
+   "inicio": 66,
+   "cenario": "acampamento:noite",
+   "nota": "O pai Werner é curandeiro. — push",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(0.300, -4.200, 1.700)",
+     "alvo": "V(0.000, -1.000, 1.650)",
+     "lente": 32,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.271, -3.893, 1.695)",
+     "alvo": "V(0.000, -1.000, 1.650)",
+     "lente": 32,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0.900, -3.000, 2.300)",
+    "alvo": "V(0.000, -1.000, 1.650)",
+    "energia": 140,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_09",
+   "inicio": 71,
+   "cenario": "acampamento:noite",
+   "nota": "O homem que o povo procura quando ninguém mais pode ajudar. — orbita_d",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": -25
+    },
+    {
+     "nome": "aldeao",
+     "loc": "V(-1.100, -1.800, 0.000)",
+     "rz": -70
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.894, -3.415, 1.400)",
+     "alvo": "V(-0.400, -1.200, 1.350)",
+     "lente": 32,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(2.261, -4.146, 1.400)",
+     "alvo": "V(-0.400, -1.200, 1.350)",
+     "lente": 32,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.500, -3.200, 2.300)",
+    "alvo": "V(-0.300, -1.300, 1.600)",
+    "energia": 140,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_10",
+   "inicio": 82,
+   "cenario": "acampamento:noite",
+   "nota": "A mãe, Cynthia, também conhece remédios. — push",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(1.200, -1.000, 0.050)",
+     "rz": -30
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.900, -4.600, 1.450)",
+     "alvo": "V(1.000, -0.900, 1.750)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(2.596, -4.008, 1.498)",
+     "alvo": "V(1.000, -0.900, 1.750)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(2.400, -3.000, 2.200)",
+    "alvo": "V(1.200, -1.000, 1.800)",
+    "energia": 120,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_11",
+   "inicio": 88,
+   "cenario": "acampamento:noite",
+   "nota": "Mas os dela não vêm de ervas. — grua_sobe",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(1.200, -1.000, 0.050)",
+     "rz": -30
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "magia",
+     "quem": "cynthia",
+     "lado": "R",
+     "cor": "#B84AFF",
+     "angulo": -50,
+     "palavra": 94
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.900, -3.300, 0.268)",
+     "alvo": "V(1.150, -1.000, 1.322)",
+     "lente": 30,
+     "roll": 1.5,
+     "curva": "expo_out"
+    },
+    {
+     "t": 1,
+     "pos": "V(1.900, -3.300, 0.800)",
+     "alvo": "V(1.150, -1.000, 1.550)",
+     "lente": 30,
+     "roll": 1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(2.400, -3.000, 2.200)",
+    "alvo": "V(1.200, -1.000, 1.800)",
+    "energia": 110,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_12",
+   "inicio": 95,
+   "cenario": "acampamento:noite",
+   "nota": "Cynthia é uma feiticeira. — parado",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(1.200, -1.000, 0.050)",
+     "rz": -30
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.400, -3.800, 1.650)",
+     "alvo": "V(1.220, -1.000, 1.800)",
+     "lente": 34,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "pos": "V(2.365, -3.716, 1.654)",
+     "alvo": "V(1.220, -1.000, 1.800)",
+     "lente": 34,
+     "roll": -0.75,
+     "curva": "expo_in",
+     "palavra": 98,
+     "desloc": -1
+    },
+    {
+     "pos": "V(2.365, -3.716, 1.654)",
+     "alvo": "V(1.220, -1.000, 1.800)",
+     "lente": 49.3,
+     "roll": -0.75,
+     "curva": "linear",
+     "palavra": 98,
+     "desloc": 3
+    },
+    {
+     "pos": "V(2.365, -3.716, 1.654)",
+     "alvo": "V(1.220, -1.000, 1.800)",
+     "lente": 49.3,
+     "roll": -1.125,
+     "curva": "linear",
+     "t": 1
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(2.400, -3.000, 2.200)",
+    "alvo": "V(1.200, -1.000, 1.800)",
+    "energia": 120,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_13",
+   "inicio": 99,
+   "cenario": "acampamento:noite",
+   "nota": "E ela quer mais poder. Muito mais do que qualquer magia comum pode dar. — orbita_e",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(1.200, -1.000, 0.050)",
+     "rz": -30
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "magia",
+     "quem": "cynthia",
+     "lado": "R",
+     "cor": "#FF3B30",
+     "angulo": -80,
+     "tam": 1.3,
+     "palavra": 103
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-1.734, -3.562, 1.500)",
+     "alvo": "V(1.200, -1.000, 1.600)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-1.027, -4.195, 1.500)",
+     "alvo": "V(1.200, -1.000, 1.600)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(0.000, -3.200, 2.300)",
+    "alvo": "V(1.200, -1.000, 1.800)",
+    "energia": 120,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_14",
+   "inicio": 113,
+   "cenario": "acampamento:noite",
+   "nota": "Então ela faz algo que vai marcar a família para sempre. Chama um demônio. — crash",
+   "personagens": [],
+   "eventos": [
+    {
+     "tipo": "fumaca",
+     "onde": "V(-5.200, 3.000, 1.200)",
+     "cor": "#B8222C",
+     "n": 70,
+     "palavra": 126
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-2.000, -4.000, 1.400)",
+     "alvo": "V(-5.200, 3.000, 1.600)",
+     "lente": 28,
+     "roll": -1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 0.62,
+     "pos": "V(-2.160, -3.650, 1.410)",
+     "alvo": "V(-5.200, 3.000, 1.600)",
+     "lente": 28,
+     "roll": -1.5,
+     "curva": "expo_in"
+    },
+    {
+     "t": 1,
+     "pos": "V(-3.760, -0.150, 1.510)",
+     "alvo": "V(-5.200, 3.000, 1.600)",
+     "lente": 32.2,
+     "roll": -3.0,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_15",
+   "inicio": 127,
+   "cenario": "inferno:portal",
+   "nota": "Mephisto, o senhor do inferno da Marvel. — dutch",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-16.000, 10.000, 10.000)",
+     "alvo": "V(0.000, 40.000, 14.000)",
+     "lente": 30,
+     "roll": 9,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(-14.080, 13.600, 10.480)",
+     "alvo": "V(0.000, 40.000, 14.000)",
+     "lente": 30,
+     "roll": 12,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_16",
+   "inicio": 134,
+   "cenario": "acampamento:noite",
+   "nota": "Pouco depois desse pacto, Cynthia morre. — grua_desce",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(6.000, -10.000, 8.838)",
+     "alvo": "V(-1.000, 6.400, 1.000)",
+     "lente": 30,
+     "roll": -1.5,
+     "curva": "seno"
+    },
+    {
+     "t": 1,
+     "pos": "V(6.000, -10.000, 5.000)",
+     "alvo": "V(-1.000, 6.400, 1.000)",
+     "lente": 30,
+     "roll": -0.75,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_17",
+   "inicio": 140,
+   "cenario": "acampamento:noite",
+   "nota": "Victor ainda é um bebê. — push",
+   "personagens": [
+    {
+     "nome": "werner",
+     "loc": "V(0.000, -1.000, 0.000)",
+     "rz": 0
+    },
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.550, -1.250, 0.000)",
+     "rz": -10,
+     "escala": 0.55
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.700, -4.800, 1.350)",
+     "alvo": "V(0.200, -1.000, 1.300)",
+     "lente": 30,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(1.460, -4.192, 1.342)",
+     "alvo": "V(0.200, -1.000, 1.300)",
+     "lente": 30,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.200, -3.200, 2.200)",
+    "alvo": "V(0.200, -1.000, 1.300)",
+    "energia": 140,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_18",
+   "inicio": 145,
+   "cenario": "inferno:portal",
+   "nota": "E a alma dela não descansa, fica presa no inferno nas mãos de Mephisto. — grua_desce",
+   "personagens": [
+    {
+     "nome": "cynthia",
+     "loc": "V(0.000, 15.000, 3.400)",
+     "rz": 0
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(6.000, 3.000, 3.012)",
+     "alvo": "V(0.000, 16.000, 1.500)",
+     "lente": 24,
+     "roll": -1.5,
+     "curva": "seno"
+    },
+    {
+     "t": 1,
+     "pos": "V(6.000, 3.000, 0.500)",
+     "alvo": "V(0.000, 16.000, 1.500)",
+     "lente": 24,
+     "roll": -0.75,
+     "curva": "linear"
+    }
+   ]
+  },
+  {
+   "id": "C1_19",
+   "inicio": 159,
+   "cenario": "acampamento:noite",
+   "nota": "Victor cresce sem conhecer a mãe. — deriva",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, -1.200, 0.000)",
+     "rz": 10
+    }
+   ],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(2.475, -3.581, 0.900)",
+     "alvo": "V(0.600, -1.200, 0.850)",
+     "lente": 35,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(2.125, -3.819, 0.900)",
+     "alvo": "V(0.600, -1.200, 0.850)",
+     "lente": 35,
+     "roll": -1.5,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.600, -3.000, 1.800)",
+    "alvo": "V(0.600, -1.200, 1.000)",
+    "energia": 90,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_20",
+   "inicio": 165,
+   "cenario": "acampamento:noite",
+   "nota": "Mas esse acordo vai persegui -lo pelo resto da vida. — dutch",
+   "personagens": [
+    {
+     "nome": "victor_crianca",
+     "loc": "V(0.600, -1.200, 0.000)",
+     "rz": 10
+    }
+   ],
+   "eventos": [
+    {
+     "tipo": "fumaca",
+     "onde": "V(0.400, 0.600, 0.200)",
+     "cor": "#8A1A22",
+     "n": 40,
+     "palavra": 169
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(1.000, -3.400, 0.600)",
+     "alvo": "V(0.600, -1.200, 1.000)",
+     "lente": 35,
+     "roll": -9,
+     "curva": "linear"
+    },
+    {
+     "t": 1,
+     "pos": "V(0.952, -3.136, 0.648)",
+     "alvo": "V(0.600, -1.200, 1.000)",
+     "lente": 35,
+     "roll": -12,
+     "curva": "linear"
+    }
+   ],
+   "luz_rosto": {
+    "pos": "V(1.600, -3.000, 1.800)",
+    "alvo": "V(0.600, -1.200, 1.000)",
+    "energia": 90,
+    "tamanho": 1.5
+   }
+  },
+  {
+   "id": "C1_21",
+   "inicio": 175,
+   "cenario": "inferno:portal",
+   "nota": "Guarde esse nome. Mephisto ainda vai voltar. — push",
+   "personagens": [],
+   "eventos": [],
+   "camera": [
+    {
+     "t": 0,
+     "pos": "V(-9.000, 14.000, 7.000)",
+     "alvo": "V(0.000, 40.000, 14.000)",
+     "lente": 26,
+     "roll": 1.5,
+     "curva": "linear"
+    },
+    {
+     "pos": "V(-7.560, 18.160, 8.120)",
+     "alvo": "V(0.000, 40.000, 14.000)",
+     "lente": 26,
+     "roll": -1.5,
+     "curva": "expo_in",
+     "palavra": 181,
+     "desloc": -1
+    },
+    {
+     "pos": "V(-7.560, 18.160, 8.120)",
+     "alvo": "V(0.000, 40.000, 14.000)",
+     "lente": 37.7,
+     "roll": -1.5,
+     "curva": "linear",
+     "palavra": 181,
+     "desloc": 3
+    },
+    {
+     "pos": "V(-7.560, 18.160, 8.120)",
+     "alvo": "V(0.000, 40.000, 14.000)",
+     "lente": 37.7,
+     "roll": -2.25,
+     "curva": "linear",
+     "t": 1
+    }
+   ]
+  }
+ ]
+}
