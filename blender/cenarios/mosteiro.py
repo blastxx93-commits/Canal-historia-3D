@@ -72,7 +72,7 @@ def build_forja():
     add("cube", (0, 1.5, 0.82), (0.75, 0.28, 0.12), m=FER, bevel=0.03)
     add("cone", (0.95, 1.5, 0.82), (1, 0.6, 0.6), rot=(0, 90, 0), m=FER, radius1=0.18, radius2=0, depth=0.5)
     # a máscara recém-forjada, em pé sobre a bigorna, ainda incandescente: olhos e boca recortados
-    QUENTE = mat("mascara_quente", "#C24A2A", rough=0.4, emit=2.5)
+    QUENTE = mat("mascara_quente", "#B8452A", rough=0.35, emit=0.6)
     add("cube", (0, 1.48, 1.32), (0.3, 0.06, 0.36), rot=(-12, 0, 0), m=QUENTE, bevel=0.14, subsurf=1)
     FENDA = mat("fenda", "#1A0A06")
     for s_ in (-1, 1):
@@ -89,7 +89,7 @@ def build_forja():
         o.keyframe_insert("location", frame=1)
         o.location.z += random.uniform(1.0, 2.5); o.location.x += random.uniform(-0.6, 0.6)
         o.keyframe_insert("location", frame=random.randint(20, 60))
-    light("POINT", (0, 1.5, 1.6), energy=180, color=(1, 0.5, 0.25), size=0.3)
+    light("POINT", (0, 1.5, 1.6), energy=70, color=(1, 0.5, 0.25), size=0.3)
     light("AREA", (2.5, -3, 3), (60, 0, 35), energy=120, color=(0.6, 0.7, 1.0), size=3)  # contraluz fria de preenchimento
     return {"bigorna": __import__("mathutils").Vector((0, 1.5, 0.9))}
 

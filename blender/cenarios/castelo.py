@@ -90,6 +90,8 @@ def build_exterior():
     comum.montanhas(10, r=(85, 105), h=(30, 50), noite=True, setor=(30, 160))
     comum.ceu_noite(lua=(40, 110, 60), luar=1.0)
     light("POINT", (0, -6, Z + 9), energy=1500, color=(1, 0.75, 0.4), size=2)  # brilho das janelas na fachada
+    light("SUN", rot=(62, 0, -25), energy=0.45, color=(0.62, 0.72, 1.0), size=3)   # luar de preenchimento pela frente (tira a silhueta)
+    light("AREA", (14, -26, 12), (70, 0, 28), energy=3500, color=(0.6, 0.7, 1.0), size=12)  # recorte frio na encosta/muralha
     pts["castelo"] = Vector((0, 2, Z + 10))
     return pts
 

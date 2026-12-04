@@ -1,6 +1,6 @@
 {
  "capitulo": "ch00_gancho",
- "duracao": 49.2,
+ "duracao": 47.1,
  "nota": "Índices de palavra = posição em words/ch00_gancho.words.json. Câmera: base / ênfase / set piece conforme referencias/analise-direcao-dinamica.md.",
  "planos": [
   {
@@ -263,7 +263,7 @@
     {
      "tipo": "olhos",
      "quem": "destino",
-     "palavra": 60,
+     "palavra": 61,
      "de": 4,
      "para": 30,
      "frames": 5
@@ -278,7 +278,7 @@
      "curva": "linear"
     },
     {
-     "palavra": 60,
+     "palavra": 61,
      "desloc": -1,
      "pos": "V(0.08, 21.12, 2.72)",
      "alvo": "V(0, 22.46, 2.72)",
@@ -286,7 +286,7 @@
      "curva": "expo_in"
     },
     {
-     "palavra": 60,
+     "palavra": 61,
      "desloc": 3,
      "pos": "V(0.02, 21.72, 2.74)",
      "alvo": "V(0, 22.46, 2.74)",
@@ -306,7 +306,7 @@
   },
   {
    "id": "G08_pacto",
-   "inicio": 62,
+   "inicio": 63,
    "cenario": "acampamento:noite",
    "nota": "Hoje você vai descobrir que pacto a mãe dele fez com um demônio — Cynthia, magia vermelha e fumaça",
    "personagens": [
@@ -320,14 +320,14 @@
     {
      "tipo": "magia",
      "quem": "cynthia",
-     "palavra": 68,
+     "palavra": 69,
      "lado": "R",
      "cor": "#FF3B30",
      "angulo": -45
     },
     {
      "tipo": "fumaca",
-     "palavra": 72,
+     "palavra": 73,
      "onde": "V(0.2, -0.2, 0.9)",
      "cor": "#B8222C",
      "n": 60
@@ -359,7 +359,7 @@
   },
   {
    "id": "G09_rival",
-   "inicio": 75,
+   "inicio": 76,
    "cenario": "laboratorio:ligada",
    "nota": "por que ele odeia o Senhor Fantástico há mais de sessenta anos — Victor × Reed diante da máquina, deslize lateral",
    "personagens": [
@@ -378,7 +378,7 @@
     {
      "tipo": "virar",
      "quem": "reed_jovem",
-     "palavra": 79,
+     "palavra": 81,
      "graus": -15
     }
    ],
@@ -403,7 +403,7 @@
   },
   {
    "id": "G10_forja",
-   "inicio": 86,
+   "inicio": 88,
    "cenario": "mosteiro:forja",
    "nota": "e, no final, a resposta sobre o rosto dele. Ela é mais perturbadora do que parece — avanço até a máscara; SNAP em 'perturbadora'",
    "personagens": [
@@ -422,7 +422,7 @@
      "curva": "seno"
     },
     {
-     "palavra": 98,
+     "palavra": 100,
      "desloc": -1,
      "pos": "V(0.5, 0.0, 1.45)",
      "alvo": "V(0, 1.4, 1.32)",
@@ -430,7 +430,7 @@
      "curva": "expo_in"
     },
     {
-     "palavra": 98,
+     "palavra": 100,
      "desloc": 3,
      "pos": "V(0.12, 0.52, 1.34)",
      "alvo": "V(0, 1.4, 1.32)",
@@ -450,7 +450,7 @@
   },
   {
    "id": "G11_cinema",
-   "inicio": 102,
+   "inicio": 104,
    "cenario": "castelo:exterior",
    "nota": "Em poucos dias ele chega aos cinemas com o rosto de Robert Downey Jr. — da janela, GRUA recuando até o céu e a lua",
    "camera": [
@@ -473,7 +473,7 @@
   },
   {
    "id": "G12_abrir",
-   "inicio": 116,
+   "inicio": 118,
    "cenario": "castelo:trono",
    "nota": "Antes disso, vamos abrir a história completa. — ESCALA: do rosto, recuo longo pelo salão até a entrada",
    "personagens": [
