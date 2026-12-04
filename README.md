@@ -26,3 +26,29 @@ referencias/        análises de referência e folhas de aprovação
 ```
 blender -b -P blender/model_sheet.py -- destino saida/destino 100
 ```
+
+## Como renderizar no seu PC (Windows)
+
+Faça uma vez:
+1. Instale **Git**, **Python 3** e **ffmpeg**. No PowerShell:
+   `winget install Git.Git Python.Python.3.12 Gyan.FFmpeg` (depois feche e abra o PowerShell de novo).
+2. Baixe o **Blender 4.0.2** (a versão em que os scripts foram testados; a partir da 4.2 o motor EEVEE mudou e o
+   visual pode sair diferente): https://download.blender.org/release/Blender4.0/ → `blender-4.0.2-windows-x64.zip`.
+   Descompacte, por exemplo, em `C:\Blender-4.0.2`.
+3. Baixe o projeto e os áudios (duas pastas lado a lado):
+   ```
+   cd $HOME\Documents
+   git clone https://github.com/blastxx93-commits/canal-historia-3d
+   git clone -b assets --single-branch https://github.com/blastxx93-commits/canal-historia-3d canal-historia-3d-assets
+   ```
+
+Para renderizar:
+```
+cd $HOME\Documents\canal-historia-3d
+git pull
+python renderizar.py ep01-doutor-destino gancho --qualidade previa --blender "C:\Blender-4.0.2\blender.exe"
+python renderizar.py ep01-doutor-destino gancho --blender "C:\Blender-4.0.2\blender.exe"
+```
+- `previa` = 640x360, rápido, para conferir. Sem `--qualidade` = final em 1080p.
+- O script mostra o tempo por frame de cada plano; se for interrompido, rode de novo que ele continua de onde parou.
+- O vídeo sai em `render\ep01-doutor-destino\gancho_final.mp4`.

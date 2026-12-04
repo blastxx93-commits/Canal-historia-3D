@@ -25,7 +25,11 @@ for p in planos:
         sys.exit(f"{p['id']}: {len(quadros)} quadros renderizados, esperado {info['frames']} — render incompleto")
     for q in quadros:
         n += 1
-        os.symlink(os.path.abspath(os.path.join(d, q)), os.path.join(tmp, f"q_{n:06d}.png"))
+        src, dst = os.path.abspath(os.path.join(d, q)), os.path.join(tmp, f"q_{n:06d}.png")
+        try:
+            os.link(src, dst)          # link físico: instantâneo e funciona no Windows sem administrador
+        except OSError:
+            shutil.copy(src, dst)
     esperado = info["frame_inicial"] + info["frames"]
     relatorio.append(f"{p['id']}: frames {info['frame_inicial']}–{esperado - 1} ({info['frames'] / a.fps:.2f} s)")
 
