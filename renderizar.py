@@ -32,7 +32,8 @@ def acha_blender():
     if shutil.which("blender"):
         return shutil.which("blender")
     if platform.system() == "Windows":
-        c = sorted(glob.glob(r"C:\Blender*\blender.exe") + glob.glob(r"C:\Program Files\Blender Foundation\Blender*\blender.exe"))
+        c = sorted(glob.glob(r"C:\[Bb]lender*\blender.exe") + glob.glob(r"C:\[Bb]lender*\*\blender.exe")
+                   + glob.glob(r"C:\Program Files\Blender Foundation\Blender*\blender.exe"))
         if c:
             return c[-1]
     if platform.system() == "Darwin" and os.path.exists("/Applications/Blender.app/Contents/MacOS/Blender"):
