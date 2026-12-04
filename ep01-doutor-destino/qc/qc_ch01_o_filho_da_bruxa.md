@@ -1,19 +1,15 @@
 # QC da narração — ch01_o_filho_da_bruxa
 
-Duração 67.5 s · ritmo 164 palavras/min · volume -17.69 LUFS · ruído de fundo -68 dBFS
+Duração 76.9 s · ritmo 144 palavras/min · volume -19.72 LUFS · ruído de fundo -141 dBFS
 
-**APROVADO com avisos** — 0 crítico(s), 11 aviso(s)
+**APROVADO com avisos** — 0 crítico(s), 7 aviso(s)
 
 | Tempo | Gravidade | Problema |
 |---|---|---|
-| 0:01.50 | aviso | salto de volume de +9 dB entre trechos |
-| 0:08.38 | aviso | trocada/mal pronunciada: roteiro «Num» → ouvido «No» |
-| 0:13.50 | aviso | salto de volume de -9 dB entre trechos |
-| 0:13.88 | aviso | pronúncia duvidosa (confiança 0.10): «von» |
-| 0:15.00 | aviso | salto de volume de +8 dB entre trechos |
-| 0:15.10 | aviso | ritmo rápido (244 palavras/min) |
-| 0:25.50 | aviso | salto de volume de +9 dB entre trechos |
-| 0:31.22 | aviso | trocada/mal pronunciada: roteiro «Cynthia» → ouvido «Sintia» |
-| 0:35.86 | aviso | trocada/mal pronunciada: roteiro «Cynthia» → ouvido «Sintia» |
-| 0:42.14 | aviso | ritmo rápido (224 palavras/min) |
-| 0:51.30 | aviso | trocada/mal pronunciada: roteiro «Cynthia» → ouvido «Sintia» |
+| 0:00.29 | aviso | som fora do texto (0.19 s): ouvido «la» — risada/balbucio/sílaba inventada |
+| 0:05.32 | aviso | palavra esticada (0.6 s): «Nos,» |
+| 0:15.10 | aviso | pronúncia duvidosa (confiança 0.20): «von» |
+| 0:15.58 | aviso | palavra esticada (1.0 s): «Doom.,» |
+| 0:24.07 | aviso | som fora do texto (0.27 s) — risada/balbucio/sílaba inventada |
+| 0:27.26 | aviso | palavra esticada (1.1 s): «O» |
+| 0:55.50 | aviso | salto de volume de -10 dB entre trechos |

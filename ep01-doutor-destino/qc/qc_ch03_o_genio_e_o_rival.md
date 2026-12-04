@@ -1,21 +1,18 @@
 # QC da narração — ch03_o_genio_e_o_rival
 
-Duração 73.0 s · ritmo 145 palavras/min · volume -17.57 LUFS · ruído de fundo -71 dBFS
+Duração 81.8 s · ritmo 130 palavras/min · volume -18.9 LUFS · ruído de fundo -141 dBFS
 
-**APROVADO com avisos** — 0 crítico(s), 13 aviso(s)
+**APROVADO com avisos** — 0 crítico(s), 10 aviso(s)
 
 | Tempo | Gravidade | Problema |
 |---|---|---|
-| 0:23.22 | aviso | pronúncia duvidosa (confiança 0.00): «Reed» |
-| 0:23.50 | aviso | pronúncia duvidosa (confiança 0.00): «Richards,» |
-| 0:24.64 | aviso | pronúncia duvidosa (confiança 0.13): «Senhor» |
-| 0:28.68 | aviso | trocada/mal pronunciada: roteiro «Reed» → ouvido «Ridd» |
-| 0:28.68 | aviso | pronúncia duvidosa (confiança 0.17): «Ridd» |
-| 0:34.24 | aviso | trocada/mal pronunciada: roteiro «Reed» → ouvido «Ridd» |
-| 0:47.16 | aviso | trocada/mal pronunciada: roteiro «Reed» → ouvido «Ridd» |
-| 0:47.16 | aviso | ritmo rápido (242 palavras/min) |
-| 0:51.18 | aviso | palavra esticada (0.9 s): «A» |
-| 0:56.56 | aviso | palavra curta colada à anterior (elisão natural?): «é» |
-| 0:57.00 | aviso | salto de volume de -7 dB entre trechos |
-| 1:04.62 | aviso | palavra esticada (0.8 s): «a» |
-| 1:12.06 | aviso | trocada/mal pronunciada: roteiro «Richards.» → ouvido «Hertz.» |
+| 0:25.86 | aviso | palavra esticada (0.8 s): «o» |
+| 0:30.20 | aviso | pronúncia duvidosa (confiança 0.04): «rede» |
+| 0:30.20 | aviso | palavra esticada (1.3 s): «rede» |
+| 0:38.82 | aviso | palavra esticada (0.7 s): «é» |
+| 0:49.54 | aviso | palavra esticada (0.6 s): «e» |
+| 0:51.00 | aviso | pronúncia duvidosa (confiança 0.04): «Read» |
+| 0:51.00 | aviso | palavra esticada (1.3 s): «Read» |
+| 1:03.82 | aviso | palavra esticada (0.7 s): «e» |
+| 1:20.32 | aviso | trocada/mal pronunciada: roteiro «Reed» → ouvido «Ridge» |
+| 1:20.32 | aviso | pronúncia duvidosa (confiança 0.17): «Ridge» |

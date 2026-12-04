@@ -1,9 +1,9 @@
 # QC da narração — ch09_encerramento_cta
 
-Duração 15.0 s · ritmo 185 palavras/min · volume -18.72 LUFS · ruído de fundo -62 dBFS
+Duração 16.6 s · ritmo 167 palavras/min · volume -18.35 LUFS · ruído de fundo -104 dBFS
 
 **APROVADO com avisos** — 0 crítico(s), 1 aviso(s)
 
 | Tempo | Gravidade | Problema |
 |---|---|---|
-| 0:11.96 | aviso | ritmo rápido (229 palavras/min) |
+| 0:01.30 | aviso | ritmo rápido (222 palavras/min) |
